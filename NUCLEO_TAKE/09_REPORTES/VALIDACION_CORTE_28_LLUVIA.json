@@ -1,0 +1,6 @@
+{
+  "resultado": "SIN_ERRORES_DETECTADOS",
+  "comprobaciones": 249,
+  "errores": [],
+  "alcance": "Integridad, tablas, aritmética, propagación y paquete local; no certifica ejecución en ChatGPT ni ausencia de fallos de su aplicación."
+}
