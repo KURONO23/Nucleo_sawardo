@@ -3,6 +3,9 @@ tmp/
 *.rar
 *.zip
 
+# El núcleo de Take se conserva en una bóveda/repositorio separado.
+NUCLEO_TAKE/
+
 # Estado local de Obsidian y cachés de la aplicación.
 .obsidian/workspace*.json
 .obsidian/cache/
