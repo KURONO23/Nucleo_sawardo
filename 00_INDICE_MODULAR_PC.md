@@ -1,6 +1,7 @@
 # ÍNDICE MODULAR DEL NÚCLEO SAWARDO — PC
 
 > Entrada ligera para trabajar el núcleo sin cargar todo el vault. La fuente `00_FUENTES/historia_original/` es intocable y se consulta solo para verificar una escena concreta.
+> Este índice se usa después de [[nucleo/start]]; selecciona módulos, pero no es una segunda puerta de arranque.
 
 ## Cierre mensual
 
@@ -9,17 +10,13 @@
 
 ## Estado rector
 
-- [[05_CONTINUIDAD/CURRENT_STATE_18_DORAVIA_AÑO3|Estado actual — 18 de Doravia, Año 3, 23:04]]
-- [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3|Transcripción íntegra parcial de Doravia — 43 turnos]]
-- [[05_CONTINUIDAD/INFORME_PROPAGACION_18_DORAVIA_AÑO3|Propagación del corte del 18 de Doravia — trece agentes]]
-- [[05_CONTINUIDAD/INFORME_CIERRE_ESTIVAL_AÑO3|Cierre mensual de Estival — trece agentes]]
+- [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3|Estado actual — 26 de Ventisca, Año 3, 21:56, día 985]]
+- [[00_FUENTES/historia_original/AÑO_3/00_ORDEN_CANONICO_DESDE_17_AÑO_3|Orden canónico mensual desde Doravia]]
+- [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3|Ámbar consolidado — fuente transcriptiva hasta 10:22]]
+- [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3|Ventisca consolidado — transcripción íntegra de los días 1–26 hasta las 21:56; días 27–30 y cierre mensual abiertos]]
+- [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3|Doravia consolidado — histórico, no operativo]]
 - [[05_CONTINUIDAD/ARCO_LA_CORONA_DEL_GRAN_SABIO|Semilla de arco real — La Corona del Gran Sabio]]
-- [[05_CONTINUIDAD/CICLO_AUTONOMO_01_A_31_FLORIS_AÑO3|Ciclo autónomo de Floris]]
-- [[05_CONTINUIDAD/INFORME_PROPAGACION_31_FLORIS_AÑO3|Informe de propagación de Floris]]
-- [[05_CONTINUIDAD/CICLO_AUTONOMO_21_LLUVIA_A_1_FLORIS_AÑO3|Ciclo autónomo global — personajes, ciudades y proyectos]]
-- [[05_CONTINUIDAD/INTEGRACION_VERDALIA_19_A_1_LLUVIA_AÑO3|Integración Verdalia 19–1 Lluvia]]
 - [[05_CONTINUIDAD/CURRENT_STATE|Resumen operativo vigente]]
-- [[07_ROLEPLAY/DELTA-RP-4_5_VERDALIA_A3_CHAT_2026-10-08|Delta histórico 4–5 de Verdalia, conservado con nombre heredado]]
 - [[05_CONTINUIDAD/REGISTRO_DE_VIDA_AUTONOMA_Y_METAS_AÑO3|Vida autónoma del elenco]]
 - [[05_CONTINUIDAD/RUTA_OPTIMA_DE_CRECIMIENTO_DEL_ELENCO_AÑO3|Ruta óptima de crecimiento del elenco]]
 - [[05_CONTINUIDAD/PROTOCOLO_EVOLUCION_UNIVERSAL_ESTILO_ARIA_AÑO3|Protocolo universal de evolución — modelo Aria]]
@@ -58,7 +55,8 @@
 
 1. Estado rector.
 2. `FINANZAS/FINANZAS_CANON_VIGENTE.md`.
-3. `05_CONTINUIDAD/HISTORIAL_ECONOMICO_CONCILIADO.md` solo para asientos anteriores.
+3. `FINANZAS/REGISTRO_ECONOMICO_CIRCULO_MAX.md` para conocer cómo obtiene dinero cada personaje y separar salarios, misiones, dividendos y fondos institucionales.
+4. `05_CONTINUIDAD/HISTORIAL_ECONOMICO_CONCILIADO.md` solo para asientos anteriores.
 
 ### Región, fauna, flora, minerales o dungeon
 

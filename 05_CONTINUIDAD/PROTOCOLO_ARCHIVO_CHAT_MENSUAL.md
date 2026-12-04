@@ -34,6 +34,13 @@ Los comentarios internos de herramientas no sustituyen la respuesta narrativa qu
 
 ## Regla de consulta
 
-Para continuar un RP, primero se consulta la transcripción mensual completa del tramo relevante y después el estado rector. El estado resume y facilita la navegación; la transcripción conserva la evidencia narrativa original.
+- **RP activo:** seguir la ruta modular de [[00_LEER_PRIMERO]] y [[00_INDICE_MODULAR_PC]]: estado rector, fichas de los presentes y sistemas o hilos implicados. No cargar toda la transcripción mensual en cada turno.
+- **Duda histórica o contradicción:** consultar la escena fuente pertinente y ampliar la lectura a sus antecedentes y correcciones hasta resolver la duda. El resumen facilita la consulta, pero no sustituye la evidencia original ni prevalece sobre una corrección autoral vigente.
+- **Auditoría, integración o cierre mensual:** revisar las fuentes del tramo que se consolida y su cadena causal; comprobar la transcripción completa cuando el alcance sea la integridad del mes. La lectura selectiva del RP no autoriza a certificar un archivo íntegro sin verificarlo.
+- **Archivo:** conservar todos los chats disponibles en su orden y formato, conforme al procedimiento de cierre. Esta ruta de consulta no reduce la obligación de transcripción íntegra ni permite sustituirla por resúmenes o reconstrucciones. Si falta material, declarar el hueco sin inventarlo.
+
+## Regla permanente de ampliación del núcleo
+
+Cada vez que el núcleo se consolide, los chats jugados desde la última consolidación deben añadirse también a `00_FUENTES/historia_original/AÑO_3/` mediante un nuevo segmento o archivo acumulado enlazado desde los índices. El delta de continuidad puede conservar la auditoría y las decisiones, pero nunca puede ser el único registro del tramo nuevo. Si el mes aún no termina, el segmento debe marcarse `FUENTE_DERIVADA_EN_CURSO`; al cierre mensual se reemplaza o completa con la transcripción íntegra y releíble de todos los chats del mes.
 
 

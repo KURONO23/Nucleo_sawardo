@@ -1,5 +1,11 @@
 # Rul y Daren — Ficha Canónica de Contactos Externos
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Rul_Daren#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombres:** Rul y Daren (dúo inseparable de aventureros urbanos).
@@ -22,7 +28,7 @@
   - Clave de confirmación pactada: «La paloma está a salvo».
   - Ejecución: Cumplieron la entrega impecablemente durante la cena del Día 35. Rul y Daren reportaron con orgullo y sobriedad: *«La paloma está a salvo. Sin cola, sin preguntas raras, sin teatro»*.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Calles y tabernas populares de Aldoria y Thornhaven.
 - **Responsabilidad actual:** Contactos externos de confianza para enlaces urbanos rápidos y distribución de recados comerciales menores.
@@ -160,7 +166,7 @@ No incorporarlos automáticamente a House Gutiérrez. Pueden aparecer como conta
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Rul y Daren continúan como contactos urbanos con criterios propios: Rul prioriza cuentas, riesgo y acuerdos; Daren, negociación y lectura callejera. Su siguiente avance debe ocurrir mediante una entrega o disputa narrada, no por rumor convertido en éxito.
 - **Ruta autónoma vigente:** La ruta se conserva en la ficha canónica indicada; esta nota no genera hechos independientes.

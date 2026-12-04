@@ -179,5 +179,5 @@ Las últimas alternativas del archivo no fueron elegidas. La continuación debe 
 - Gran Sabio conserva correspondencia hipotética con Great Sage/Raphael, sin identidad confirmada ni evolución realizada. No tiene acceso automático a sistemas externos.
 - La ruta Egg queda como semilla abierta: no hay solicitud a Aldric, misión, cobertura, acompañantes ni evaluación concluida.
 - Último corte: 20 de Doravia, día continuo 887, 17:17, Residencia Gutiérrez. Las cinco alternativas permanecen sin elección.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
 

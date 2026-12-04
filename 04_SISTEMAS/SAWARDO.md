@@ -61,7 +61,7 @@
 - Curación, rejuvenecimiento, resurrección o envejecimiento de seres vivos.
 - Viaje al pasado o al futuro.
 - Reversión de muerte, heridas o decisiones.
-- Cultivo instantáneo, reparación de estructuras grandes o control exacto de estados intermedios.
+- Cultivo instantáneo, creación de materia perdida o control exacto de estados intermedios. La reparación de una estructura grande sí quedó demostrada en Ventisca, con dolor, sangrado, fiebre y pérdida temporal de movilidad; no fue gratuita ni prueba curación de seres vivos.
 - Teletransporte, Phase Step, precisión molecular, 200 m, 1.000 objetos o 10 toneladas.
 - Uso de maná, “mana-temporal synergy”, explosiones de anclas o compartir el poder de forma permanente.
 - Capacidad de Aria para mantener, modificar o conceder Sawardo.
@@ -96,6 +96,10 @@ ELEMENTOS AUTORIZADOS POR MAX → ACTIVOS EN EL FLUJO DE SAWARDO
 
 Ante una aplicación nueva, el sistema pregunta: “¿Fue demostrada con este blanco, escala y coste?”. Si la respuesta no está en esta ficha o en evidencia puntual, se trata como `HIPÓTESIS` y no ocurre automáticamente. El desafío no se equilibra inventando enemigos anti-Sawardo.
 
+### Reversi: demostración estructural posterior
+
+La restauración de una ruina/estructura completa en Ventisca confirma que Reversi puede trabajar sobre una estructura grande existente cuando Max asume un coste físico severo. La demostración no permite crear materia ausente, curar seres vivos, resucitar, rejuvenecer ni convertir la reparación histórica en una acción automática. Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]].
+
 ---
 
 ## Evolución añadida — Albor, Año 3
@@ -123,4 +127,4 @@ La historia posterior añade percepción temporal pasiva, la hipótesis de Refer
 - Sawardo se utilizó para inmovilizar temporalmente a Rowan mientras Max reunía al grupo analista. La detención fue absoluta; solo se movieron las personas autorizadas por Max.
 - No hubo radio, transmisión ni actividad de G1 durante la detención. Las lecturas relevantes ocurrieron antes o después, fuera de Sawardo.
 - Este tramo no concede a Gran Sabio acceso a Sawardo ni añade una capacidad nueva al sistema.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].

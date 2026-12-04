@@ -1,5 +1,11 @@
 # Kael — Ficha de Desambiguación Histórica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Kael#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Resolución Canónica:** Las menciones históricas antiguas al nombre escueto «Kael» en los textos originales se desambiguan en dos personajes canónicos estrictamente diferenciados:
@@ -12,7 +18,7 @@
 - Para el espadachín dual, ver [[Kael_Ironheart]] (directo, informal, sociable, llama «Boss» a Max).
 - Para la exploradora veterana, ver [[Romina_Exploradora_Blackpeak]] (áspera, técnica, cauta y sombría).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - Remitirse a [[Kael_Ironheart]] y [[Romina_Exploradora_Blackpeak]].
 
@@ -84,7 +90,7 @@ Patrones de comunicación, caza y mando de wyverns, obtenidos en una expedición
 
 Sin datos.
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 En The Cracked Shield, Thornhaven.
 
@@ -98,7 +104,7 @@ Fuente primaria: `00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Añ
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La desambiguación sigue vigente. El crecimiento del 1 de Lluvia pertenece por separado a [[Kael_Ironheart]] y [[Romina_Exploradora_Blackpeak]]; no existe un tercer Kael.
 - **Ruta autónoma vigente:** La ruta se conserva en la ficha canónica indicada; esta nota no genera hechos independientes.

@@ -63,3 +63,10 @@ En cada guardado, mover los efectos entre `RIESGO FUTURO`, `SOSPECHA`, `RUMOR` y
 - **RUMOR/PROPUESTA:** la ruta Egg podría llevar a Rowan por Aldoria de incógnito; no existe misión ni autorización.
 - **HIPÓTESIS:** Gran Sabio puede corresponder al modelo Great Sage/Raphael; no es identidad comprobada ni evolución realizada.
 - **NO PROPAGAR:** revolución, caída de la Corona, afiliación política de Efraín, separación o transferencia de alma.
+# Addendum — Valthera y San Jerónimo
+
+- En Valthera persiste la leyenda de Dragon Mask y el interés por una revancha con Mara Veylen; su identidad civil no es conocimiento público confirmado.
+- La búsqueda del Serath-Maru dejó una ruta de testimonios por Puerto Nácar, Vardessa y Keralis, no rastreo tecnológico.
+- San Jerónimo conserva un relato multigeneracional sobre un visitante fundador; sus instituciones son evidencia más fiable que las versiones ornamentadas.
+- En Aldoria, la ausencia de Max permitió rumores, pero ninguno concede a terceros acceso a Sawardo, Chronos o la Torre.
+- El mensaje «NECESITABAS SANAR» solo fue presenciado por el círculo de la habitación y no debe circular como rumor público sin una fuga narrada.

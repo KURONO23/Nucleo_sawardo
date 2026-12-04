@@ -1,5 +1,13 @@
 # Natalia Thornwell
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Natalia_Thornwell#CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **28 años**. Cumpleaños: 14 de Solalto. Edad normalizada del canon derivado a partir de su presentación como joven profesional, su trayectoria empresarial y su relación de confianza con Max; no reescribe la fuente original.
+
 ## Identidad estable
 Natalia Thornwell es Administradora General de Casa Gutiérrez: estratégica, directa y práctica, custodio de caja, nómina y conciliaciones. Su competencia financiera incluye distinguir liquidez, patrimonio, flujo y dividendo; no es una excusa para que otros usen su nombre sin consentimiento.
 
@@ -17,11 +25,12 @@ Fuente final: `00_FUENTES/historia_original/`, [[FINANZAS_CANON_VIGENTE]] y la c
 
 > **Corte histórico de este bloque:** 5 de Verdalia, Año 3. Administradora General de Casa Gutiérrez; custodia caja, nómina, conciliaciones y el impacto laboral del Festival. Su interés mutuo con Kael sigue sin formalizar.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 
 - Liquidez canónica conciliada: 905.905 oro; no reutilizar la cifra histórica 827.695 como presente.
-- Administra salarios de 800 oro mensuales para ella, Elise y Vivienne desde el 26 de Bruma, sin retroactividad.
-- Esmeralda tiene dividendos variables; importe mensual exacto y cierre posterior al Festival siguen abiertos.
+- Administra salarios de 800 oro mensuales para ella, Elise y Vivienne desde el 26 de Bruma. La escala nominal Lluvia–10 de Ventisca equivale a **5.866,67 oro** para Natalia, dentro de esa única nómina administrativa. No es otro sueldo de Esmeralda ni una nueva deuda. Véase [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]].
+- Esmeralda tiene dividendos variables; el corte de Lluvia le asignó **1.600 oro** por su 10%, y desde Ventisca su función financiera queda incluida en los **800 oro/mes** ya vigentes, sin doble sueldo.
+- El cierre de Floris añadió **2.000 oro** de dividendo; dividendos cerrados Lluvia + Floris: **3.600 oro**.
 - Su vínculo con Kael requiere escenas recíprocas, no bromas del grupo.
 
 ## CRONOLOGÍA CANÓNICA
@@ -143,7 +152,7 @@ Natalia participa en la inspección de calidad y costes de Esmeralda junto a Eli
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Mantuvo las operaciones de House Gutiérrez durante la ausencia de Max y preparó el cierre financiero del 1 de Lluvia. Debe presentar cifras verificables: no se inventan partidas, dividendos ni autorizaciones.
 - **Ruta autónoma vigente:** `Meta:` cerrar cuentas, separar fondos y medir empleo real del Festival. `Ambición:` convertir House Gutiérrez en una administración sostenible que pueda decir no. `Vínculo:` Elise, Vivienne y Leo forman un triángulo de decisiones propio. `Obstáculo / hito:` conciliar dividendos y contrataciones sin usar liquidez no confirmada.
@@ -213,4 +222,10 @@ Natalia participa en la inspección de calidad y costes de Esmeralda junto a Eli
 - Natalia conserva la administración de los festivales y las cuentas de Max. La liquidez posterior al estreno y la misión no se cierra mientras subsistan las tres tasaciones incompatibles.
 - Supervisa que el dinero de Haruto, Ren y Leo permanezca en sus cuentas; no existe un fondo de graduados ni una transferencia automática a Max.
 - Su relación con Kael sigue estable y su siguiente revisión se integra al cierre mensual, no a una escena inventada fuera de cámara.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+## CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3
+
+- Mantiene cuentas y fondos separados durante la ausencia de Max. La protección efectiva de los activos y cualquier acción contra casas rivales quedan para una futura escena POV de Natalia.
+- No toca la tesorería personal de Max; separa negocios, festivales y bolsa de Dragon Mask.
+- Próximo hito: presentar un libro mensual con ingresos, fondos restringidos y pendientes, sin cerrar la política de Aldoria por inferencia.

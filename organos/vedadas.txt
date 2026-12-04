@@ -1,0 +1,6 @@
+# CARPETAS VEDADAS — la IA no las lee, no las escribe ni las nombra en un comando.
+# Una carpeta por línea. Lo que va después de « #» es comentario. ~/.ssh y ~/.secretos ya vienen en el guardián.
+# Este archivo vive en organos/, la jaula: lo cambia solo la persona, a mano (en código: python3 instalar.py --abrir, lo editas, --cerrar; en prosa: lo editas y corres python3 instalar.py --guardian no; en Windows, python). La IA no lo escribe.
+# En prosa el guardián no frena: esta lista es la regla escrita que la IA cumple (nucleo/agreement.md, regla 2).
+# Ejemplo (quítale el # del comienzo y pon tu carpeta):
+# ~/Clientes  # datos de mis clientes

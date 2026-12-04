@@ -132,6 +132,19 @@
 | **Rul** | `AVANCE_AUTÓNOMO` | Mientras trabajaba en **seleccionar un encargo urbano compatible con su código y registrar costes**, ejecutó una etapa pequeña de su objetivo, identificó un límite real y dejó registro para la siguiente revisión. El crecimiento mueve su ruta de corto plazo sin cerrar su transformación de largo plazo: consolidarse como contacto independiente y mentor de mensajeros prudentes. | Tiempo y recursos limitados; el primer resultado fue parcial y **convertir el avance inicial en un método que otra persona pueda comprobar** continúa abierto. | Producir una evidencia observable del siguiente paso y revisar el resultado en Solalto. |
 | **Daren** | `AVANCE_AUTÓNOMO` | Mientras trabajaba en **conseguir información urbana sin romper confidencias ni el código del dúo**, ejecutó una etapa pequeña de su objetivo, identificó un límite real y dejó registro para la siguiente revisión. El crecimiento mueve su ruta de corto plazo sin cerrar su transformación de largo plazo: ser contacto reconocido por criterio, no solo por labia. | Tiempo y recursos limitados; el primer resultado fue parcial y **convertir el avance inicial en un método que otra persona pueda comprobar** continúa abierto. | Producir una evidencia observable del siguiente paso y revisar el resultado en Solalto. |
 
+## Incorporación posterior — elenco de San Jerónimo
+
+| Persona o grupo | Estado | Acción autónoma vigente | Coste o límite | Siguiente hito |
+|---|---|---|---|---|
+| **Elenco y familias de San Jerónimo** | `AVANCE_AUTÓNOMO` | mantienen turnos, oficios, archivos y seguridad local | conocimiento incompleto de KURONO | demostrar continuidad sin los visitantes de Aldoria |
+| **Eloy Huamán** | `SEMILLA` | cartografía anomalías con método no invasivo | sobrecarga y datos insuficientes | obtener una lectura repetible o registro compatible |
+| **Rosa Quispe** | `AVANCE_AUTÓNOMO` | administra solicitudes, salud y turnos | supervisores limitados | publicar un calendario comunitario sostenible |
+| **Dalia Huamán** | `SEMILLA` | entrena escucha contrastada con su piedra | riesgo de saturación o engaño sensorial | aplicarla a una tarea real de herbolaria o seguridad |
+| **Tobías Paredes** | `SEMILLA` | practica juicio antes del movimiento | exceso de confianza corporal | resolver una tarea de altura sin daño |
+| **Maura Quispe** | `SEMILLA` | incorpora técnica y contrapesos al trabajo | tendencia a priorizar fuerza | completar una mejora de canal o transporte con método |
+| **Esteban Cárdenas** | `SEMILLA` | documenta templado, pausa y resultado | rapidez y calor excesivos | entregar una reparación verificable |
+| **Celina Paredes** | `SEMILLA` | conserva y documenta el saber de Seda de Acero Estelar | riesgo de sobreexplotación | fijar protocolo local antes de cualquier comercio |
+
 ## Exclusiones legítimas
 
 - **Max:** `CONTROL_DEL_USUARIO`; no recibe decisiones autónomas.

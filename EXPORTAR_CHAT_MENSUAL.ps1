@@ -17,6 +17,8 @@ param(
   [string]$NarrativeRange = '',
   [string]$CutCriterion = '',
   [string]$TurnManifestPath = '',
+  [string]$StartTurnId = '',
+  [string]$EndTurnId = '',
   [string]$SessionRoot = 'C:\Users\Max\.codex\sessions',
   [switch]$Force
 )
@@ -116,6 +118,27 @@ if (-not [string]::IsNullOrWhiteSpace($TurnManifestPath)) {
     }
     $selected += $turns[$manifestId]
   }
+}
+elseif (
+  -not [string]::IsNullOrWhiteSpace($StartTurnId) -and
+  -not [string]::IsNullOrWhiteSpace($EndTurnId)
+) {
+  $startIndex = -1
+  $endIndex = -1
+
+  for ($i = 0; $i -lt $orderedTurns.Count; $i++) {
+    if ([string]$orderedTurns[$i].Id -eq $StartTurnId) { $startIndex = $i }
+    if ([string]$orderedTurns[$i].Id -eq $EndTurnId) { $endIndex = $i }
+  }
+
+  if ($startIndex -lt 0) {
+    throw "No se encontró el turno inicial solicitado: $StartTurnId"
+  }
+  if ($endIndex -lt $startIndex) {
+    throw "No se encontró un turno final posterior al inicio: $EndTurnId"
+  }
+
+  $selected = @($orderedTurns[$startIndex..$endIndex])
 }
 else {
   $startIndex = -1

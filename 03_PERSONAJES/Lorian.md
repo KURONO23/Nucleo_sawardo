@@ -1,5 +1,11 @@
 # Lorian — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Lorian#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Lorian.
@@ -16,7 +22,7 @@
   > «Por decreto de Su Majestad el Rey Aldric Theron, queda formalmente inscrita la Casa Gutiérrez en el Gran Registro de Nobleza y Títulos del Reino de Aldoria.»  
   — Lorian asentando la creación formal de House Gutiérrez (`00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`, líneas 30748–30908).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Cancillería Real de Aldoria, Archivo Central de Títulos y Tierras.
 - **Responsabilidad actual:** Custodia de los registros territoriales y heráldicos de la Corona, emisión de certificados de dominio y patentes.
@@ -92,7 +98,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** Ruta todavía `PENDIENTE`: conservar los objetivos ya registrados y exigir una escena o evidencia antes de afirmar un resultado nuevo.

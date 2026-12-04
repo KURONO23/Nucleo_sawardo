@@ -1,9 +1,17 @@
 # Amane
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte histórico de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Para el presente rector usar [[CURRENT_STATE_26_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Amane#ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **20 años**. Cumpleaños: 30 de Doravia. Edad normalizada del canon derivado; su rango S, magia de fuego y relación de maestra con Ren no cambian.
+
 ## Identidad estable
 Amane es maga de fuego de rango S de Los Ventura, de cabello carmesí, ojos azules y voz rápida, expansiva y provocadora. Es caótica sin ser incompetente: su entusiasmo incluye planificación, cuidado del grupo y curiosidad técnica. Es la maestra principal de Ren y no tiene romance con Kael Ironheart.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Sigue siendo maga S, maestra de Ren y parte de Los Ventura. La ficha no fija una escena individual posterior al 5 de Verdalia.
 
 ## RELACIONES VIVAS
@@ -94,7 +102,7 @@ Conoce el mercado sur y guía al grupo hacia especias y aceite; reconoce comerci
 - Aria recomienda no presionarla ni hacerla sentir defectuosa. El hilo debe investigarse con cuidado, sin revelar Tierra/Perú/reencarnación salvo decisión futura explícita del jugador.
 - La causa queda `DESCONOCIDA`: posibles ecos conceptuales, resonancia, contacto indirecto con Max, Sawardo, Aria, System u otro fenómeno aún no demostrado.
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 Noche del día 35 en Gutiérrez Estate. Tras la cena, las pruebas de salsa quedan cubiertas para marinado largo. Amane conserva entusiasmo por el tablero, la tiza azul y la investigación culinaria. No sabe que Max y Aria están preocupados por el patrón de palabras raras.
 
@@ -149,7 +157,7 @@ Amane sigue siendo su referencia principal para magia y combate. La expedición 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Se consolidó como maestra capaz de exigir precisión y ahorro de maná sin monopolizar el aprendizaje. Supervisa a Ren y al equipo joven dentro de Operación Tres Caminos; conserva rango S y nivel 82.
 - **Ruta autónoma vigente:** `Meta:` seguir enseñando magia y combate a Ren mientras aprende a dejarlo salir. `Ambición:` ser una maestra capaz de producir autonomía, no dependencia. `Vínculo:` Kael, Ren y Los Ventura. `Obstáculo / hito:` revisar el cuaderno de Ren después de cada salida y aceptar errores de bajo riesgo.
@@ -175,3 +183,21 @@ Amane sigue siendo su referencia principal para magia y combate. La expedición 
 ## CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3
 
 - Esta ficha participa en [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]]. Su avance, coste y siguiente hito deben consultarse allí y propagarse de forma acumulativa en la próxima revisión individual. La ausencia de cámara no congela su trayectoria.
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Amane viajó en la búsqueda, presenció el retorno gravemente herido de Max y acompañó su recuperación durante catorce días.
+- Está en la habitación cuando despierta. Su miedo, alivio y posible enfado requieren voz propia; no convertirla en decoración ni romance automático.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+### Continuación hasta las 10:22
+
+- Sostuvo alimentación, calor y presencia emocional durante la conversación y el descanso. No se le atribuye conocimiento del secreto temporal de Elian.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## ADDENDUM DE ESTADO — 26 DE VENTISCA, AÑO 3
+
+- Amane reorganizó la enseñanza de moldeo de maná al comprobar que San Jerónimo aprende y combina afinidades con rapidez. Prioriza circulación, forma, densidad, dirección, retorno y límites antes de cualquier ataque.
+- Completó una primera prueba de KURONO y conserva la **Piedra Ioun de Armonización**. El objeto no aumenta reservas ni corrige hechizos automáticamente; requiere dominio y uso responsable.
+- Max se recuperó físicamente mediante Sawardo + Diavolo, pero la culpa sigue abierta. Amane conserva voz, deseos y criterio propios.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]] y [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3]].

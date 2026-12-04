@@ -1,6 +1,6 @@
-# MATRIZ DE CONOCIMIENTO — QUIÉN SABE QUÉ (DÍA 634)
+# MATRIZ DE CONOCIMIENTO — QUIÉN SABE QUÉ (ARCHIVO ACUMULATIVO)
 
-> **SNAPSHOT HISTÓRICO:** esta matriz corresponde al Día 634, no al presente del 26 de Bruma, Año 3. Sus cifras financieras son estados históricos y no deben abrir una sesión nueva.
+> **SNAPSHOT HISTÓRICO CONSERVADO:** el bloque inicial corresponde al Día 634 y sus cifras son históricas. No abre una sesión nueva. El presente operativo y la partición actual se encuentran en los addenda de Ventisca; el corte rector es 26 de Ventisca, Año 3, día 985.
 
 ## Secretos Absolutos (Acceso Ultra-Restringido)
 
@@ -70,7 +70,7 @@ Fuente: [[00_FUENTES/historia_original/AÑO_3/15_01_de_Solalto_30 de Solalto_Añ
 
 ## Actualización de conocimiento — 18 de Doravia, Año 3
 
-- **Max:** leyó la carta privada de Kazuki; no conoce a Efraín ni a Gran Sabio dentro de Rowan.
+- **Max (registro histórico supersedido):** una fase anterior decía que no conocía a Efraín ni a Gran Sabio. Tras la escena de confrontación, esa línea queda reemplazada por el hecho vigente: Max conoce directamente la coexistencia y naturaleza analítica de Rowan–Efraín–Gran Sabio.
 - **Kazuki:** conoce G1.04 solo por conversaciones anteriores en Aldoria; no observa ni usa G1 desde Minas Quebradas.
 - **Rowan/Efraín/Gran Sabio:** conocen información pública sobre misiones, G1 de campo y teatro. No acceden a Torre, fragmento carmesí, Red de Nodos o Aguja Muerta. Gran Sabio es habilidad analítica interna.
 - **Público del estreno:** conoce el contenido completo de la obra. El aplauso no demuestra acuerdo político uniforme.
@@ -78,7 +78,7 @@ Fuente: [[00_FUENTES/historia_original/AÑO_3/15_01_de_Solalto_30 de Solalto_Añ
 - **Yuki, Sayaka y Mizuki:** ya conocen el argumento y final; antes del estreno solo conocían la existencia del proyecto.
 - **Jasmine y Kira:** conocen una discrepancia documental de V. Sable, sin identidad ni patrocinador confirmado.
 
-Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
 
 ## Actualización de conocimiento — 20 de Doravia, Año 3
 
@@ -89,4 +89,33 @@ Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_A
 - **Ruta Egg:** solo propuesta abierta; no existe solicitud a Aldric, permiso, misión ni evaluación concluida.
 - **Gran Sabio:** Great Sage/Raphael es correspondencia hipotética. No tiene acceso automático a G1, Sawardo, Torre, Nodos o Aguja.
 
-Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## Actualización de conocimiento — 30 de Ámbar, Año 3
+
+- **Serath, Aria, Haruto, Leo, Ren, Biro, Amane, Misa, Jasmine, Ryu y Kenji:** conocen que Max huyó tras el caso Rowan/Efraín y participaron en la búsqueda. Sus niveles de detalle no deben igualarse sin escena.
+- **Público de Valthera:** conoce a Dragon Mask como luchador; no posee prueba canónica de que sea Max.
+- **Nimra:** conoce a Kiryu/Dragon Mask profesionalmente, pero no Sawardo ni su red completa de habilidades.
+- **San Jerónimo:** conoce al protector/fundador visitante a través de tradición e instituciones; la extensión exacta de su identificación con Max debe jugarse en escena.
+- **Gran Sabio:** no accede a Sawardo, Chronos, G1, Torre de los Nombres, Nodos ni Aguja Muerta.
+- **Presente en la habitación:** Max, Serath, Aria, Misa, Amane y Jasmine conocen el mensaje visible de Chronos. Su interpretación sigue abierta.
+
+### Corte de las 10:22
+
+- **Max, Serath, Aria, Misa, Jasmine, Ryu, Kenji, Haruto, Leo, Ren y Biro:** conocen el parecido entre Max y Elian, su edad declarada, su procedencia local y su detención temporal parcial. Solo manejan hipótesis.
+- **Elian:** conoce sus límites, relatos de su abuelo, el archivo y la caja. No conoce su genealogía temporal.
+- **Secreto exclusivo del narrador:** respaldo independiente de Max a los 23 años y descendencia hasta Elian.
+- **Desconocen el secreto:** Max, Serath, Aria, Misa, Amane, Jasmine, Ryu, Kenji, Haruto, Leo, Ren, Biro, Gran Sabio, Elian, Aldoria y el público.
+
+## Extensión autoral del chat — conocimiento que no debe adelantarse
+
+- **Conocimiento recién revelado en Ventisca 9–10:** la caja, el Galaxy Y, los registros visibles de los fundadores y los archivos de viaje de Max23 fueron vistos por Max, Elian, Nicanor y las familias presentes. La mochila `MAX_NO_TOCAR` fue abierta e inventariada durante Ventisca posterior; los objetos desconocidos y cualquier colaborador externo siguen siendo secretos.
+- **Regla diegética pendiente de demostración:** los objetos de KURO-NO no conceden invencibilidad automática. Su resultado depende del usuario, su imaginación, compatibilidad, entrenamiento, responsabilidad, posición, coste y mantenimiento.
+- **No convertir en hecho:** que exista un colaborador isekai concreto, que las cámaras superiores estén exploradas o que algún personaje posea un artefacto D&D de rareza alta. KURONO sí está activada y cuenta con dieciséis primeras pruebas al presente rector.
+
+## Legado de San Jerónimo — partición de conocimiento al día 26
+
+- **Conocimiento público/local:** las seis familias conocen la memoria visible de Tadeo, Beatriz, Amaru, Luz, Salvador y Pilar; saben que KURONO funciona y que sus pruebas exigen consentimiento, competencia y coste.
+- **Conocimiento del grupo de Aldoria:** conocen la enseñanza de moldeo de maná, la adaptación colectiva, los límites de las recompensas y la recuperación física de Max; no conocen automáticamente cada secreto familiar.
+- **Secreto del narrador:** la línea independiente de Max23, su relación genealógica con Elian y el alcance completo del protocolo de Chronos. No adelantarlo por parecido físico, Gran Sabio o intuición.
+- **Regla:** el expediente [[ARCO_POST_DRAGON_MASK_Y_LEGADO_SAN_JERONIMO]] organiza estos estratos; una síntesis no transfiere conocimiento entre personajes.

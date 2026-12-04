@@ -4,8 +4,9 @@
 
 - **Nombre:** Serath Vale.
 - **Rango y Oficio:** Comandante Suprema de la Guardia Real de Aldoria (Royal Guard); comandante militar supremo del reino; esposa de Max Josemar Gutiérrez.
+- **Compensación de mando:** **1.500 oro mensuales** como asignación personal de la Corona (**1.200 oro** de sueldo base + **300 oro** de responsabilidad, riesgo y disponibilidad). Equivale a **18.000 oro anuales**; es patrimonio de Serath, separado de Max y del presupuesto operativo de la Guardia.
 - **Linaje:** Hija biológica no reconocida de Su Majestad el Rey **Aldric Theron** (secreto de Estado absoluto que preserva con discreción de Estado). Conoce su origen y es medio hermana biológica de los príncipes Caelan y Rowan Theron; desconoce que ambos príncipes también conocen la verdad.
-- **Edad / Cumpleaños:** **33 años** (nacida el 31 de Floris; cumplió 33 el 31 de Floris de Año 2).
+- **Edad / Cumpleaños:** **34 años** al corte de 8 de Ventisca, Año 3 (nacida el 31 de Floris; cumplió 34 el 31 de Floris de Año 3).
 - **Apariencia física canónica:**
   - **Peinado y cabello:** Luce exactamente con el corte y peinado de **Ada Wong de Resident Evil** (corte bob corto/asimétrico, impecablemente pulcro, elegante y táctico). Su cabello es de color **negro azabache profundo**.
   - **Rostro y mirada:** Posee esa misma **mirada penetrante, inteligente, calculadora y serena** de Ada Wong; ojos afilados que analizan el entorno en fracciones de segundo y despojan a sus interlocutores de cualquier máscara.
@@ -41,7 +42,7 @@
 - Matrimonio canónico con Max Josemar Gutiérrez; integración de sus vidas sin renunciar a su mando militar supremo ni a su apellido.
 - El primer aniversario, **17 de Cosecha**, pasó inadvertido: Serath y Max estaban completamente ocupados y ninguno recordó la fecha. No se inventa una discusión, celebración tardía ni agravio entre ellos.
 - Participación en palcos reales de las obras de Editorial Estrella Verde (*Austin Powers*, *¿Qué pasó ayer?*).
-- Cumpleaños de 33 años el 31 de Floris.
+- Cumpleaños de 34 años el 31 de Floris del Año 3.
 
 ### Año 3 (Bruma a Verdalia)
 - Respaldo a la culminación del Festival Internacional de la Cerveza.
@@ -194,4 +195,26 @@
 - Serath sostuvo a Max antes del estreno, respetó sus nervios y mantuvo la intimidad matrimonial fuera de la mirada pública. El humor de pareja sigue siendo afectuoso: Max bromea y ella corta la escalada con un «Max…» cuando corresponde.
 - El estreno terminó sin incidentes; su presencia pertenece al círculo de apoyo y no la convierte en portavoz de una obra que conserva autoría colectiva.
 - No hay embarazo confirmado ni salto temporal que lo suponga. El almuerzo familiar con Aldric y Thalion sigue reservado para el 25 de Doravia.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y [[CALENDARIO_MUNDIAL_CANONICO]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[CALENDARIO_MUNDIAL_CANONICO]].
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Serath organizó una búsqueda marítima persistente a bordo del barco **Serath-Maru** con Aria, Haruto, Leo, Ren, Biro, Amane, Misa, Jasmine, Ryu y Kenji.
+- Llegó a San Jerónimo y trató de abrazar a Max; Chronos lo hizo desaparecer ante ella. Diez minutos después presenció su retorno desangrado y pidió a Misa que lo salvara.
+- Durante catorce días permaneció cerca sin perder mando ni criterio. Ama a Max, pero no existe perdón instantáneo por la huida ni por lo ocurrido con Rowan/Efraín.
+- **Estado actual:** junto a la cama cuando Max despierta. Su reacción debe ser extensa, íntima y coherente; conserva humor matrimonial cuando la crisis lo permita, no como caricatura regañona.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+### Continuación hasta las 10:22
+
+- Escuchó a Max sin perdonar en nombre de Rowan o Efraín, sostuvo su duelo por las personas del pasado y protegió su recuperación.
+- Sabe que Elian se parece a Max y tiene una habilidad temporal; no conoce su genealogía secreta.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## ADDENDUM DE ESTADO — 26 DE VENTISCA, AÑO 3
+
+- Serath presenció el regreso físico de Max después de la rehabilitación con Sawardo + Diavolo. Sigue herida por la desaparición, Rowan y Efraín; no hay perdón automático.
+- Max volvió a cocinar, bromear y reír. Serath puede acompañarlo y confrontarlo, pero conserva mando, criterio y derecho a no aceptar una explicación incompleta.
+- Completó una primera prueba de KURONO y conserva un **Escudo Atrapahechizos**. El objeto requiere prueba y límites propios; no equivale a invulnerabilidad ni se ha probado su rendimiento en combate.
+- La confusión visual con Adela pertenece a la historia de Max23 y no crea identidad compartida, parentesco ni una obligación para Serath.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]] y [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3]].

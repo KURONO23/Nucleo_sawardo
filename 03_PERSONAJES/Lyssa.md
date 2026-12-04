@@ -1,9 +1,16 @@
 # Lyssa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Lyssa#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Lyssa#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Lyssa.
 - **Oficio y Rango:** Arquera de élite; guardiana de Gutiérrez Estate y aventurera de **Rango Oficial A del Gremio**.
+- **Edad vigente — 8 de Ventisca, Año 3:** **30 años**. Cumpleaños: 22 de Ventisca; cumplirá 31 cuando llegue esa fecha. Edad normalizada del canon derivado; no confundirla con Lyra Swiftwind.
 - **Origen:** Menor de cinco hermanos; forjó su camino con tenacidad para destacar por mérito propio.
 - **Apariencia:** Joven ágil de complexión esbelta y mirada concentrada, ropajes de cuero oscuro ceñidos para el tiro sin fricción, carcaj ergonómico y arco compuesto finamente calibrado.
 - **Personalidad:** Competitiva, observadora, silenciosa y orientada a la precisión matemática y verificable. Busca validación mediante resultados indiscutibles sin perder jamás la disciplina marcial.
@@ -16,7 +23,7 @@
 - **Anhelo personal confirmado:** De niña su mayor anhelo era tener *«un arco que fuera mío»*. Al integrarse a la finca y comparar su equipo con el arco de Jasmine, reafirmó su deseo de forjar su propia identidad técnica sin copiar a nadie.
 - **En patrulla:** Ojos en constante barrido de alturas y sombras; se comunica mediante señas precisas con Torin y Kael.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Gutiérrez Estate y enlaces de vigilancia en Aldoria y Thornhaven.
 - **Responsabilidad actual:** Guardia perimetral de la finca y cobertura de altura en los almacenes del Consorcio.
@@ -103,7 +110,7 @@ Fuente: `00_FUENTES/historia_original/AÑO_1/02_01_Bruma_a_18_Bruma_y_05_Solalto
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` coordinar vigilancia ágil y logística urbana. `Ambición:` dirigir una red de enlaces civiles que anticipe problemas sin militarizar la ciudad. `Vínculo:` Torin y comerciantes de Aldoria. `Obstáculo / hito:` resolver un incidente de ruta sin esperar una orden central.

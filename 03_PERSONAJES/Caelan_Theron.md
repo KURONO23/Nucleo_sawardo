@@ -1,9 +1,15 @@
 # Príncipe Caelan Theron — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Caelan_Theron#ADDENDUM DE DESARROLLO — OBSERVACIÓN DISCRETA DE ROWAN HASTA EL 15 DE SOLALTO, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Caelan Theron es príncipe heredero, hijo mayor de Aldric y hermano de Rowan. Es formal, disciplinado, competente en lo militar y paciente en diplomacia. Conoce en secreto que Serath es su media hermana biológica mayor; Serath y Aldric todavía no saben que Caelan conoce la verdad.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Su estado confirmado incluye el servicio de Dravenn y apoyo a la estabilidad de Aldoria; no hay escena individual posterior al 5 de Verdalia que fije una nueva acción.
 
 ## CRONOLOGÍA CANÓNICA
@@ -52,7 +58,7 @@ En Dravenn combina coordinación con procedimiento: trabaja con Astrid y formali
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Propuso revisar el efecto de una disposición comercial sobre pequeños comerciantes. Su crecimiento como heredero pasa por evaluar consecuencias fuera de la corte antes de defender una medida.
 - **Ruta autónoma vigente:** `Meta:` aprender administración y escuchar a sectores que no son corte. `Ambición:` ser heredero con criterio propio, no una copia de Aldric. `Vínculo:` Rowan y tutores políticos. `Obstáculo / hito:` defender una propuesta ante un consejo dividido.

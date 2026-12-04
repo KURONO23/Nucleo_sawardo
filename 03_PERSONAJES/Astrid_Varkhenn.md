@@ -1,9 +1,15 @@
 # Lady Astrid Varkhenn — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Astrid_Varkhenn#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Astrid_Varkhenn#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Lady Astrid Varkhenn, también Astrid Halvern en ámbito artístico, es dravenniana, hermana menor del heredero de Rocahalda, guerrera de rango A consolidado, diplomática de montaña y líder de delegación. Es frontal, leal y resistente; su humor y disciplina son parte de su identidad, no una máscara teatral.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Su estado confirmado es el de representante dravenniana, aliada de Serath y Max y figura de la crisis de Dravenn. No hay una escena individual posterior que establezca una acción nueva al 5 de Verdalia.
 
 ## CRONOLOGÍA CANÓNICA
@@ -57,7 +63,7 @@ Insiste en usar el escudo durante toda la secuencia de Dunk y Egg: la utilería 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` representar a Dravenn y mantener sus delegaciones seguras. `Ambición:` unir fuerza marcial y diplomacia cultural. `Vínculo:` Maeve, Selene y la montaña. `Obstáculo / hito:` respaldar una iniciativa cultural que no controle.

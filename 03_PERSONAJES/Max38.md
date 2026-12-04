@@ -1,7 +1,13 @@
 # Max38
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte histórico de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Para el presente rector usar [[CURRENT_STATE_26_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Max38#ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
-Max Josemar Gutiérrez tiene 39 años cronológicos, fue ingeniero terrestre y es aventurero rogue/espadachín de rango S. Sawardo es su habilidad, no una persona. El jugador conserva control exclusivo de sus decisiones, pensamientos, acciones y sentimientos; ninguna ficha puede decidir por él.
+Max Josemar Gutiérrez fue ingeniero terrestre y es aventurero rogue/espadachín de rango S. Tiene 40 años cronológicos al corte del 26 de Ventisca; la estabilización biológica de Chronos quedó en 39. Sawardo es su habilidad, no una persona. El jugador conserva control exclusivo de sus decisiones, pensamientos, acciones y sentimientos; ninguna ficha puede decidir por él.
 
 ## RELACIONES VIVAS
 - Aria: partner independiente, asesora y freno ético.
@@ -18,7 +24,7 @@ La fuente primaria en `00_FUENTES/historia_original/` es autoridad final; consul
 
 > **Corte histórico de este bloque:** 5 de Verdalia, Año 3. Max Josemar Gutiérrez, 39 años, actúa bajo la cobertura Marcos; el jugador conserva control exclusivo de sus decisiones, pensamientos y sentimientos.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 
 - Desayuno en Gutiérrez Estate con Serath y Aria; la operación Marcos permanece abierta y Yuki conserva dirección estratégica de su propio frente.
 - Liquidez conciliada: 905.905 oro. Los negocios, Esmeralda y la administración continúan bajo responsables propios; Max no puede atribuirse su trabajo autónomo.
@@ -218,7 +224,7 @@ Viaja con Los Ventura y las tres comerciantes, proyecta autoridad en puertas de 
 
 Declara que no desea guerras, gobierno ni cruzadas demoníacas; acepta ayudar solo ante males verdaderamente inhumanos y por conducto del gremio. Pide recuperar su apellido Gutiérrez, diseña el sigilo de House Gutiérrez y acepta privilegios reales/Letter of Marque. La decisión convierte su identidad legal y relación con la Corona en hechos de cierre, no en hipótesis (fuente primaria inicial: `00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`).
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 `CANON_CONFIRMADO`: día 32, después de 13:36, salón privado de una taberna del distrito alto de Aldoria. Tras obtener permiso de Aldric, salió con sus amigos para descansar antes de volver al palacio. Brindó por conservar los momentos compartidos y pidió sus impresiones de la audiencia. La última respuesta fue la lectura de Jasmine sobre Serath; Max todavía no ha reaccionado. Condición física sin lesión aguda descrita.
 
@@ -337,7 +343,7 @@ Durante la operación Marcos, Max mantiene la cobertura sin llevar G1 encima. `D
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Cerró la fase útil de la cobertura Marcos, aprendió de Halven, participó en la revisión documental de Ravenwood, conversó con Cecilia/Mizuki, dejó abierta con Kira una disponibilidad gremial auténtica y volvió a su matrimonio. Recupera el control el 1 de Lluvia: no es empleado permanente de Casa Ardel y sus decisiones pendientes siguen reservadas al usuario.
 - **Ruta del jugador — `PENDIENTE`:** decidir el cierre con Halven, revisar con Natalia el balance sin inventar cifras, elegir cuánto apoyo externo dar a Ravenwood y determinar los siguientes pasos de G1, la cámara histórica y el Gremio. Ninguna de esas decisiones se ejecuta fuera de cámara.
@@ -376,13 +382,38 @@ Durante la operación Marcos, Max mantiene la cobertura sin llevar G1 encima. `D
 
 - Max llegó al estreno de *Mi fin de semana con el muerto* como integrante activo de Los Cinco del Barril. La obra cerró sus cuatro actos y quince escenas con el final aprobado; el telón quedó abierto mientras el público aplaudía.
 - Conserva su voz bromista y participativa: habla en cada bloque en el que está presente, sostiene la relación con Serath y no delega al narrador sus decisiones trascendentales. La carta de Kazuki fue leída y la respuesta permanece deliberadamente aplazada.
-- La liquidez posterior a la misión y a la venta de materiales queda **PENDIENTE_DE_CONCILIAR** por tres tasaciones incompatibles; no se incorpora taquilla ni se escoge una cifra en su nombre.
+- La tasación administrativa posterior fija **42.120 oro** para el lote de materiales de Doravia; las variantes de 27.450 y 21.240 quedan como historial descartado. Con las dos misiones S y los gastos de Doravia, la referencia personal administrativa queda en **968.005,3 oro**. La bolsa Dragon Mask y los negocios retenidos permanecen separados.
 - **Punto actual:** 18 de Doravia, 23:04, Teatro Estrella Verde, sobre el escenario con Goran, Haruto, Biro y Darian.
-- **Fuente:** [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y [[CURRENT_STATE_18_DORAVIA_AÑO3]].
+- **Fuente:** [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[CURRENT_STATE_18_DORAVIA_AÑO3]].
 
 ## ADDENDUM DE ESTADO — 20 DE DORAVIA, AÑO 3
 
 - Max conoce directamente la convivencia Rowan–Efraín–Gran Sabio y mantiene el control de sus propias decisiones. Rechaza eliminar, transferir o evolucionar a nadie sin comprender el coste.
 - Participó activamente en el análisis con Haruto, Siri, Mizuki, Yuki, Leo, Ren y Aria. Las cinco alternativas finales permanecen abiertas.
 - La ruta Egg es una propuesta posible, no una decisión de Max ni una solicitud enviada a Aldric.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Max confinó a Efraín dentro de Rowan mediante `ACTC-ROWAN-01`; no lo mató ni borró. La culpa lo llevó a abandonar Aldoria y peregrinar por Valthera.
+- Usó `Kiryu` como alias privado y `Dragon Mask` como identidad pública de lucha. Nimra Dov fue su manager; Mara Veylen retuvo el título. Max abandonó el personaje sin despedirse.
+- Chronos lo llevó a la fundación de San Jerónimo durante años subjetivos. Ayudó a la comunidad y volvió diez minutos externos después, gravemente herido tras Null Field.
+- Misa lo estabilizó y permaneció inconsciente catorce días. El 30 de Ámbar, Chronos canalizó su Reversi, fijó su edad biológica en 39 años y mostró «NECESITABAS SANAR».
+- **Estado actual:** consciente solo en parte, físicamente no autorizado para caminar o combatir, en la casa-taller Gutiérrez con Serath, Aria, Misa, Amane y Jasmine. Preguntó si San Jerónimo seguía en pie.
+- Su culpa sigue abierta. No decidir por él confesión, huida, uso de poderes, perdón o regreso a Aldoria.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]], [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+### Continuación hasta las 10:22
+
+- Max habló de su miedo, lloró ante Ryu y Kenji, preguntó por Aldoria y por los años subjetivos. Su alegría no regresó y la culpa por Efraín no fue resuelta.
+- Durmió por orden de Misa y conoció por la mañana a Elian. Protegió al joven de ser tratado como experimento, pero desconoce el secreto de Chronos.
+- La lista final de cinco opciones continúa sin elegir.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## ADDENDUM DE ESTADO — 26 DE VENTISCA, AÑO 3
+
+- El bloque anterior conserva el estado histórico del 30 de Ámbar y no debe leerse como presente: Max ya no está en recuperación inicial.
+- Después de despertar, activó Sawardo y utilizó Diavolo dentro de Sawardo para sueño, alimentación, marcha, coordinación y rehabilitación durante aproximadamente veinticuatro días subjetivos. No empleó Reversi para esa rehabilitación, no combatió y no salió de San Jerónimo.
+- Volvió a caminar, cocinó para Serath, Aria y Misa, bromeó y rió. La recuperación física no elimina la culpa por Efraín/Rowan ni autoriza al narrador a decidir sus respuestas trascendentales.
+- **Estado vigente:** 26 de Ventisca, día continuo 985, 21:56; 40 años cronológicos, Sawardo/Reversi/Diavolo inactivos al corte, control exclusivo del usuario.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]] y [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3]].

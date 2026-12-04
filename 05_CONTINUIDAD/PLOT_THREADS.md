@@ -191,14 +191,14 @@ Ambos frentes pueden avanzar en paralelo: tecnología mantenible e institución 
 | **Rowan–Efraín–Gran Sabio** | `OBSERVACIÓN PALACIEGA` | Usar solo información pública; no revelar la consulta clasificada. |
 | **Corven–Severin–Veylan** | `SEPARADOS / ABIERTOS` | Buscar evidencia primaria sin fusionar identidades ni patrocinadores. |
 | **Biro–Vivienne y parejas jóvenes** | `VIDA AUTÓNOMA` | Dar escenas y decisiones propias sin usar G1 como atajo romántico. |
-| **Festival Infantil Año 3** | `EVENTO FIJO / FONDO CAPITALIZADO` | Edición del 4 de Otoño, Año 3 con techo restringido de **15.000 oro**. Preparar programa y proveedores; recuperar el fondo sin cobrar la participación infantil esencial. |
+| **Festival Infantil Año 3** | `CELEBRADO AUTÓNOMAMENTE / CIERRE PENDIENTE` | Se realizó el 4 de Otoño / 4 de Cosecha mientras Max estaba fuera. Falta reconstruir la jornada, resultados, protección de fondos y qué información se mantuvo fuera de su alcance. |
 | **Festival de la Cerveza Año 4** | `EVENTO FIJO / FONDO CAPITALIZADO` | Edición reservada para 22–24 de Bruma, Año 4, con techo de **24.000 oro**. Gastar solo contra partidas aprobadas y reponer el fondo con los ingresos del propio evento. |
 | **Estreno de Mi fin de semana con el muerto** | `FECHA FIJADA / PREPARACIÓN FINAL` | Goran fijó el 18 de Doravia, 20:00, Teatro Estrella Verde. Contratar, vestir, probar luces y conservar el final inamovible. |
 | **Almuerzo familiar Aldric–Thalion** | `FECHA RESERVADA / VIDA FAMILIAR` | Reunión fijada para el 25 de Doravia. Mantener el pacto familiar sin resolver asistentes, menú o conversación fuera de escena. |
 | **Haruto–Leo–Ren** | `MISIÓN B COMPLETADA / PROGRESIÓN ACTIVA` | El registro gremial atrasado 43/25/28 fue corregido contra las fichas vigentes: Haruto 46→47, Leo 30→31 y Ren 33→34; recompensa 1.200 oro repartida entre ellos. Aceptar nuevas misiones sin estancamiento. |
 | **Cierre mensual de Doravia** | `DETENIDO — DECISIÓN DEL USUARIO` | No avanzar después del 1 de Doravia hasta recibir la siguiente elección de Max. |
 
-## Hilos vigentes — 18 de Doravia, Año 3, 23:04
+## Hilos históricos — 18 de Doravia, Año 3, 23:04 (NO OPERATIVOS)
 
 | Hilo | Estado | Próximo paso exacto |
 |---|---|---|
@@ -216,7 +216,7 @@ Ambos frentes pueden avanzar en paralelo: tecnología mantenible e institución 
 | **Rowan–Efraín–Gran Sabio / separación** | `ACTIVO / ALTERNATIVAS ABIERTAS` | Max conoce la fusión. No elegir separación, transferencia, contrato corporal o evolución sin nueva decisión. |
 | **Ruta Egg de Aldoria** | `SEMILLA / PENDIENTE DE MAX Y ALDRIC` | Propuesta de misiones sociales y prácticas, posiblemente de incógnito. No hay solicitud, permiso, misión ni evaluación concluida. |
 
-## Hilos vigentes — 20 de Doravia, Año 3, 17:17
+## Hilos históricos supersedidos — 20 de Doravia, Año 3, 17:17 (NO OPERATIVOS)
 
 | Hilo | Estado | Próximo paso exacto |
 |---|---|---|
@@ -226,3 +226,72 @@ Ambos frentes pueden avanzar en paralelo: tecnología mantenible e institución 
 | **Recepción del estreno y teatro** | `FAVORABLE / RECEPCIÓN ABIERTA` | Medir demanda, crítica, reposiciones y contratos sin sumar taquilla ni fundar una productora. |
 | **Finanzas de Doravia** | `PENDIENTE_DE_CONCILIAR` | Mantener cifras anteriores y no registrar ingresos teatrales no demostrados. |
 | **Cierre mensual** | `MES ABIERTO` | Continuar hasta el 31 de Doravia; no declarar `CERRADO_Y_PROPAGADO`. |
+
+## Hilos vigentes — 30 de Ámbar, Año 3, 10:22
+
+| Hilo | Estado | Próximo paso exacto |
+|---|---|---|
+| **Recuperación de Max** | `CRÍTICO / DESPIERTO PARCIAL` | Misa decide si puede incorporarse; no activar combate, viaje o poderes automáticamente. |
+| **Max–Serath–Aria** | `REUNIDOS / HERIDOS` | Permitir reacción extensa, sin perdón instantáneo ni reducción de Aria. |
+| **Rowan–Efraín** | `ACTC-ROWAN-01 ACTIVO` | Efraín sigue suspendido; cualquier revisión exige escena y decisión trascendental de Max/Rowan. |
+| **Chronos** | `INACTIVO / MENSAJE EMITIDO` | Investigar «NECESITABAS SANAR» sin asumir voluntad humana o viaje controlable. |
+| **San Jerónimo** | `INTACTO / EFECTO MARIPOSA ESTABLE` | Verificar cambios institucionales y costes sin convertir el pueblo en utopía. |
+| **Dragon Mask** | `IDENTIDAD ABANDONADA / LEYENDA ABIERTA` | Nimra queda como manager histórica; Mara y Naila pueden avanzar por ruta propia. La identidad real sigue sin confirmación pública. |
+| **Finanzas** | `PENDIENTE_DE_CONCILIAR` | Natalia, Elise y Vivienne deben reconstruir premios y gastos antes de fijar saldo. |
+| **Cierre de Ámbar** | `DÍA 30 / MES ABIERTO` | No cerrar antes del día 31. |
+| **Elian y el respaldo de Chronos** | `ACTIVO / SECRETO DEL NARRADOR` | Conocer a Elian sin convertirlo en experimento; archivo y caja requieren permiso; genealogía no revelada. |
+| **Reposo de Max** | `URGENTE / DECISIÓN PENDIENTE` | La lista de las 10:22 sigue sin elegir; Misa mantiene autoridad médica. |
+
+## Extensión autoral acordada — San Jerónimo, KURONO y objetos
+
+| Hilo | Estado | Próximo paso exacto |
+|---|---|---|
+| **Caja heredada / mochila de Max 23** | `ABIERTA PARCIALMENTE / CUSTODIA FAMILIAR` | Distribuir copias del archivo visible; no abrir `MAX_NO_TOCAR` ni conectar a sistemas clasificados. |
+| **KURONO** | `CANON DERIVADO / NO ACTIVADO` | Diseñar una prueba de compatibilidad; no activar la dungeon ni entregar artefactos automáticamente. |
+| **Ruta del Caminante** | `SEMILLA AUTORAL` | Preparar una ruta individual para quien quiera salir de San Jerónimo sin presentar la partida como abandono. |
+| **Agencia de los objetos** | `REGLA FIJADA` | Registrar usuario, competencia, imaginación, compatibilidad, coste, límite y consecuencia de cada recompensa. |
+| **Objetos D&D/Pathfinder** | `CATÁLOGO / ADAPTACIÓN INTERNA` | Usarlos solo mediante escena de hallazgo, prueba o recompensa; la Bolsa Dimensional de Max no se duplica. |
+## Auditoría histórica — 10 de Ventisca, Año 3
+
+| Frente | Estado | Próximo paso |
+|---|---|---|
+| Vida de Natalia, Elise y Vivienne | 🟢 Administración y negocios siguen operando; cifras posteriores requieren asiento | Natalia presenta libro separado de negocios, festivales y tesorería personal |
+| Política de Aldoria | ◌ Palacio conoce herida/ataque; casas rivales y Corven no tienen acción confirmada | Registrar una primera acción trazable, sin declarar golpe o auditoría ya ocurridos |
+| Ravenwood–Ardel–Veylan | ◌ Investigación documental activa, sin patrocinador final | Mantener cadena de custodia y separar Corven, Veylan, Veyra y Ravenwood |
+| Festival Infantil | ✅ Fecha fija cumplida; celebración autónoma confirmada, acta y cierre financiero faltantes | Natalia reconstruye el evento y decide cuándo enviar noticias a Max |
+| Festival de la Cerveza | ⚠️ Fondo restringido y operación histórica; cierre posterior pendiente | Conciliar proveedores, ventas y saldo restringido |
+| Dragon Mask | 🟢 Dinero exclusivo de Max, ganado a puño limpio en Valthera; Nimra ya no participa | No mezclar con Aldoria, sus negocios ni fondos restringidos |
+| Teatro | ✅ Estreno cerrado el 18 de Doravia | Registrar crítica, taquilla y reposición solo con evidencia |
+| San Jerónimo / KURONO | 🟢 Comunidad aprende; archivo visible catalogado y `MAX_NO_TOCAR` cerrada | Consentimiento, prueba de compatibilidad y no activación automática |
+
+Auditoría detallada: [[AUDITORIA_VIDA_AUTONOMA_ALDORIA_DORAVIA_VENTISCA_AÑO3]].
+
+## Hilos históricos — 10 de Ventisca, Año 3 (día continuo 969)
+
+| Hilo | Estado | Próximo paso exacto |
+|---|---|---|
+| **Caja de San Jerónimo** | `ABIERTA CON PERMISO / ARCHIVO VISIBLE` | Distribuir copias y decidir qué recuerdos quedan públicos o privados; no abrir `MAX_NO_TOCAR` por inercia. |
+| **KURONO** | `CANON DERIVADO / NO ACTIVADO` | Diseñar una prueba en papel o una compatibilidad gradual; no explorar la mazmorra ni entregar recompensas automáticamente. |
+| **Max23 y Adela Salazar** | `REGISTRO HISTÓRICO CONFIRMADO` | Reconstruir la vida de Adela y su descendencia sin fusionarla con Max39 y Serath. |
+| **Nicanor Gutiérrez** | `CUSTODIO ACTIVO` | Organizar un archivo distribuido con consentimiento de las seis familias; edad no fijada. |
+| **Elian** | `AGENCIA PROPIA / ARCHIVO COMPARTIDO` | Decidir qué parte de la memoria familiar quiere custodiar y qué camino desea seguir. |
+| **Ren y Eloy** | `INTUICIÓN ESTRUCTURAL / SIN CONFIRMACIÓN` | Catalogar líneas y materiales visibles sin llamar «ruina» a una hipótesis. |
+| **Aldoria y frentes autónomos** | `SIN NOTICIAS PARA MAX` | Mantener avances fuera de cámara sin inventar comunicación, ingresos o decisiones políticas nuevas. |
+| **Gran Sabio / Rowan–Efraín** | `ACTC-ROWAN-01 / SEPARADO DEL HILO` | No introducir Gran Sabio en San Jerónimo; cualquier cambio exige escena y decisión propia. |
+
+### Guardarraíl histórico del corte
+
+El estado rector histórico era 10 de Ventisca. El archivo de Max23 se había visto solo en los vídeos enumerados en `DELTA-RP-039`; las escenas posteriores quedan documentadas en [[CURRENT_STATE_26_VENTISCA_AÑO3]].
+
+## Hilos vigentes — 26 de Ventisca, Año 3 (día continuo 985)
+
+| Hilo | Estado | Próximo paso exacto |
+|---|---|---|
+| **Caja de San Jerónimo** | `ARCHIVO VISIBLE / MAX_NO_TOCAR INVENTARIADA` | Mantener los objetos desconocidos sin activar y registrar decisiones familiares. |
+| **KURONO** | `16 PRIMERAS PRUEBAS COMPLETADAS` | Documentar compatibilidad y rutas individuales; no abrir cámaras superiores sin escena. |
+| **Legado de San Jerónimo** | `ESCUELA COMUNITARIA ACTIVA` | Mantener moldeo de maná, oficios, archivos y adaptación colectiva sin convertirlos en niveles automáticos ni propiedad de Max. |
+| **Max23 y Adela Salazar** | `REGISTRO HISTÓRICO CONFIRMADO` | Separar su legado familiar de la identidad de Max39 y Serath. |
+| **Elian** | `AGENCIA PROPIA / SECONDA EN DESARROLLO` | Probar límites con Aria, Amane y Misa sin sustituir su decisión. |
+| **Ren y Eloy** | `INTUICIÓN ESTRUCTURAL / SIN CONFIRMACIÓN` | Catalogar líneas y materiales sin llamar «ruina» a una hipótesis. |
+| **Aldoria y frentes autónomos** | `SIN NOTICIAS NUEVAS PARA MAX` | Mantener vida autónoma sin inventar comunicación, ingresos o decisiones políticas. |
+| **Gran Sabio / Rowan–Efraín** | `ACTC-ROWAN-01 / SEPARADO DEL HILO` | No introducir Gran Sabio en San Jerónimo; cualquier cambio exige escena propia. |

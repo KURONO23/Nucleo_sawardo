@@ -1,10 +1,10 @@
 # Haruto Kazagami — Ficha Canónica Completa
 
 ## Identidad estable
-Haruto Kazagami es reencarnado japonés de 18 años, aventurero A y portador de 《Adaptación》, katana de rayo y la interfaz Siri. Es compañero de Los Cinco del Barril y pareja formal de Liora; su identidad no se reduce a haber sido utilizado por Mizuki ni a ser protegido de Max.
+Haruto Kazagami es reencarnado japonés de **19 años**, aventurero A y portador de 《Adaptación》, katana de rayo y la interfaz Siri. Es compañero de Los Cinco del Barril y pareja formal de Liora; su identidad no se reduce a haber sido utilizado por Mizuki ni a ser protegido de Max.
 
 ## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
-Mantiene pareja formal con Liora, participa en Torre/Vaelor y ha aceptado las disculpas de Mizuki sin conceder perdón total. Tiene 18 años; cumplirá 19 el próximo 1 de Floris.
+Mantiene pareja formal con Liora, participa en Torre/Vaelor y ha aceptado las disculpas de Mizuki sin conceder perdón total. Tiene **19 años** tras su cumpleaños del 1 de Floris, Año 3.
 
 ## CRONOLOGÍA CANÓNICA
 - Año 2: consolida hogar y pareja con Liora; se integra a Los Cinco del Barril.
@@ -17,6 +17,13 @@ Mantiene pareja formal con Liora, participa en Torre/Vaelor y ha aceptado las di
 - Ren y Leo: compañeros jóvenes de reconocimiento; Haruto protege sin quitarles decisiones acotadas.
 - Max, Amane y Aria: vínculos de grupo e investigación, no sustitutos de su voz.
 - Mizuki: reparación inicial con límites vigentes.
+
+## ECONOMÍA SOCIETARIA — CORTE DE VENTISCA, AÑO 3
+
+- **Escala operativa atribuida desde Lluvia:** **600 oro/mes** por pruebas técnicas y control de lotes. La suma nominal hasta el 10 de Ventisca es **4.400 oro**; los recibos personales aún deben cotejarse. Véase [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]].
+- **Dividendo de Lluvia:** **1.600 oro** por su participación del 10%.
+- **Dividendo de Floris:** **2.000 oro**; dividendos cerrados Lluvia + Floris: **3.600 oro**.
+- Sus cobros de misiones, herrería, caravana y contratos de suministro son cuentas separadas; la nómina cervecera no reemplaza esos ingresos.
 
 ## RUTA AUTÓNOMA — `SEMILLA`
 Aprender a liderar salidas con Ren y Leo: enseñar retirada, registrar señales y permitir errores reversibles. No hay misión completada fuera de escena.
@@ -194,10 +201,16 @@ Haruto acepta la disculpa de Mizuki sin conceder perdón completo. Mantiene su p
 - Haruto cerró el tramo de entrenamiento y misión en **nivel 48, Rango A**. La evaluación S sigue pendiente; las lecturas atrasadas del gremio no crean niveles duplicados.
 - Su interfaz y Siri documentaron el uso de Paso Relámpago II y el combate no letal; conserva las técnicas de trueno como trabajo propio, no como copia automática de referencias externas.
 - Participó en el estreno como actor y colaborador de Los Cinco del Barril. Recibió y conserva su parte de recompensas; ese dinero no pertenece a Max.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y [[04_SISTEMAS/ADVENTURER_SYSTEM]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[04_SISTEMAS/ADVENTURER_SYSTEM]].
 
 ## ADDENDUM DE ESTADO — 20 DE DORAVIA, AÑO 3
 
 - Haruto participó con Siri en el análisis sin convertir la correspondencia Great Sage/Raphael en identidad confirmada. Su lectura es de alarma analítica, no de certeza metafísica.
 - Coopera funcionalmente con Mizuki; la reparación entre ambos continúa incompleta y no implica perdón automático.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## ADDENDUM — 30 DE ÁMBAR, AÑO 3, 10:22
+
+- Acudió al taller y usó referencias de viajes temporales como modelos comparativos, no como pruebas. No conoce el respaldo de Chronos.
+- Debe conservar curiosidad sin convertir a Elian en experimento ni afirmar genealogía.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

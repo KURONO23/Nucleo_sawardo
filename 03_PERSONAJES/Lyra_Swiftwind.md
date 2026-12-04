@@ -1,5 +1,11 @@
 # Lyra Swiftwind
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Lyra_Swiftwind#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Lyra_Swiftwind#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Lyra Swiftwind.
@@ -16,7 +22,7 @@
 - **En combate:** Silenciosa, concentrada y letal. Se comunica con silbidos cortos o señas de mano con Marcus Ashford.
 - **Comportamiento en escena confirmado:** Se presenta como arquera de rango B y responde con humor e interés genuino al primer encuentro con Max (`00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`, líneas 18541–18563).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Puestos fronterizos y tabernas gremiales de Aldoria.
 - **Responsabilidad actual:** Rastreo y tiro de cobertura en misiones de rango B en conjunto con Marcus Ashford.
@@ -102,7 +108,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener movilidad y apoyo en incursiones. `Ambición:` ser reconocida por su lectura de rutas, no solo por acompañar a Marcus. `Vínculo:` Marcus, Gareth y Biro. `Obstáculo / hito:` proponer una ruta propia con retirada clara.

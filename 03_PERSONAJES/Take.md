@@ -1,5 +1,11 @@
 # El Take («Take») — Ficha Canónica y Guía de Voz
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Take#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre completo:** Take (nombre de cariño y trato habitual entre sus amigos de Lima).
@@ -17,7 +23,7 @@
   > «¡Habla, causa! Así es la vida, papi... que no quede huella. Algún día volveremos a tomarnos unas chelas y a reírnos de la vida.»  
   — Memoria entrañable y dinámica viva entre Max y Take.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Tierra (Lima / Alta mar en cruceros internacionales).
 - **Estado ontológico:** Vive su vida terrenal en el recuerdo agradecido de Max; su sabiduría práctica inspira la camaradería de Los Cinco del Barril.
@@ -59,7 +65,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener su trabajo de casino y sus regresos a Lima. `Ambición:` conservar libertad y amistad sin quedar reducido al pasado de Max. `Vínculo:` Aysha, Docta y Graceskoll. `Obstáculo / hito:` cumplir una promesa o proyecto propio antes de la próxima visita.

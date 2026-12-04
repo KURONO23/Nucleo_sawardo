@@ -1,9 +1,15 @@
 # Branik Tor
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Branik_Tor#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Branik_Tor#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Branik Tor es actor cómico-dramático y atleta escénico aldoriano, de raíces fronterizas, conocido como Garran: gigante sentimental y devoto de la hermandad del barril. Su presencia física y voz grave son reales; su comedia une exceso, ternura y vulnerabilidad.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Es figura popular vinculada a la Compañía Goran, *El Festival de la Cerveza* y los Juegos del Barril. No hay escena individual posterior consolidada al 5 de Verdalia.
 
 ## CRONOLOGÍA CANÓNICA
@@ -90,7 +96,7 @@ La pareja escénica **Branik Tor / Perrin Doss** (Garran y Nim) se convirtió en
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener Garran y la conducción de eventos. `Ambición:` ser maestro de ceremonias con responsabilidad física y emocional. `Vínculo:` Perrin, público y cerveceros. `Obstáculo / hito:` moderar una celebración sin convertirla en espectáculo de fuerza.

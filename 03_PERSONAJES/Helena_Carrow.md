@@ -1,5 +1,11 @@
 # Helena Carrow
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Helena_Carrow#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Helena_Carrow#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Helena Carrow.
@@ -15,7 +21,7 @@
 - **En intimidad / círculo de Serath:** Cercana y relajada; demuestra que Serath conserva amistades e interlocutores que no dependen de su matrimonio ni de la cadena de mando marcial.
 - **Voz en fuente:** Conversación en palcos durante el estreno de *Austin Powers*, contrastando la sátira con el poder cultural de la Corona.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Distrito alto de Aldoria.
 - **Responsabilidad actual:** Relaciones sociales y observación de la opinión patricia sobre las iniciativas culturales del Consorcio Gutiérrez y la Corona.
@@ -80,7 +86,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` observar cambios culturales y políticos alrededor de la corte. `Ambición:` ser interlocutora con criterio propio. `Vínculo:` Serath, artistas y observadores. `Obstáculo / hito:` presentar un informe que contradiga una opinión popular.

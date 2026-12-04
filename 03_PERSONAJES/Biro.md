@@ -1,5 +1,13 @@
 # Biro
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Biro#ADDENDUM — 30 DE ÁMBAR, AÑO 3, 10:22]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **28 años**. Cumpleaños: 21 de Estival. Edad normalizada del canon derivado; su rango A, trayectoria de Los Ventura y autoría teatral se mantienen intactos.
+
 ## Identidad estable
 Biro es aventurero, tanque oficial A de Los Ventura, miembro de los Cinco del Barril y autor en aprendizaje. Es corpulento, frontal, leal y cálido: el humor no le quita criterio cuando debe proteger o cuidar logística. Su voz sigue diciendo lo que piensa y dejando a los demás con un «¿qué?», ahora también al servicio de una obra propia.
 
@@ -8,6 +16,13 @@ Biro es aventurero, tanque oficial A de Los Ventura, miembro de los Cinco del Ba
 - Max: mejor amigo y quien reconoce su autoría sin escribir por él.
 - Goran: mentor de estructura teatral, no coautor de *La tragedia del último barril*.
 - Darian y Haruto: compañeros del núcleo creativo; Ryu y Kenji reciben de él entrenamiento, humor y bienvenida familiar.
+
+## ECONOMÍA SOCIETARIA — CORTE DE VENTISCA, AÑO 3
+
+- **Escala operativa atribuida desde Lluvia:** **500 oro/mes** por catas y logística de barriles. La suma nominal hasta el 10 de Ventisca es **3.666,67 oro**; los recibos personales aún deben cotejarse. Véase [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]].
+- **Dividendo de Lluvia:** **1.120 oro** por su participación del 7%.
+- **Dividendo de Floris:** **1.400 oro**; dividendos cerrados Lluvia + Floris: **2.520 oro**.
+- La cerveza que Biro consume, prueba o comparte durante una escena no se descuenta automáticamente de su sueldo ni del de Max; los gastos de producción se registran en la cuenta de la compañía.
 
 ## FUENTES Y CORRECCIONES
 La autoridad final es `00_FUENTES/historia_original/`, complementada por [[MICROINTERACCIONES_PERSONAJES_A_I]] y los puntos de inflexión ya preservados en esta ficha. Las correcciones autorales prevalecen.
@@ -124,7 +139,7 @@ Forma de hablar en intimidad: reduce volumen, elimina fanfarronería y formula s
 - **Influencia de Austin:** el trabajo escénico amplía su repertorio emocional. Biro conserva la carcajada y la franqueza, pero aprende a sostener una pausa, leer una reacción del público y exagerar un gesto con intención. Esa disciplina alimenta después su escritura de *La tragedia del último barril*.
 - **Persistencia:** estas mejoras no dependen de que Max lo dirija en cada ensayo. Biro conserva entrenamiento, humor, vínculo con Ryu/Kenji y criterio autoral mientras la compañía prepara nuevas obras.
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 En el salón privado de una taberna del distrito alto con Max y sus amigos; participa en la comida, el brindis y las bromas posteriores a la audiencia. Rango oficial A (DELTA-RP-001).
 
@@ -157,7 +172,7 @@ Biro continúa puliendo un final sobrio para *La tragedia del último barril*. L
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Consolidó una idea de defensa basada en proteger posiciones y compañeros, aceptó instruir a Leo y encontró una formulación más madura para el corazón de La tragedia del último barril. Sigue siendo frontal y explosivo, pero baja el volumen cuando enseña o habla de afecto; la obra aún no se ha estrenado.
 - **Ruta autónoma vigente:** `Meta:` terminar _La tragedia del último barril_ y defender su voz. `Ambición:` ser autor dramático además de fuerza cómica. `Vínculo:` Goran, copistas y Darian; la compañía puede criticarlo sin apropiarse de la obra. `Obstáculo / hito:` avanzar de manuscrito y lectura privada hacia revisión y lectura pública; casting, ensayo general y estreno siguen pendientes de escena.
@@ -225,4 +240,9 @@ Biro continúa puliendo un final sobrio para *La tragedia del último barril*. L
 - Biro conserva la autoría de *La tragedia del último barril* y actuó como el noble de *Mi fin de semana con el muerto*. El gag de las bofetadas quedó en la ficción de la marioneta y no produjo agresiones reales.
 - El estreno terminó con aplausos y sin daños; la recepción económica y crítica sigue abierta.
 - Su cumpleaños y el barril de diez litros pertenecen a la continuidad social, no a una cuenta de Max sin asiento.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+## ADDENDUM — 30 DE ÁMBAR, AÑO 3, 10:22
+
+- Acompañó la investigación con humor contenido, sin resolver el origen de Elian ni reducirlo a un gag.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

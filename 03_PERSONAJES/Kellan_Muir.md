@@ -1,9 +1,15 @@
 # Kellan Muir — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Kellan_Muir#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Kellan_Muir#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Excombatiente del Ejército Real de Aldoria, con diez años de patrullas fronterizas, reconvertido en actor. De unos treinta y cinco años, espalda ancha y una cicatriz ligera en el cuello, interpreta al Capitán Draevorn. Su experiencia hace creíbles las armas, armaduras, fatiga y órdenes militares y la comparte con el elenco.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Es actor de la compañía y custodio práctico de la verosimilitud militar de Draevorn. No se documenta una escena individual posterior al corte vigente.
 
 ## CRONOLOGÍA CANÓNICA
@@ -44,7 +50,7 @@ La autoridad final es `00_FUENTES/historia_original/`; el registro de auditoría
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` consolidar al Capitán Draevorn y ampliar registros de espionaje escénico. `Ambición:` explorar papeles menos solemnes. `Vínculo:` Bram y Goran. `Obstáculo / hito:` defender un cambio de personaje ante la compañía.

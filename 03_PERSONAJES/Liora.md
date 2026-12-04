@@ -1,9 +1,15 @@
 # Liora — Ficha Canónica
 
-## Identidad estable
-Liora tiene 22 años, es exaventurera y encargada de La Rosa de Medianoche. Gestiona sala, inventario, espectáculos, proveedores y noches difíciles con independencia y humor afilado. Es novia oficial de Haruto desde el Día 418, no su apéndice ni una promesa de compromiso futuro.
+## ESTADO VIGENTE AL CORTE DE VENTISCA
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Liora#ADDENDUM DE ESTADO — 1–15 DE SOLALTO, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+## Identidad estable
+Liora tiene **23 años** al corte de 8 de Ventisca, Año 3; es exaventurera y encargada de La Rosa de Medianoche. Gestiona sala, inventario, espectáculos, proveedores y noches difíciles con independencia y humor afilado. Es novia oficial de Haruto desde el Día 418, no su apéndice ni una promesa de compromiso futuro.
+
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Mantiene La Rosa, su red laboral y su pareja con Haruto. Su cumpleaños del 17 de Floris todavía no ocurre. No existe compromiso ni boda confirmados.
 
 ## CRONOLOGÍA CANÓNICA
@@ -25,7 +31,7 @@ La fuente primaria en `00_FUENTES/historia_original/` y [[MICROINTERACCIONES_PER
 
 ## ADDENDUM DE EDAD — 26 DE BRUMA, AÑO 3
 
-- Edad vigente confirmada: **22 años**. Su siguiente cumpleaños, 17 de Floris, todavía no ha ocurrido.
+- Edad vigente confirmada: **23 años**. Cumplió años el 17 de Floris, Año 3.
 
 > **«Tengo tres idiotas: uno entra en pánico [Haruto], uno analiza demasiado [Ren] y uno convierte todo en objetivos [Leo Mercer]. Son buenos chicos... precisamente por eso no podemos dejarlos solos.»**  
 > — Liora hablando con una amiga sobre su plan de sacarlos a tener vida social
@@ -35,7 +41,7 @@ La fuente primaria en `00_FUENTES/historia_original/` y [[MICROINTERACCIONES_PER
 ## 1. IDENTIDAD Y PERFIL
 
 - **Nombre:** Liora.
-- **Edad / Apariencia:** 22 años. Joven aldoriana de cabello castaño oscuro, ojos vivaces, sonrisa pícara y presencia carismática.
+- **Edad / Apariencia:** 23 años. Joven aldoriana de cabello castaño oscuro, ojos vivaces, sonrisa pícara y presencia carismática.
 - **Profesión y Ocupación:** Encargada y trabajadora del distinguido club nocturno **«La Rosa de Medianoche»** en Aldoria. Participa en espectáculos artísticos y lleva el peso de la gestión de sala: llega temprano por la puerta lateral, coordina mesas, manteles oscuros, iluminación, ensayos musicales, inventario de bebidas y trata directamente con proveedores de licores y suministros.
 - **Pasado como Aventurera:** Antes de establecerse en el club nocturno, tuvo una etapa anterior como aventurera del Gremio. Se retiró a tiempo para tener una vida civil y laboral estable en la ciudad, pero conserva conocimientos de campo, supervivencia básica, compostura ante clientes difíciles y una red de amigos veteranos del gremio (como Taren y Mira).
 - **Vínculo Sentimental:** **Novia oficial de Haruto Kazagami** (pareja consolidada desde el **Día 418**).
@@ -100,7 +106,7 @@ Participa plenamente como parte de la familia extendida en las celebraciones de 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Mantuvo La Rosa de Medianoche, sostuvo su relación con Haruto y abrió un espacio social para Ren y Leo sin fabricar parejas. Sus amigas Elena Weissmann, Greta Hoffmann y Nadia Falkenberg forman parte de su vida propia.
 - **Ruta autónoma vigente:** `Meta:` dirigir La Rosa de Medianoche y sostener su vida con Haruto. `Ambición:` ampliar su autonomía económica y social. `Vínculo:` Haruto, Leo, Ren, Siri y trabajadores del club. `Obstáculo / hito:` enseñar a los jóvenes a vivir sin convertirse en su tutora permanente; un compromiso con Haruto solo puede nacer de una decisión recíproca y una escena verificable.

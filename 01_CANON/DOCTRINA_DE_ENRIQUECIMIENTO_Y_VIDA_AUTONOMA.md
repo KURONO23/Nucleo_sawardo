@@ -172,7 +172,7 @@ Una influencia está consolidada cuando al menos una de estas condiciones se dem
 - Cultura e instituciones: [[LEGADO_CULTURAL_DE_MAX]], [[CULTURA_DE_ALDORIA_INDICE]] y sistemas pertinentes.
 - Vida autónoma e hilos: [[PLOT_THREADS]], [[TIMELINE]], [[RELATIONSHIPS]] y [[KNOWLEDGE]].
 - Gremio y beneficencia: [[AUDITORIA_GREMIO_FONDO_VETERANOS_AÑO3]], [[MISIONES_PROPUESTAS_POR_NPC_AÑO3]] y [[ADVENTURER_SYSTEM]].
-- Estado inmediato: [[CURRENT_STATE_26_BRUMA_AÑO3]].
+- Estado inmediato: [[CURRENT_STATE_26_VENTISCA_AÑO3]].
 
 ## 9. Agentes responsables
 

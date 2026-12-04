@@ -1,9 +1,15 @@
 # Mara Quill — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Mara_Quill#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Mara_Quill#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Mara Quill es una actriz profesional, procedente del teatro popular y los tablados callejeros de Aldoria y reclutada por Goran. Tiene veintiséis años, mirada penetrante, porte felino y voz precisa. Su oficio combina improvisación, timing seco y tránsito entre sátira y drama. Es creadora e intérprete de Vesper Noir.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Su continuidad vigente es la de actriz de la compañía y voz propia de Vesper. No hay una escena individual posterior consolidada que permita afirmar una acción nueva al 5 de Verdalia.
 
 ## CRONOLOGÍA CANÓNICA
@@ -53,7 +59,7 @@ Mara trabajó directamente con Max Josemar Gutiérrez para alejar a Vesper del c
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` desarrollar Vesper Noir y su voz fuera del escenario. `Ambición:` ser actriz creadora, no solo rostro de una gira. `Vínculo:` Nilo y la compañía. `Obstáculo / hito:` proponer una escena que cambie la recepción de su personaje.

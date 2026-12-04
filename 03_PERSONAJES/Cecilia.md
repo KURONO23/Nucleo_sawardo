@@ -3,6 +3,8 @@
 ## Identidad estable
 Cecilia y Mizuki Takahashi son la misma persona: reencarnada de Osaka, antigua falsa santa y analista de redes humanas. Cecilia es su identidad pública histórica; Mizuki, su nombre recuperado en círculo restringido. Su poder Ecclesia percibe vínculos y estructuras, pero no lee mentes, controla personas ni fabrica relaciones.
 
+> **Edad vigente — 8 de Ventisca, Año 3:** **21 años corporales**. El registro histórico de Cecilia con 18 años pertenece al arco antiguo; la edad actual de Mizuki/Cecilia se normaliza tras los años transcurridos y la corrección autoral.
+
 ## Estado histórico — 18 DE VERDALIA, AÑO 3
 Investiga fuera de Casa Ardel sin enlace en tiempo real y llega por sí misma a la pista Veylan. Su reparación con Haruto comenzó, pero no borra su manipulación previa ni le concede perdón.
 
@@ -139,4 +141,4 @@ Cecilia/Mizuki fue presentada formalmente a Yuki/Lady Marianne y eligió el alia
 
 - Mizuki/Ecclesia colaboró en la lectura del vínculo Rowan–Efraín–Gran Sabio. La cooperación con Haruto es funcional; la reparación personal permanece pendiente.
 - Ecclesia no confirmó identidad metafísica ni evolución tipo Raphael.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].

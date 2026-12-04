@@ -1,6 +1,6 @@
 # Registro de vida autónoma, metas y ambiciones — Año 3
 
-> Tablero rector para que ninguna persona recurrente quede congelada cuando Max no está presente. Estado de referencia: **1 de Floris, Año 3**. El crecimiento del 21 de Lluvia al 1 de Floris está integrado en [[CICLO_AUTONOMO_21_LLUVIA_A_1_FLORIS_AÑO3]].
+> Tablero rector para que ninguna persona recurrente quede congelada cuando Max no está presente. La tabla histórica tiene como referencia **1 de Floris, Año 3**; el corte operativo vigente es **26 de Ventisca, día continuo 985**, desarrollado en [[CURRENT_STATE_26_VENTISCA_AÑO3]] y en los informes de propagación del arco.
 
 ## Cómo leer este registro
 
@@ -214,6 +214,12 @@ Las siguientes rutas usan explícitamente corto, mediano y largo plazo. Son tray
 
 ## Integración autónoma — 1–15 de Solalto, Año 3
 
+## Integración autónoma — 30 de Ámbar, Año 3
+
+- **Elian Gutiérrez:** `SEMILLA`. `Corto:` regresar o no con autorización del abuelo y decidir qué puede contar. `Mediano:` comprender su habilidad sin dañarse ni ser tratado como experimento. `Largo:` definir su oficio, vínculos y propósito al margen de su parecido con Max. `Riesgo:` que la genealogía secreta anule su individualidad. `Condición de salida:` consentimiento familiar y evidencia documental en escena.
+- **Ryu y Kenji:** `AVANCE_AUTÓNOMO`. Se presentaron como hermanos adoptivos de Max, originarios de Zhong-Kyo, y expresaron apoyo con límites morales propios. No confundir apellido legal con linaje biológico.
+- **Haruto, Leo, Ren y Biro:** `AVANCE_AUTÓNOMO`. Participan en la investigación temporal mediante referencias, contraste y preguntas, sin apropiarse de la decisión de Elian ni resolver su origen.
+
 - **Aria:** `AVANCE_AUTÓNOMO`. Inició flauta sin usar magia, aceptó una curva de aprendizaje real y expresó intereses propios. `Corto:` practicar antes del 22; `Mediano:` explorar actividades no utilitarias; `Largo:` consolidar identidad y criterio propio. `Riesgo:` que el deseo de ayudar vuelva a absorber su vida personal.
 - **Galwin y aprendices:** `AVANCE_AUTÓNOMO`. Fabricaron cuatro unidades adicionales, documentaron fallos y sostuvieron pruebas de seis terminales. `Corto:` corregir temperatura; `Mediano:` validar duración, permisos y movilidad; `Largo:` mantener una red operable sin depender de Galwin. `Riesgo:` confundir simulación con despliegue.
 - **Serath-Maru:** `AVANCE_AUTÓNOMO`. El equipo mejoró accesos, válvulas y refrigeración, pero detuvo la autorización ante vibración persistente. `Corto:` repetir carga; `Mediano:` medir consumo; `Largo:` decidir si Zhong-Kyo es seguro. `Riesgo:` convertir reparación parcial en permiso de viaje.
@@ -222,3 +228,32 @@ Las siguientes rutas usan explícitamente corto, mediano y largo plazo. Son tray
 - **Ren y Elena:** `AVANCE_AUTÓNOMO`. Expresaron afecto, se besaron y acordaron continuar citas. `Corto:` equilibrar entrenamiento y vida personal; `Mediano:` sostener reciprocidad; `Largo:` decidir el vínculo sin presión. `Riesgo:` convertir una escena íntima en formalización automática.
 - **Natalia y Kael:** `AVANCE_AUTÓNOMO`. Mantuvieron una pareja ya formal y una vida cotidiana propia. `Corto:` conservar espacios sin espectáculo; `Mediano:` anuncio público solo si ambos lo eligen; `Largo:` compatibilizar autoridad y vínculo. `Riesgo:` reescribir la fecha de formalización.
 - **Investigaciones de V. Sable, Corven/Adrian, Elaris y Blackpeak:** `SEMILLA`. Continúan separadas, con documentos y testimonios pendientes; no se registra resultado inventado.
+## Addendum de auditoría — 10 de Ventisca
+
+La evolución coral, la separación de conocimiento y los límites políticos/financieros se registran en [[AUDITORIA_VIDA_AUTONOMA_ALDORIA_DORAVIA_VENTISCA_AÑO3]]. No se debe leer la sección histórica de Ámbar como si cada actividad posterior hubiera sido observada en cámara. Natalia, Elise, Vivienne, Yuki, Mizuki, Sayaka y Galwin pueden avanzar como `AUTÓNOMO_DERIVADO`, pero sus cifras, contratos y resoluciones mayores requieren asiento o escena. Rowan/Efraín conserva el bloqueo `ACTC-ROWAN-01`; Gran Sabio no recibe ruta autónoma propia.
+
+### Actualización — 9–10 de Ventisca
+
+- **Nicanor Gutiérrez:** `AVANCE_AUTÓNOMO`. Al autorizar la apertura, transformó una custodia heredada en una memoria distribuida. `Corto:` catalogar copias; `Mediano:` acordar privacidad por familia; `Largo:` impedir que una sola caja vuelva a encadenar generaciones.
+- **Elian Gutiérrez:** `AVANCE_AUTÓNOMO`. Participó en la visualización de los fundadores y en la lectura del registro de Max23 y Adela, conservando agencia propia. `Corto:` decidir qué custodiar; `Mediano:` comprender su habilidad sin experimento; `Largo:` definir oficio y propósito al margen de Max.
+- **Familias de San Jerónimo:** `AVANCE_AUTÓNOMO`. Recibieron memoria de Tadeo, Beatriz, Amaru, Luz, Salvador y Pilar. `Corto:` separar copias públicas y privadas; `Mediano:` reconstruir historias de cada rama; `Largo:` convertir el archivo en patrimonio común.
+
+## Extensión — San Jerónimo al 26 de Ventisca
+
+- **Elian Gutiérrez:** `AVANCE_AUTÓNOMO`. Desarrolló Seconda y completó KURONO. `Corto:` entrenar sin sobrecarga; `Mediano:` comprender alcance y acceso; `Largo:` elegir su camino y formarse como custodio sin imitar a Max.
+- **Nicanor Gutiérrez:** `AVANCE_AUTÓNOMO`. Coordina custodia comunitaria. `Corto:` permisos y registros; `Mediano:` formar custodios; `Largo:` sostener KURONO sin depender de Max.
+- **Eloy Huamán:** `SEMILLA`. `Corto:` cartografía no invasiva; `Mediano:` distinguir canales, cavidades y obra; `Largo:` ser lector territorial local. `Bloqueo:` sobrecarga y falta de confirmación.
+- **Rosa Quispe:** `AVANCE_AUTÓNOMO`. `Corto:` solicitudes y salud; `Mediano:` calendario sostenible; `Largo:` administración comunitaria permanente. `Bloqueo:` supervisión médica limitada.
+- **Dalia Huamán:** `SEMILLA`. Aplicar escucha contrastada a herbolaria y seguridad sin saturación.
+- **Tobías Paredes:** `SEMILLA`. Convertir equilibrio y brazales en trabajo de altura o rescate sin confiar ciegamente en reflejos.
+- **Maura Quispe:** `SEMILLA`. Mejorar infraestructura mediante técnica, contrapesos y coordinación, no solo fuerza.
+- **Esteban Cárdenas:** `SEMILLA`. Aplicar templado preciso a herramientas y decidir entre taller local o ruta artesanal.
+- **Celina Paredes:** `SEMILLA`. Documentar la Seda de Acero Estelar y proteger los nidos antes de cualquier comercio externo.
+- **Seis familias:** `AVANCE_AUTÓNOMO`. KURONO, oficios, archivos y turnos continúan aunque los visitantes se marchen. Las cámaras superiores, Piedra de Brasa y anomalía subterránea permanecen bloqueadas hasta nueva evidencia y consentimiento.
+- **Max23/Adela:** `REGISTRO HISTÓRICO REVELADO`. El archivo muestra viajes, objetos y retorno voluntario; no autoriza inventar descendientes ni activar KURONO.
+
+## Addendum de propagación — legado fundacional y recuperación
+
+- **Seis familias:** `AVANCE_AUTÓNOMO`. La escuela comunitaria de maná, los oficios, los archivos, el Cauce de Marea y la Casa de Atención continúan sin Max. `Mediano:` comparar métodos entre ramas sin crear niveles oficiales. `Largo:` sostener autonomía y transmisión responsable.
+- **Max y San Jerónimo:** `RELACIÓN HISTÓRICA ACTIVA`. Max acepta que el legado no le pertenece. `Condición de salida:` cualquier nueva intervención decisiva requiere escena, consentimiento y coste; la ausencia de Max no congela la comunidad.
+- **Max — recuperación:** `AVANCE FÍSICO / COSTE EMOCIONAL ABIERTO`. Está recuperado físicamente tras Sawardo + Diavolo, pero la culpa por Efraín/Rowan continúa. `Siguiente hito:` conversación o decisión elegida por el jugador, no absolución automática.

@@ -97,11 +97,57 @@ Leo mantiene Quest Log en fase de diseño verificable. La primera misión con Re
   3. **《Guardia Compartida I》:** Despliegue de barrera en arco para proteger aliados o estandartes.
   4. **《Impacto Resonante I》:** Golpe de choque cinético para desestabilizar adversarios pesados.
   5. **《Impulso Reforzado I》:** Movilidad de interposición rápida.
-  6. **Evolución de Quest Log:** Sincronizó 23 misiones cooperativas y 18 paquetes de recompensa, consolidando su criterio de rechazar misiones secundarias riesgosas por voluntad propia.
+  6. **Evolución de Quest Log:** Sincronizó 23 misiones cooperativas y abrió/reclamó los **18 paquetes nuevos** del cierre de misión, consolidando su criterio de rechazar misiones secundarias riesgosas por voluntad propia.
 - **Ascenso oficial a Rango C (20 de Lluvia):**
   Demostró control de objetivo (proteger antes que destruir) y criterio de retirada. Fue promovido de **Rango D (nivel 20) a RANGO C (nivel 29)** con vía futura a Rango B.
 - **Vínculo con Greta Hoffmann:** Juegos de estrategia, cafés y conversaciones distendidas sin cuadernos ni informes; relación de afecto creciente sin noviazgo cerrado.
 - **Fuente:** `00_FUENTES/historia_original/AÑO_3/13_01_de_Lluvia_a_01_de_Floris_Año_3.md`.
+
+## RECOMPENSAS RECLAMADAS — 23 MISIONES / 18 PAQUETES NUEVOS
+
+La frase «18 paquetes» ya no representa una reserva potencial: Leo los abrió con Max y Siri durante el cierre de las 23 misiones cooperativas. El bloque inicial de 18 recompensas de Solalto también había sido abierto antes; por eso sus **8 puntos de atributo** ya forman parte de la reserva histórica de Leo.
+
+### Inventario material reclamado
+
+- **+12 puntos de atributo** para Leo; sumados a los 8 anteriores, formaron **20 puntos**. Ya fueron asignados por Leo conforme a su misión 《El escudo que también avanza》: **Fuerza +4, Resistencia +4, Agilidad +4, Maná +5 y Control de maná +3**.
+- **Manual 《Circulación de Maná III》 ×1.**
+- **Manual 《Guardia Compartida II》 ×1.**
+- **Técnica 《Reserva de Impacto I》 ×1**, compatible con Refuerzo de Arma I e Impacto Resonante I.
+- **Técnica 《Paso de Vanguardia I》 ×1.**
+- **Cristal de estabilización mágica ×2.**
+- **Pergaminos de análisis de materiales ×3.**
+- **Fichas de mejora de equipo ×2.**
+- **Paquete de recetas alquímicas ×1.**
+- **Emblema de graduación ×1.**
+
+Todos los elementos anteriores figuran como **RECLAMADOS**. No son cofres pendientes, no se convierten automáticamente en oro y no pasan a la caja de Max.
+
+### Distribución cooperativa ya realizada
+
+- **Haruto:** recibió **《Afinación del Trueno》**, con manual de conducción eléctrica en armas y catalizador menor.
+- **Ren:** recibió **《Corazón de la Montaña》**, con cristal de resonancia terrestre y manual de detección elemental.
+- **Equipo:** recibió **《Vínculo de los Tres Caminos》**, insignia de coordinación y registro táctico compartido; permite documentar sin imponer órdenes mentales.
+- **Max:** recibió únicamente el reconocimiento simbólico **Maestro de los Tres Caminos**; no recibió oro, atributos ni materiales.
+
+### Regla económica de Leo
+
+Los 18 paquetes no contenían oro registrado. El dinero líquido de Leo sigue siendo su cobro directo separado (**11.550 oro identificables** entre subyugaciones y la primera misión S); las técnicas, manuales, materiales, insignias y puntos de atributo son patrimonio propio en especie. Los 20 puntos ya no están pendientes: quedaron distribuidos en **Fuerza 36, Resistencia 42, Agilidad 39, Maná 29 y Control de maná 34**, con **Percepción 34** sin modificación. Las recompensas futuras de Quest Log deberán abrirse en una escena nueva y no deben reabrir ni duplicar este inventario.
+
+### Asignación confirmada por Leo
+
+| Atributo | Antes | Puntos | Estado resultante |
+|---|---:|---:|---:|
+| Fuerza | 32 | +4 | **36** |
+| Resistencia | 38 | +4 | **42** |
+| Agilidad | 35 | +4 | **39** |
+| Maná | 24 | +5 | **29** |
+| Control de maná | 31 | +3 | **34** |
+| Percepción | 34 | — | **34** |
+| **Total** | | **20** | **Sin puntos pendientes** |
+
+La asignación no sustituye el dominio práctico de sus técnicas: Leo debe adaptar su cuerpo y su circulación de maná a los nuevos valores antes de tratarlos como rendimiento plenamente estabilizado.
+
+**Fuentes:** `00_FUENTES/historia_original/AÑO_3/15_01_de_Solalto_30 de Solalto_Año_3.md` (bloque inicial de 18 recompensas) y `00_FUENTES/historia_original/AÑO_3/13_01_de_Lluvia_a_01_de_Floris_Año_3.md` (18 paquetes nuevos, distribución cooperativa y registro final).
 
 ## VIDA AUTÓNOMA — 21 DE LLUVIA A 1 DE FLORIS, AÑO 3
 
@@ -162,10 +208,15 @@ Leo mantiene Quest Log en fase de diseño verificable. La primera misión con Re
 - Leo cerró el tramo de entrenamiento y misión en **nivel 32, Rango C**. Su defensa móvil, el Cierre de Ángulo I y la retirada como resultado válido siguen bajo pruebas; Quest Log organiza, pero no manda sobre él ni sobre el grupo.
 - Registró evidencias y separó resultados de rumores, una práctica que también protege la contabilidad de recompensas individuales.
 - Siguió el estreno como parte del círculo de Max y conserva su dinero propio.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y [[04_SISTEMAS/ADVENTURER_SYSTEM]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[04_SISTEMAS/ADVENTURER_SYSTEM]].
 
 ## ADDENDUM DE ESTADO — 20 DE DORAVIA, AÑO 3
 
 - Leo registró una coincidencia conceptual elevada entre Quest Log y Gran Sabio, pero no la convirtió en identidad confirmada ni cerró la interpretación.
 - Conoce el caso y las alternativas abiertas; no tiene autoridad para ordenar una separación o evolución.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## ADDENDUM — 30 DE ÁMBAR, AÑO 3, 10:22
+
+- Exigió pruebas genealógicas, distinguió parecido de identidad y defendió que archivos y caja requieren permiso familiar.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

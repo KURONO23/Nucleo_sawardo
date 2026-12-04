@@ -1,6 +1,8 @@
 # Agent Registry
 
-> **Estado operativo global:** 20 de Doravia, Año 3, día continuo 887, 17:17. Usar [[CURRENT_STATE]] y [[CURRENT_STATE_20_DORAVIA_AÑO3]]; el 18 de Doravia y los estados anteriores son cortes históricos.
+> **Estado operativo global:** 26 de Ventisca, Año 3, día continuo 985, 21:56, San Jerónimo. Usar [[CURRENT_STATE]] y [[CURRENT_STATE_26_VENTISCA_AÑO3]]; los cortes anteriores son históricos.
+
+> **Última gran actualización:** participaron los trece agentes registrados. La auditoría y la errata del tramo 10–26 de Ventisca se conservan en [[AUDITORIA_PREINTEGRACION_ISEKAI_10_A_26_VENTISCA_A3]] y [[ERRATA_CANONICA_ISEKAI_10_A_26_VENTISCA_A3]].
 
 > **Regla de fuentes nuevas:** cuando Max anuncie una adición, reemplazo o ampliación en `00_FUENTES/historia_original/` y solicite actualizar, el orquestador debe desplegar **los trece agentes de este registro**, en oleadas si lo exige la concurrencia. Cada agente entrega hallazgos o `SIN_CAMBIO_DEMOSTRADO`. Ninguna fuente se considera integrada mientras falte uno de los trece informes, la propagación real, la validación o la regeneración de ChatGPT.
 
@@ -73,8 +75,8 @@ Toda actualización del núcleo es **aditiva**: enriquecer mediante secciones, a
 
 ## Actualización histórica de arranque — 26 de Bruma, Año 3
 
-- Este bloque conserva el arranque de [[CURRENT_STATE_26_BRUMA_AÑO3]]. El estado operativo vigente es [[CURRENT_STATE_5_VERDALIA_AÑO3]]; [[CURRENT_STATE_4_VERDALIA_AÑO3]] y `CURRENT_STATE.md` conservan cortes históricos anteriores.
-- Antes de continuar rol, cargar también [[DELTA-RP-026_INTEGRACION_ALBOR_BRUMA_AÑO3]], [[RELACIONES_ADDENDUM_26_BRUMA_AÑO3]] y [[CONOCIMIENTO_ADDENDUM_26_BRUMA_AÑO3]].
+- Este bloque conserva reglas históricas de arranque; el estado operativo vigente es [[CURRENT_STATE_26_VENTISCA_AÑO3]].
+- Antes de continuar rol, cargar [[CURRENT_STATE]], las fichas presentes, [[PLOT_THREADS]] y [[RELATIONSHIPS]]; recuperar la fuente original solo si falta evidencia.
 - Para economía, no improvisar el saldo mostrado por interfaces antiguas: usar [[FINANZAS_CANON_VIGENTE]] y mantener como pendientes las compras de Elaris y el contenido no abierto de la carpeta de Natalia.
 - Para cultura, consultar [[CULTURA_DE_ALDORIA_INDICE]] y [[LEGADO_CULTURAL_DE_MAX]] antes de crear reacciones o vocabulario derivado de obras.
 - **Regla histórica del 26 de Bruma:** el Director no debía decidir si Max abría la carpeta o probaba G1-A; esas decisiones ya fueron superadas por escenas posteriores.

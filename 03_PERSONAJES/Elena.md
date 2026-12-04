@@ -1,5 +1,11 @@
 # Elena y Suri — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Elena#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Esta ficha distingue a Elena, vendedora y madre del mercado, de Suri, su hija artista de ocho años. Son memoria familiar del mercado, no símbolos sin vida ni una sola voz fusionada.
 
@@ -7,7 +13,7 @@ Esta ficha distingue a Elena, vendedora y madre del mercado, de Suri, su hija ar
 
 Elena habla con gratitud directa y preocupación cotidiana por mercado e hija. Suri es tímida, sensible y se expresa mejor a través de dibujo; no ponerle discursos adultos ni tratar su arte como profecía.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Permanecen ligadas a los puestos populares. No hay acción individual posterior confirmada al 5 de Verdalia.
 
 ## CRONOLOGÍA CANÓNICA
@@ -53,7 +59,7 @@ El agradecimiento de Elena y el dibujo de Suri convierten una ayuda de mercado e
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener su vínculo familiar y responsabilidades cotidianas. `Ambición:` ganar una voz propia en su comunidad. `Vínculo:` Suri y contactos locales. `Obstáculo / hito:` una decisión doméstica que revele qué desea, no solo qué ayuda.

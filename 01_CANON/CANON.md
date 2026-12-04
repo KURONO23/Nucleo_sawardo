@@ -16,4 +16,13 @@
 
 ## Estado
 
-Punto narrativo vigente en [[CURRENT_STATE_20_DORAVIA_AÑO3]]. [[CURRENT_STATE]] es su resumen operativo. Doravia hasta el estreno se conserva en [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y la continuación íntegra en [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]]; [[CURRENT_STATE_18_DORAVIA_AÑO3]] queda como corte histórico. Los archivos con 4–5 de Verdalia en el nombre conservan el error histórico de rotulado y deben leerse como 4–5 de Verdalia cuando describen ese tramo. Contradicciones y memoria de errores en [[CONTRADICCIONES]].
+Punto narrativo vigente en [[CURRENT_STATE_26_VENTISCA_AÑO3]]. [[CURRENT_STATE]] es su resumen operativo. El arco 10–26 de Ventisca está integrado mediante la auditoría y errata correspondientes. KURONO completó 16 primeras pruebas; `MAX_NO_TOCAR` fue inventariada sin activar objetos desconocidos. Efraín permanece preservado y suspendido por `ACTC-ROWAN-01`. Contradicciones y memoria de errores en [[CONTRADICCIONES]].
+
+## Canon vinculante — post-Dragon Mask y San Jerónimo
+
+- Max de la línea presente tiene **40 años cronológicos** al corte del 26 de Ventisca. Chronos estabilizó su edad biológica en 39 durante el retorno; no usar ese dato histórico para borrar el cumpleaños.
+- El Max de la fundación/retorno y Max23 son líneas de existencia distintas. Max23, Adela, Elian y KURONO no se fusionan con Max presente, Serath ni Rowan.
+- San Jerónimo es autónomo y comunitario. Max es fundador/mentor histórico, no propietario de familias, recursos, archivo ni KURONO.
+- Max no creó el poder de las familias: distribuyó método, memoria, infraestructura y moldeo de maná. No existen niveles oficiales ni recompensas automáticas de poder.
+- Los seis fundadores operativos son Tadeo, Beatriz, Amaru, Luz, Salvador y Pilar, con los apellidos registrados en [[ARCO_POST_DRAGON_MASK_Y_LEGADO_SAN_JERONIMO]]. Los nombres nominales tempranos de la fuente no se fusionan sin nueva decisión autoral.
+- La defensa bajo Null Field, la estabilización posterior con Reversi y la rehabilitación con Sawardo + Diavolo son fases distintas. La rehabilitación no resolvió la culpa.

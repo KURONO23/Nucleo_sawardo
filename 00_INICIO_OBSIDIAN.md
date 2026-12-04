@@ -1,14 +1,16 @@
 # 🌌 PORTAL CENTRAL — NÚCLEO SAWARDO
 
+> [!IMPORTANT] **ARRANQUE ÚNICO DE SESIÓN**
+> Abrir primero [[nucleo/start]]. Consultar [[00_MAPA_DE_CARPETAS]] para localizar cada tipo de memoria. Esta portada sirve para navegar el vault; no sustituye la memoria corta ni el estado rector.
+
 > [!INFO] **ESTADO OPERATIVO VIGENTE**
-> - **Fecha Canónica:** **18 de Doravia, Año 3 (Día continuo 885), 23:04**.
-> - **Escena Activa:** Teatro Estrella Verde, saludos posteriores al estreno; Max sigue bajo control exclusivo del usuario y Sawardo está desactivado.
-> - **Operación en curso:** recepción posterior al estreno; Ravenwood, Corven, V. Sable y Verrick siguen sin resolución definitiva.
-> - **Comunicaciones:** **G1.04** es la iteración operativa de G1.03; siguen pendientes validación térmica, seguridad, duración, permisos, consumo, interferencias y mantenimiento reproducible. No existe G2.
-> - **Alerta fija:** 🎭 estreno concluido; taquilla, crítica, gastos y recepción política pendientes.
-> - **Documento de Continuidad Principal:** [[05_CONTINUIDAD/CURRENT_STATE_18_DORAVIA_AÑO3|CURRENT_STATE_18_DORAVIA_AÑO3]]
-> - **Fuente vigente:** [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3|Doravia hasta el estreno — 43 turnos]].
-> - **Frentes de Max:** Casa Ardel entra en cierre ordenado; Ravenwood, Cecilia/Mizuki, G1/cámara histórica, Gremio/Kira y economía siguen disponibles según decisión del usuario.
+> - **Fecha:** **26 de Ventisca, Año 3, 21:56, día continuo 985**.
+> - **Escena:** San Jerónimo de los Cárdenas. Max tiene 40 años; Sawardo está desactivado. KURONO está confirmado con 16 primeras pruebas; `MAX_NO_TOCAR` fue inventariada sin activar objetos desconocidos.
+> - **Reanudación:** después del inventario de `MAX_NO_TOCAR` y las 16 primeras pruebas de KURONO, sin activar objetos desconocidos ni cámaras superiores. Max habla e interactúa; las decisiones trascendentales pertenecen al usuario.
+> - **Estado rector:** [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3]].
+> - **Fuente:** [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3|Ventisca 1–26, hasta las 21:56]].
+> - **Calendario:** quedan los días 27–30 y el cierre mensual. Próxima alerta: Thalion (12 Noctalia); Lyssa y Max ya cruzaron sus fechas de Ventisca.
+> - **Aldoria:** sus frentes siguen activos, pero Max aún no recibe noticias nuevas. G1.04 y la intranet no dan comunicación desde Valthera.
 
 ---
 
@@ -43,7 +45,7 @@ flowchart TD
 - [[01_CANON/CONTRADICCIONES|Matriz de Resolución de Contradicciones]]: Auditoría de estratos y precedencia autoral.
 
 ### 2. 👥 Personajes y Sociedad
-- **Protagonista:** [[03_PERSONAJES/Max38|Max Gutiérrez (39 años)]] — Ingeniero limeño, estratega, portador secreto de Sawardo y patriarca familiar.
+- **Protagonista:** [[03_PERSONAJES/Max38|Max Gutiérrez (40 años al corte; 39 antes del 25 de Ventisca)]] — Ingeniero limeño, estratega, portador secreto de Sawardo y patriarca familiar.
 - **Matrimonio:** [[03_PERSONAJES/Serath_Vale|Comandante Serath Vale]] — Esposa legítima desde el Día 260. Hija del Rey Aldric (secreto de Estado).
 - **Hogar Gutiérrez:** [[03_PERSONAJES/Ryu_Gutierrez|Ryu Gutiérrez (18 a)]] *(Oficial naval)* y [[03_PERSONAJES/Kenji_Gutierrez|Kenji Gutiérrez (16 a)]] *(Chef de cocina)*.
 - **Socia & Amiga:** [[03_PERSONAJES/Aria|Aria]] — Undine ancestral libre, investigadora y ancla afectiva.
@@ -95,6 +97,7 @@ flowchart TD
 
 ---
 
-## 🤖 PUERTA DE ENLACE CHATGPT / DRIVE
-- [[Nucleo_Sawardo_ChatGPT_2026-10-08|Nucleo_Sawardo_ChatGPT_2026-10-08.md]]: Archivo maestro optimizado para el contexto de ChatGPT / Proyecto GPT.
-- Paquete sincronizado localmente en: `C:\projects\PAQUETE_DRIVE_NUCLEO_SAWARDO` y `C:\projects\NUCLEO_SAWARDO_DRIVE.zip`.
+## 🤖 PUERTA DE ENLACE CHATGPT / PAQUETE LOCAL
+- `sawardo_CHATGPT/OPTIMIZADO/`: paquete maestro regenerable para el contexto de ChatGPT / Proyecto GPT, sincronizado al 26 de Ventisca, día 985.
+- Generador local: `GENERAR_NUCLEO_CHATGPT.ps1`.
+- La versión válida es la que se regenere desde este núcleo; no usar rutas externas antiguas ni copias con fecha anterior.

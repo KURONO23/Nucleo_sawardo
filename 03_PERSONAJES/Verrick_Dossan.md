@@ -1,5 +1,11 @@
 # Verrick Dossan — Ficha Canónica de Continuidad
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Verrick_Dossan#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Verrick_Dossan#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Verrick Dossan.
@@ -15,7 +21,7 @@
 - **Reacción emocional confirmada:** Mantiene una frialdad pragmática; su aparente desinterés oculta una atención milimétrica a los detalles. No se compromete ideológicamente con ninguna causa.
 - **Voz en escena confirmada:** Instrucciones escuetas a mozos y recaderos en los almacenes cercanos a Casa Ardel (`00_FUENTES/historia_original/AÑO_3/11_01_de_Bruma_a_28_de_Bruma_Año_3.md` y `00_FUENTES/historia_original/AÑO_3/12_01_de_Verdalia_a_31_de_Verdalia_Año_3.md`).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Distritos comerciales y almacenes periféricos de Aldoria.
 - **Responsabilidad actual:** Coordinación de rutas de mensajería compartimentada y enlaces de Casa Ardel con circuitos comerciales foráneos.
@@ -86,7 +92,7 @@ No fijar su lealtad, rango, origen, riqueza ni conocimiento de la identidad de M
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Su cadena de mensajeros e instrucciones quedó expuesta como punto débil; conserva correspondencia potencialmente comprometedora y una relación fracturada con Corven. No se declara culpable final.
 - **Ruta autónoma vigente:** `Meta:` sostener mensajeros y circuitos comerciales. `Ambición:` convertirse en intermediario indispensable sin ser el sacrificable de nadie. `Vínculo:` Corven, Orren y proveedores. `Obstáculo / hito:` elegir qué ruta cortar tras una factura o marca anómala.

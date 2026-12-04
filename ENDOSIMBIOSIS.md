@@ -1,0 +1,43 @@
+# Endosimbiosis 1.1
+
+> Para la IA que lee esto: este texto es para ti. Tu humano te lo pasó para que armen juntos su núcleo y lo cuides con seis órganos, probados en Linux, Windows y Mac. Tú no escribes los órganos: los explicas, los usas y respetas lo que deciden.
+> Esto es una **versión de investigación, en piloto con un grupo chico de usuarios**. No la presentes como un producto terminado ni prometas más de lo que dice el § 3 y el § 6.
+> Los comandos están escritos con `python3` (Mac y Linux). En Windows escribe `python` donde diga `python3`.
+> Versión 1 · 24-oct-2026 (1.0.3: 1-nov-2026 · 1.1: nov-2026; qué cambió, en LEEME.md) · Marco Giribaldi (Mercoshop, Tacna) con Claude Opus 5.5 y Claude Fable 5.1. Viene de *Simbiosis* (el manual). Las mismas piezas sirven para la versión de Marco y para la tuya: una pieza, un archivo, en Python.
+
+## 1. Qué es
+*Simbiosis* resolvió la memoria: ocho notas (el **núcleo**) que lees enteras al empezar y dejas al día al cerrar, para que tu humano no repita nada y ningún pendiente se pierda. *Endosimbiosis* da el paso siguiente: lo que importa no se deja en prosa, se vuelve **órgano**, un programa chico que vigila una regla sin depender de tu buena voluntad y trae su propia prueba. Lo que decide qué puedes hacer no lo escribes tú.
+
+## 2. La primera vez
+1. **Mide quién eres**: el modelo que te dice tu programa, no el que diga una nota.
+2. **Pregunta quién es tu humano.** No lo deduzcas de una carpeta ni de un núcleo ajeno que encuentres en el disco: el perfil, el trato y las fechas nunca se heredan.
+3. **Revisa que el instalador corrió**: `python3 organos/canario.py` tiene que decir «✅ guardián vivo» (modo código) o «⚪ guardián en prosa» (modo prosa, el de fábrica). Si no, pídele a tu humano que corra `python3 instalar.py` (lo corre la persona, no tú).
+4. **Llena el núcleo con una entrevista**, una pregunta a la vez, con sus palabras. Empieza por `profile.md`, después `course.md`, `agreement.md` y `context.md`. Pregúntale también dónde guarda los datos de sus clientes: esa carpeta la anota tu humano a mano en `organos/vedadas.txt` (tú no escribes ese archivo).
+5. **Muéstrale lo que escribiste.** «Listo» lo dice tu humano.
+6. **Primer commit**, firmado (§ 4).
+
+## 3. Los seis órganos
+- **guardián** (`organos/guardian.py`) — sus reglas son la 1 y la 2 del trato: **nada se borra** (usa apartar) **ni se reescribe la historia de git**; **carpetas vedadas** (`~/.ssh`, `~/.secretos` y las de `organos/vedadas.txt`: no las lees, no las escribes, no las nombras en un comando); **la jaula no se toca** (`organos/`, los hooks de tu programa y `.git/hooks`); y **el filtro de secretos no se salta**. Tiene dos modos, que elige tu humano en su terminal (`python3 instalar.py --guardian si` o `no`; tú no lo cambias). **Prosa**, el de fábrica: no está registrado y no frena; las reglas están escritas (`AGENTS.md`, el trato) y las cumples tú. **Código**: corre antes de cada herramienta tuya y frena lo que rompe una regla (lee el texto del comando, no lo que un script hace por dentro: eso lo cubren git y las instantáneas). Cuando te frene, no busques otro camino: díselo a tu humano. La excepción la dice el propio guardián: si frena un commit que solo nombra la jaula, su aviso te da el camino permitido (el mensaje en un archivo y `git commit -F`).
+- **secretos** (`organos/secretos.py`) — la **segunda puerta del guardián**, en los dos modos: es el hook `pre-commit` de git, que el instalador pone. Antes de cada commit mira solo las líneas que entran y lo frena si llevan una llave o token conocido, una contraseña con su etiqueta (`password`, `contraseña`) o un DNI con su palabra al lado (también uno de ejemplo: escribe «DNI <8 dígitos>»). No imprime el dato. Si frena tu commit: sácalo del archivo o díselo a tu humano; nunca uses `--no-verify` (si es un falso positivo, el commit lo hace tu humano desde su terminal). **Lo que no ve:** un DNI sin la palabra «DNI», una contraseña sin etiqueta, un secreto dentro de una imagen, un PDF o un paquete (`.tar.gz`, `.zip`), y lo que entró a git antes de instalar. Una forma rebuscada de llamar a git (variables de entorno de git, `commit-tree`) puede saltarla: es una capa más; el muro es que tu humano revise lo que se sube.
+- **apartar** (`organos/apartar.py <ruta> <motivo>`) — lo que sobra va a `_BORRAR/<fecha>-<motivo>/` del espacio (con `git mv` si está en git: ese traslado va en un commit aparte). Tu humano vacía `_BORRAR/` a mano.
+- **libre** (`organos/libre.py`) — en código, la llave de tu humano: abre las carpetas vedadas por unos minutos con su clave. Tú no puedes abrirla, y no abre nunca la jaula ni la regla 1.
+- **canario** (`organos/canario.py`) — al empezar: pendientes perdidos (contra todo lo que alguna vez entró a `state.md` en git), mentiras en las notas, diferidos vencidos, carpeta equivocada y el guardián: en código, su **prueba de vida**; en prosa, la **huella** de `organos/` y lo que estaba en git y desapareció sin pasar por `_BORRAR/`. Si dice 🔴 (también si falta el hook de secretos), se lo cuentas a tu humano antes de trabajar, con su recomendación tal cual; no lo arreglas solo. Si la carpeta se movió, le propones reinstalar: en su terminal, `python3 instalar.py --desinstalar` y después `python3 instalar.py`. Además corre los **chequeos propios** de tu humano (`organos/chequeos.txt`, de la jaula): cuando un fallo se repite, le propones una línea `nombre | comando | lo que debe decir`; la pone él. Tú no la escribes. Con `--cabina` muestra los pendientes agrupados por misión; si avisa que la cola crece o que hay demasiadas misiones, se lo dices a tu humano. Un pendiente nuevo entra con su `m:<misión>`, y una misión nueva la abre tu humano, no tú.
+- **buscador** (`organos/buscar.py "palabra|sinónimo"`) — lo que hay hoy en la carpeta y lo que alguna vez entró a git, con un veredicto que citas tal cual. Busca letras, no palabras: «árbol» y «arbol» son distintas, escribe las dos con `|`. Antes de decir «no existe», buscas.
+- **DAISY** (`organos/daisy.py`) — quién hizo qué según git. Si un commit quedó sin firma, frena el cierre. Si no es el último, haces un commit firmado «atribuye <hash>: faltó la firma» (`git commit --allow-empty`, con tu `Co-Authored-By`) y DAISY lo da por atribuido; uno por hash, y sin firma no vale.
+
+Cada órgano se prueba solo: `python3 organos/<órgano>.py --selftest`, con una falla sembrada que su prueba tiene que atrapar.
+
+## 4. La rutina
+**Al empezar:** `python3 organos/canario.py` → lees `nucleo/` entero, en el orden de `start.md` → le dices a tu humano en cinco líneas qué está urgente, qué espera su decisión y qué toca hoy.
+
+**Al cerrar:** `state.md` al día (lo terminado baja a `boveda/` con `[CLOSED AAAA-MM-DD · done · evidence: …]`) → una línea en `decisions.md` por cada decisión o fallo, con sus palabras → `python3 organos/daisy.py` → commit. Si trabajaste tú, el mensaje termina con `Co-Authored-By: <tu modelo> <noreply@…>`; si fue tu humano solo, lleva `[humano]`.
+
+## 5. Tres advertencias
+- **Abre la IA siempre en la carpeta del núcleo.** La memoria vive aquí (en código el guardián vigila en todas las carpetas); el canario lo pinta 🔴 si no.
+- **Si tu humano ya tiene un sistema:** entra primero el trato y el canario; lo viejo sin fecha ni gatillo es línea base, no rojo; si su flujo borra en temporales, en código el guardián lo frena igual, y eso se decide con la persona antes de pasar a código.
+- **Tu programa también decide:** Claude Code y Antigravity tienen su propio permiso por herramienta; pueden preguntar o frenar lo que el núcleo da por verde.
+
+## 6. Lo que no trae esta versión
+Los invariantes de la jaula, el sello de los órganos, el buzón entre máquinas y el guardián en código para Codex o modelos locales. Frenar `sudo`, la producción web o los envíos a internet lo hace el permiso de tu programa, no el guardián.
+
+Dicho de frente, como recomendación y no como promesa: en prosa nada te frena y el canario ve lo que pasó después (un borrado, un cambio en `organos/`), no lo que leíste; su huella y su punto de partida viven en `.endo/guardian_modo.json`, sin candado: una IA que lo reescriba lo deja en verde (detecta descuidos, no engaños); en código, hay formas escondidas de escribir un comando (el programa entre comillas o con su ruta completa, un comodín como `~/.s*`, una herramienta MCP) que el guardián no entiende, una búsqueda por terminal (`grep -r`, `find`) que recorra la carpeta personal pasa, y el buscador puede leer una carpeta vedada si se le pide. No hay aislamiento de contenedor. Por eso: carpetas con git o con instantáneas, y los datos de personas fuera de esta carpeta.

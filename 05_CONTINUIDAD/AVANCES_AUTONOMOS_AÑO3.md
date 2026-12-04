@@ -88,7 +88,7 @@ Cada nuevo cierre diario debe registrar al menos: avance, responsable, evidencia
 ## 16 DE ESTIVAL, AÑO 3 — CONSOLIDACIÓN DE EVENTOS ANUALES
 
 - **Natalia:** asume de forma explícita la preparación administrativa del Festival Infantil del 4 de Otoño, Año 3 y la revisión de consecuencias del Festival de la Cerveza; debe separar presupuesto, fondo restringido, impacto laboral y contratos. Esto consolida una responsabilidad, no un presupuesto aprobado.
-- **Festival Infantil:** la última edición principal jugada y cerrada sigue siendo la del 4 de Otoño, Año 2. La zona infantil de Bruma, Año 3, queda como piloto satélite.
+- **Festival Infantil:** la edición principal del 4 de Otoño / 4 de Cosecha, Año 3, se celebró autónomamente durante la ausencia de Max. El programa, la asistencia, los incidentes y el cierre financiero quedan pendientes de reconstrucción desde Natalia; la zona infantil de Bruma fue solo un piloto satélite.
 - **Festival de la Cerveza:** la edición del Año 3 está cerrada; la siguiente ventana anual se reserva para el 22–24 de Bruma, Año 4, sin adelantar contratos ni resultados.
 - **Dependencias:** el estreno de *Mi fin de semana con el muerto* continúa siendo el motor narrativo inmediato de Estival; los festivales se preparan en paralelo y no congelan G1.04, Serath-Maru, Terreno A, Eleanor, Kazuki ni los frentes relacionales.
 
@@ -98,11 +98,11 @@ Cada nuevo cierre diario debe registrar al menos: avance, responsable, evidencia
 - **Biro:** recibió de Max un barril de 10 litros y un kit de utilería/sellos de revisión; gasto personal total: **40 oro**. La relación con Vivienne avanzó mediante trabajo y humor, sin formalización automática.
 - **Haruto, Leo y Ren:** completaron una misión B de subyugación y evaluación de campo. El tablero gremial mostraba una lectura atrasada de 43/25/28; Leo la contrastó con las fichas vigentes y dejó asentada la progresión real: **Haruto 46→47, Leo 30→31 y Ren 33→34**. La recompensa de **1.200 oro** quedó en sus manos, a razón de 400 cada uno.
 - **Galwin:** confirmó telemetría estable del G1.04 y mantuvo la separación entre terminales de campo, canales certificados y Red de Nodos. Serath-Maru mejoró vibración en carga media, pero no obtuvo permiso para travesía larga.
-- **Natalia, Elise y Vivienne:** abrieron la preparación administrativa del Festival Infantil del 4 de Otoño, Año 3 y revisaron la siguiente edición cervecera. El fondo restringido de 12.100 oro no se utilizó.
+- **Natalia, Elise y Vivienne:** ejecutaron el Festival Infantil del 4 de Otoño / 4 de Cosecha, Año 3, sin Max presente, y revisaron la siguiente edición cervecera. El acta y el asiento final aún no están reconstruidos.
 - **Familia real:** el almuerzo Aldric–Thalion del 27 de Estival ocurrió; Max defendió que sus futuros hijos con Serath sean libres y no sucesores impuestos.
 - **Eleanor y Kazuki:** Eleanor avanzó en la clasificación de sellos; Minas Quebradas confirmó recepción de la carta sin respuesta personal todavía.
 - **Cierre financiero:** el 1 de Doravia Natalia concilió las salidas de Estival en un subtotal de 914.953,3 y después acreditó el cierre operativo del mes: +7.270 ordinarios y +3.000 fijos de Esmeralda. Liquidez rectora: **925.223,3 oro**.
-- **Fondos culturales:** después del cierre, Max aprobó 15.000 oro para el Festival Infantil y completó con 11.900 el remanente cervecero de 12.100 hasta 24.000. Liquidez libre resultante: **898.323,3 oro**. Ambos fondos son independientes, deben autofinanciarse tras recuperar su capital y quedan sujetos al control de Natalia, Elise y Vivienne.
+- **Fondos culturales:** quedaron separados 15.000 oro para el Festival Infantil y 24.000 oro para la siguiente edición cervecera. El origen exacto de esos asientos y su saldo después del Festival Infantil requieren conciliación; no se descuentan de la tesorería personal protegida ni de la bolsa Dragon Mask.
 
 ## 1–18 DE DORAVIA, AÑO 3 — AVANCES CONFIRMADOS
 
@@ -117,7 +117,7 @@ Cada nuevo cierre diario debe registrar al menos: avance, responsable, evidencia
 - **Jasmine y Kira:** preservan la discrepancia de V. Sable como pista y no como culpabilidad.
 - **Corven–Severin–Veylan:** sin cambio concluyente; permanecen separados y abiertos.
 
-Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
 
 ## Addendum — 20 de Doravia, Año 3
 
@@ -125,5 +125,5 @@ Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_A
 - **Efraín:** reconoce resentimiento y envidia; la simulación no se convierte en vida real. Próximo hito: responder a una decisión de Max sin ser reducido a la simulación.
 - **Gran Sabio:** recibe un marco comparativo y una hipótesis de correspondencia; no evoluciona. Próximo hito: solo si una escena futura le proporciona experiencia real con coste y límites.
 - **Ruta Egg:** semilla pendiente, sin viaje ni solicitud a Aldric.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
 

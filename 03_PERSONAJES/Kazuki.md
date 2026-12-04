@@ -1,9 +1,15 @@
 # Kazuki
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Kazuki#ADDENDUM DE ESTADO — 1–18 DE DORAVIA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Kazuki es reencarnado japonés, líder de Minas Quebradas y estratega técnico. Su capacidad, comprensión estructural o *Intuitive Aptitude*, analiza componentes, relaciones y fallos; no copia poderes ni roba habilidades. Su modelo inicial de centralización contrasta con el trabajo en red de Max, sin volverlo antagonista violento.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Tras colaborar con Aldoria en Torre/G1, está en su último día de visita y debe decidir qué información puede llevar a Minas Quebradas. No hay decisión posterior fijada.
 
 ## CRONOLOGÍA CANÓNICA
@@ -94,7 +100,7 @@ El Día 500, Kazuki viajó personalmente a la capital de Aldoria bajo una identi
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Continuó ordenando Minas Quebradas mediante responsables, drenaje y repuestos. La visita de Max y Aria reforzó su ruta hacia delegar sin dejar que su orgullo convierta cada problema en carga personal.
 - **Ruta autónoma vigente:** `Meta:` ordenar Minas Quebradas, drenaje, repuestos y responsables. `Ambición:` construir una comunidad que sobreviva a su ausencia y a su orgullo. `Vínculo:` Hessa, mineros y equipos de la Corona. `Obstáculo / hito:` delegar una decisión técnica sin corregirla por reflejo.
@@ -140,4 +146,4 @@ El Día 500, Kazuki viajó personalmente a la capital de Aldoria bajo una identi
 
 - Kazuki envió una carta personal desde Minas Quebradas; Max la recibió, la leyó y decidió no responder todavía. La correspondencia no incluye un G1 ni abre la red de Aldoria.
 - Kazuki continúa delegando mantenimiento y midiendo cargas de la instalación. Hessa mantiene su esfera comunitaria separada y no funciona como subordinada administrativa.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].

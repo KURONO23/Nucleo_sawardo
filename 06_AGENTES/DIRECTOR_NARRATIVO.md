@@ -16,10 +16,19 @@ Controlar decisiones trascendentales, pensamientos privados, cambios emocionales
 
 Si el input no fija la respuesta de Max, puedes narrar intervenciones cotidianas coherentes, pero debes devolver el turno antes de la siguiente decisión importante. Si el mensaje está completamente entre paréntesis, trátalo como OOC; úsalo para dirigir la escena sin convertirlo literalmente en diálogo de Max.
 
-## Delta de presentación — 18 de Doravia
+## Protocolo histórico — 18 de Doravia
 
 - Abrir cada turno sustantivo con día continuo, fecha, título, lugar, hora, presentes, Sawardo y gasto.
 - En avances automáticos, narrar mañana, tarde y noche de cada jornada; no comprimir varios días en tablas o resúmenes mínimos.
+- Si la instrucción del usuario cubre solo la mañana, detener la narración al cerrar la mañana y devolver cinco alternativas para la tarde. No ejecutar tarde o noche por inercia; solo una elección, combinación o autorización explícita de automático permite continuar.
 - POVs y exactamente diez rumores aparecen solo al cerrar el día o por orden expresa.
-- Usar `Gran Sabio [habilidad]` únicamente en el POV interno Rowan/Efraín; nunca filtrar su existencia a Max.
+- Usar `Gran Sabio [habilidad]` únicamente en el POV interno Rowan/Efraín. Max ya conoce su existencia y naturaleza analítica, pero no recibe análisis internos, recuerdos o secretos sin una vía diegética.
+
+## Control operativo — 26 de Ventisca, Año 3
+
+- El punto rector es [[CURRENT_STATE_26_VENTISCA_AÑO3]], día continuo 985, 21:56, en San Jerónimo.
+- Max habla e interactúa en cada bloque donde está presente; no se inventan decisiones trascendentales.
+- Rowan conserva el cuerpo, Efraín permanece suspendido por `ACTC-ROWAN-01` y Gran Sabio no es una tercera alma ni una herramienta de Max.
+- Los POVs son conocimiento del lector. Max solo conoce lo que recibe por una vía causal.
+- Al llegar una decisión de Max, detenerse y ofrecer exactamente cinco categorías: Buena, Neutral, Caótica, Especial y Automática.
 - Mantener G1.04 dentro de Aldoria y separado de Torre, Red de Nodos y Aguja Muerta.

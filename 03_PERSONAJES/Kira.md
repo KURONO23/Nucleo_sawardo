@@ -1,10 +1,20 @@
 # Kira
 
-## Identidad estable
-Kira, de 59 años, es Guildmaster de Thornhaven y exaventurera de rango S; perdió el ojo izquierdo ante un jefe de mazmorra antes de retirarse del campo. Es práctica, incisiva y poco impresionable. Su autoridad nace de experiencia de riesgo real y no puede deformarse en una simple burócrata.
+## ESTADO VIGENTE AL CORTE DE VENTISCA
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Kira#CORTE DE EDAD — 8 DE VENTISCA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+## Identidad estable
+Kira, de **60 años**, es Guildmaster de Thornhaven y exaventurera de rango S; perdió el ojo izquierdo ante un jefe de mazmorra antes de retirarse del campo. Es práctica, incisiva y poco impresionable. Su autoridad nace de experiencia de riesgo real y no puede deformarse en una simple burócrata.
+
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Dirige contratos y clasificación formal de misiones de F a S. El Gremio desarrolla tutorías, enfermería y fondo de veteranos tras aportes de Max, sin que esos aportes sustituyan su autoridad. V. Sable continúa como expediente abierto.
+
+## CORTE DE EDAD — 8 DE VENTISCA, AÑO 3
+
+- El cumpleaños del 6 de Estival ya fue atravesado: Kira pasa de 59 a **60 años**.
 
 ## CRONOLOGÍA CANÓNICA
 - Año 1: evalúa oficialmente a Max y protege información sensible sobre su crecimiento anómalo.
@@ -25,7 +35,7 @@ Fuente final: `00_FUENTES/historia_original/`, [[AUDITORIA_GREMIO_FONDO_VETERANO
 
 ## ADDENDUM DE EDAD — AÑO 3
 
-- Edad inicial comprobada: **58 años**.
+- Edad inicial comprobada: **58 años**; edad vigente al corte de 8 de Ventisca, Año 3: **60 años** tras el cumpleaños del 6 de Estival del Año 3.
 - Después del cumpleaños narrado durante el Año 2: **59 años**.
 - La fecha mensual exacta requiere conciliación; la celebración no se elimina. Véase [[REGISTRO_DE_EDADES_Y_CUMPLEANOS]].
 
@@ -85,7 +95,7 @@ En el día 26 llega con cuatro agentes para entregar quejas formales de Marlowe,
 
 Llega a la fiesta a las 18:02, conversa con Max, prueba la celebración y respalda su efecto social fuera de registro. La narración cambia su aporte prometido a tres músicos y dos barriles con otra marca; esos detalles no sustituyen el acuerdo original. Se retira aproximadamente una hora antes de las 21:50 (misma fuente primaria).
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 Guildmaster de Thornhaven y enlace gremial propuesto por Max ante la Corona. No viaja en la comitiva de Aldoria; su última presencia directa fue la fiesta de la finca del día 27. Aldric acepta que futuras solicitudes dirigidas a Max pasen por ella (misma fuente primaria).
 
@@ -128,7 +138,7 @@ Fuentes: `00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`,
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Protegió la cadena gremial, mantuvo separada la investigación de V. Sable y registró la disponibilidad real de Max para una futura misión S. No hay contrato aceptado ni expediente falsificado.
 - **Ruta autónoma vigente:** `Meta:` mantener el expediente de V. Sable y la cadena de custodia. `Ambición:` que Thornhaven investigue amenazas complejas sin depender de un aventurero excepcional. `Vínculo:` Jasmine, interrogadores y comerciantes protegidos. `Obstáculo / hito:` producir una hipótesis graduada que pueda compartir con la Corona.

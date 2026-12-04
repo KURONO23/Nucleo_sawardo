@@ -1,5 +1,11 @@
 # REGISTRO HISTÓRICO — ANTIGUA ETIQUETA “KAEL EXPLORADORA”
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Kael_Exploradora_Blackpeak#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Canon vigente y resolución:** La exploradora veterana de Blackpeak se llama oficialmente **[[Romina_Exploradora_Blackpeak|Romina]]**.
@@ -10,7 +16,7 @@
 
 - Consultar la ficha canónica de [[Romina_Exploradora_Blackpeak]]: voz áspera, directa, curtida por expediciones de alta montaña y advertencias técnicas sobre wyverns en The Cracked Shield.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - Redirigido formalmente hacia [[Romina_Exploradora_Blackpeak]].
 
@@ -85,7 +91,7 @@ Patrones de comunicación, caza y mando de wyverns, obtenidos en una expedición
 
 Sin datos.
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 En The Cracked Shield, Thornhaven.
 
@@ -100,7 +106,7 @@ Fuente primaria: `00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Añ
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Este archivo continúa como redirección histórica. Todo crecimiento vigente corresponde a [[Romina_Exploradora_Blackpeak]].
 - **Ruta autónoma vigente:** La ruta se conserva en la ficha canónica indicada; esta nota no genera hechos independientes.

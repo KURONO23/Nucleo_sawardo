@@ -1,5 +1,13 @@
 # Vivienne Silverstream
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Vivienne_Silverstream#CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **26 años**. Cumpleaños: 21 de Doravia. Edad normalizada del canon derivado; mantiene agencia propia en comercio exterior, logística y redes de Casa Gutiérrez.
+
 ## Identidad estable
 Vivienne Silverstream gestiona comercio exterior, logística y redes de Casa Gutiérrez. Es cálida, observadora, negociadora y sensible a ser tratada como adorno. Su estatus familiar no reemplaza su competencia de rutas, contratos y distribución.
 
@@ -13,7 +21,7 @@ La fuente primaria y [[FINANZAS_CANON_VIGENTE]] prevalecen. La futura gala y rec
 
 > **Corte histórico de este bloque:** 5 de Verdalia, Año 3. Responsable de comercio exterior y redes de Casa Gutiérrez; prepara una gala noble-cultural benéfica como `SEMILLA`, no como evento confirmado.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 
 - Mantiene rutas, contratos y distribución post-Festival con criterio propio.
 - Su salario es de 800 oro mensuales desde el 26 de Bruma, sin retroactividad.
@@ -120,7 +128,7 @@ Vivienne concibió por iniciativa propia una gala noble-cultural benéfica auté
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Mantuvo contactos, cargas y compromisos culturales con límites logísticos, y conserva como propuesta una gala benéfica todavía sin fecha ni presupuesto. Su crecimiento consiste también en rechazar saturación y contratos inseguros.
 - **Ruta autónoma vigente:** `Meta:` ordenar rutas, cargas y solicitudes internacionales del teatro y Esmeralda. `Ambición:` dominar una red comercial ética y resistente. `Vínculo:` Natalia, Liora, proveedores y capitanes. `Obstáculo / hito:` decidir qué contrato rechazar por saturación o riesgo.
@@ -177,4 +185,9 @@ Vivienne concibió por iniciativa propia una gala noble-cultural benéfica auté
 
 - Vivienne mantiene sus responsabilidades administrativas y revisará los asientos del estreno junto a Natalia y Elise. No se fija un dividendo nuevo sin soporte documental.
 - Su cumpleaños del 21 de Doravia permanece reservado en el calendario; la continuidad no lo resuelve antes de que Max pueda intervenir.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y [[CALENDARIO_MUNDIAL_CANONICO]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[CALENDARIO_MUNDIAL_CANONICO]].
+
+## CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3
+
+- Mantiene rutas, contratos, teatro y pagos de Esmeralda en contabilidad separada; sueldo y dividendos solo se usan con la cifra confirmada en el libro financiero.
+- Próximo hito: filtrar un contrato comercial riesgoso y coordinar con Natalia y Elise un cierre verificable.

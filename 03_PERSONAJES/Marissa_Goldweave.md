@@ -1,5 +1,11 @@
 # Marissa Goldweave — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Marissa_Goldweave#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Marissa Goldweave.
@@ -17,7 +23,7 @@
   > «Llevo más de treinta años vistiendo y amueblando las residencias más exigentes de este reino; sé distinguir a un cliente que busca apariencias de uno que busca un hogar verdadero.»  
   — Marissa Goldweave recibiendo a Max en The Golden Hearth (`00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`, líneas 16210–16268).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** The Golden Hearth, Distrito de Artesanos de Aldoria.
 - **Responsabilidad actual:** Dirección de talleres de carpintería y ebanistería fina, atención a residencias distinguidas y proveedora de mobiliario para proyectos del Consorcio.
@@ -94,7 +100,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` mejorar muebles, telas y ergonomía. `Ambición:` convertir su taller en escuela artesanal. `Vínculo:` clientes y proveedores. `Obstáculo / hito:` rechazar una copia de baja calidad y explicar por qué.

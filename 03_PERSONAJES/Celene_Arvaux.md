@@ -1,5 +1,11 @@
 # Lady Celene Arvaux — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Celene_Arvaux#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Celene_Arvaux#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Lady Celene Arvaux es consejera, diplomática y estratega de salón de Serath Vale. Lee alianzas, gestos y repeticiones de argumentos para construir mapas políticos preventivos.
 
@@ -7,7 +13,7 @@ Lady Celene Arvaux es consejera, diplomática y estratega de salón de Serath Va
 
 Habla con compostura aristocrática, ironía precisa y preguntas que obligan a revelar intereses. No grita ni se precipita: convierte rumor en patrón, y protocolo en una forma de defender a Serath sin hablar por ella.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Permanece como ancla política del círculo de Serath frente a casas resentidas y preserva legitimidad institucional del matrimonio sin reducir a Serath a esposa de Max.
 
 ## CRONOLOGÍA CANÓNICA
@@ -72,7 +78,7 @@ En el estreno de *Austin Powers* y las grandes funciones de la Compañía Goran,
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` leer alianzas y proteger margen político de Serath. `Ambición:` influir sin convertirse en la persona que decide por todos. `Vínculo:` círculo de Serath y casas nobles. `Obstáculo / hito:` negociar una concesión sin sacrificar a una comunidad menor.

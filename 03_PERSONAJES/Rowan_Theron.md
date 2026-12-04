@@ -1,5 +1,12 @@
 # Príncipe Rowan Theron — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Situación confirmada en el presente rector:** Rowan conserva el cuerpo y Efraín permanece suspendido en su interior. Gran Sabio es su habilidad analítica, no una entidad omnisciente.
+- **Referencia individual más reciente por mes documentado:** [[Rowan_Theron#ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Rowan Theron.
@@ -18,7 +25,7 @@
   — Rowan señalando al escenario muerto de la risa.
 - **Criterio político en escena confirmada:** Durante la audiencia con el Rey Aldric demostró un agudo sentido analítico, distinguiendo con precisión entre quién hace más ruido cortesano y quién representa una amenaza real (`isekai Día 588...`, líneas 576–628).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Palacio Real de Aldoria y distritos culturales de la ciudad.
 - **Responsabilidad actual:** Representación cultural de la Corona, mecenas de las iniciativas recreativas juveniles y enlace con los talleres del Consorcio.
@@ -98,7 +105,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Pidió que las iniciativas culturales fueran evaluadas también por su continuidad financiera. Evoluciona de mecenas entusiasta hacia patrocinador responsable.
 - **Ruta autónoma vigente:** `Meta:` apoyar artes, ingeniería y festividades sin convertirlas en adorno real. `Ambición:` ser mecenas cultural con responsabilidad pública. `Vínculo:` artistas, Galwin y estudiantes. `Obstáculo / hito:` financiar un proyecto que pueda sobrevivir sin la Corona.
@@ -157,11 +164,19 @@
 - Rowan recibió informes públicos y cortesanos sobre el estreno, la delegación de Max y el movimiento cultural de Aldoria. No abandona su naturaleza contenida ni se vuelve antagonista automático.
 - Continúa confinado; Efraín y el Gran Sabio coexisten dentro de su cuerpo conforme a la historia paralela. Rowan conserva la capacidad de cuestionar el informe y de poner límites a interpretaciones precipitadas.
 - No tiene acceso directo al G1.04 ni a la Torre de los Nombres. Su siguiente hito es observar las consecuencias públicas del estreno.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]] y [[00_FUENTES/historias_paralelas/GUIA_DE_CONVERGENCIA_ROWAN_EFRAIN_GRAN_SABIO]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[00_FUENTES/historias_paralelas/GUIA_DE_CONVERGENCIA_ROWAN_EFRAIN_GRAN_SABIO]].
 
 ## ADDENDUM DE ESTADO — 20 DE DORAVIA, AÑO 3
 
 - Rowan recuperó autonomía suficiente para salir de la simulación, alcanzar a Max y pedir ayuda. No está separado de Efraín ni controla el cuerpo de forma permanente.
 - Max conoce ahora la existencia de Rowan, Efraín y Gran Sabio. Rowan acepta buscar una solución sin destruir ni transferir a Efraín.
 - La ruta Egg de misiones sociales y prácticas por Aldoria queda como propuesta abierta; no fue presentada a Aldric ni autorizada.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Rowan conserva el cuerpo y la autoridad física después de `ACTC-ROWAN-01`.
+- Efraín permanece suspendido dentro de él; esto no convierte a Rowan en villano ni prueba que consienta todo lo ocurrido.
+- Gran Sabio sigue disponible como habilidad analítica según sus límites; no obtuvo acceso a secretos técnicos de Max.
+- Su vida palaciega y reacción al alejamiento de Max deben continuar por ruta autónoma, sin usar POV de Rowan para desplazar la escena actual.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].

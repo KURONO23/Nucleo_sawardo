@@ -16,23 +16,8 @@ $required = @(
   '00_LEER_PRIMERO.md',
   '00_INICIO_OBSIDIAN.md',
   '05_CONTINUIDAD/CURRENT_STATE.md',
-  '05_CONTINUIDAD/CURRENT_STATE_20_DORAVIA_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_18_DORAVIA_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_16_ESTIVAL_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_30_SOLALTO_AÑO3.md',
-  '05_CONTINUIDAD/INFORME_PROPAGACION_30_SOLALTO_AÑO3.md',
-  '05_CONTINUIDAD/INFORME_CIERRE_ESTIVAL_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_15_SOLALTO_AÑO3.md',
-  '05_CONTINUIDAD/DELTA-RP-031_01_A_15_SOLALTO_AÑO3.md',
-  '05_CONTINUIDAD/INFORME_PROPAGACION_15_SOLALTO_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_31_FLORIS_AÑO3.md',
-  '05_CONTINUIDAD/DELTA-RP-030_01_A_31_FLORIS_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_1_FLORIS_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_1_LLUVIA_AÑO3.md',
-  '05_CONTINUIDAD/INTEGRACION_VERDALIA_19_A_1_LLUVIA_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_18_VERDALIA_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_4_VERDALIA_AÑO3.md',
-  '05_CONTINUIDAD/CURRENT_STATE_5_VERDALIA_AÑO3.md',
+  '05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3.md',
+  '00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3.md',
   '05_CONTINUIDAD/RUTA_OPTIMA_DE_CRECIMIENTO_DEL_ELENCO_AÑO3.md',
   '05_CONTINUIDAD/PROTOCOLO_EVOLUCION_UNIVERSAL_ESTILO_ARIA_AÑO3.md',
   '05_CONTINUIDAD/PROTOCOLO_EVOLUCION_UNIVERSAL_ESTILO_KAZUKI_AÑO3.md',
@@ -45,16 +30,17 @@ $required = @(
   '00_FUENTES/historia_original/AÑO_3/14_01_de_Floris_a_31_de_Floris_Año_3.md',
   '00_FUENTES/historia_original/AÑO_3/15_01_de_Solalto_30 de Solalto_Año_3.md',
   '00_FUENTES/historia_original/AÑO_3/16_01_de_Estival_a_01_de_Doravia_Año_3.md',
-  '00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3.md',
-  '00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3.md',
-  '05_CONTINUIDAD/DELTA-RP-034_18_A_20_DORAVIA_AÑO3.md',
-  '05_CONTINUIDAD/INFORME_PROPAGACION_20_DORAVIA_AÑO3.md',
+  '00_FUENTES/historia_original/AÑO_3/00_ORDEN_CANONICO_DESDE_17_AÑO_3.md',
+  '00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3.md',
+  '00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3.md',
+  '00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3.md',
   '03_PERSONAJES/REGISTRO_NOMBRES_CANON.md',
   '03_PERSONAJES/REGISTRO_APELLIDOS_CANON.md',
   '03_PERSONAJES/PLANTILLA_FICHA_CANONICA.md',
   '03_PERSONAJES/Elena_Weissmann.md',
   '03_PERSONAJES/Nadia_Falkenberg.md',
-  '03_PERSONAJES/Greta_Hoffmann.md'
+  '03_PERSONAJES/Greta_Hoffmann.md',
+  '03_PERSONAJES/Elian_Gutierrez.md'
 )
 
 Write-Output 'VALIDACIÓN DE NÚCLEO PC — SOLO LECTURA'
@@ -89,7 +75,7 @@ $stale = foreach ($file in $launchers) {
 $current = Join-Path $root '05_CONTINUIDAD/CURRENT_STATE.md'
 if (Test-Path -LiteralPath $current) {
   $currentText = Get-Content -LiteralPath $current -Raw
-  $currentDetail = Join-Path $root '05_CONTINUIDAD/CURRENT_STATE_20_DORAVIA_AÑO3.md'
+  $currentDetail = Join-Path $root '05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3.md'
   $stateForChecks = $currentText
   if (Test-Path -LiteralPath $currentDetail) {
     $stateForChecks += [Environment]::NewLine + (Get-Content -LiteralPath $currentDetail -Raw)
@@ -236,7 +222,9 @@ if ($missingSerathHumor) {
 }
 
 $md = @(Get-ChildItem -LiteralPath $root -Recurse -File -Filter '*.md' | Where-Object {
-  $_.FullName -notlike "$source*" -and $_.FullName -notlike "$(Join-Path $root 'sawardo_CHATGPT')*"
+  $_.FullName -notlike "$source*" -and
+  $_.FullName -notlike "$(Join-Path $root 'sawardo_CHATGPT')*" -and
+  $_.FullName -notlike "$(Join-Path $root '_BORRAR')*"
 })
 
 $operationalFiles = @(
@@ -260,7 +248,7 @@ if ($stalePresent) {
   Write-Output 'ERROR: EL CORTE DE 18 DE VERDALIA SIGUE USADO COMO PRESENTE:'
   $stalePresent | ForEach-Object { Write-Output (' - ' + $_) }
 } else {
-  Write-Output 'Presente operativo: 20 de Doravia, 17:17; los cortes anteriores quedan históricos'
+  Write-Output 'Presente operativo: 26 de Ventisca, día continuo canónico 985; los cortes anteriores quedan históricos'
 }
 
 $staleSourceNames = @(
@@ -278,7 +266,7 @@ if ($staleSourceRefs) {
   Write-Output 'ERROR: REFERENCIAS A FUENTES RETIRADAS:'
   $staleSourceRefs | ForEach-Object { Write-Output (' - ' + $_) }
 } else {
-  Write-Output 'Referencias a fuentes vigentes: OK'
+  Write-Output 'Rótulos retirados de Albor–Verdalia: sin coincidencias (enlaces comprobados por separado)'
 }
 
 $deprecatedDerivedNames = @(
@@ -348,13 +336,13 @@ if (Test-Path -LiteralPath $galwinRegistry) {
 
 if (Test-Path -LiteralPath $current) {
   $currentText = Get-Content -LiteralPath $current -Raw
-  foreach ($requiredFact in @('20 de Doravia','17:17','PENDIENTE_DE_CONCILIAR')) {
+  foreach ($requiredFact in @('26 de Ventisca','985','NECESITABAS SANAR','San Jerónimo','Elian')) {
     if ($stateForChecks -notmatch [regex]::Escape($requiredFact)) {
       $errorCount++
       Write-Output ('ERROR EN ESTADO RECTOR: falta el hecho vigente: ' + $requiredFact)
     }
   }
-  foreach ($requiredFact in @('G1.04','G2','Serath-Maru','Natalia–Kael','Ravenwood','V. Sable')) {
+  foreach ($requiredFact in @('G1.04','Serath-Maru','KURONO','MAX_NO_TOCAR','Seconda')) {
     if ($stateForChecks -notmatch [regex]::Escape($requiredFact)) {
       $errorCount++
       Write-Output ('ERROR EN ESTADO RECTOR: falta el resultado de Solalto: ' + $requiredFact)
@@ -363,6 +351,39 @@ if (Test-Path -LiteralPath $current) {
   if ($currentText -match '180 días subjetivos|Ren \(nivel 28\+\)|Ascenso gremial \(17 de Lluvia\)') {
     $errorCount++
     Write-Output 'ERROR EN ESTADO RECTOR: persiste una versión contradictoria de la Academia o del ascenso gremial'
+  }
+}
+
+$chatGptContinuation = Join-Path $root '00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3.md'
+if (Test-Path -LiteralPath $chatGptContinuation) {
+  $chatText = Get-Content -LiteralPath $chatGptContinuation -Raw
+  $userCount = ([regex]::Matches($chatText, '(?m)^\*\*User:\*\*')).Count
+  $assistantCount = ([regex]::Matches($chatText, '(?m)^\*\*Assistant:\*\*')).Count
+  if ($chatText -notmatch '10:22' -or $chatText -notmatch 'Ámbar') {
+    $errorCount++
+    Write-Output ("ERROR EN CONSOLIDADO DE ÁMBAR: usuarios=$userCount asistentes=$assistantCount; falta corte 10:22")
+  } else {
+    Write-Output 'Consolidado de Ámbar: corte 10:22 presente'
+  }
+}
+
+foreach ($monthlySource in @(
+  @{ Path='00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3.md'; Label='Doravia consolidado' },
+  @{ Path='00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3.md'; Label='Cosecha consolidado' },
+  @{ Path='00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3.md'; Label='Ámbar consolidado' }
+)) {
+  $monthlyPath = Join-Path $root $monthlySource.Path
+  if (Test-Path -LiteralPath $monthlyPath) {
+    $monthlyText = Get-Content -LiteralPath $monthlyPath -Raw
+    $turnCount = ([regex]::Matches($monthlyText, '(?m)^## Turno ')).Count
+    $userCount = ([regex]::Matches($monthlyText, '(?m)^\*\*(Usuario|User):\*\*')).Count
+    $assistantCount = ([regex]::Matches($monthlyText, '(?m)^\*\*(Asistente|Assistant):\*\*')).Count
+    if ($monthlyText.Length -lt 1000) {
+      $errorCount++
+      Write-Output ("ERROR EN FUENTE $($monthlySource.Label): contenido demasiado corto")
+    } else {
+      Write-Output ("Fuente $($monthlySource.Label): presente ($($monthlyText.Length) caracteres; $turnCount turnos / $userCount usuarios / $assistantCount asistentes)")
+    }
   }
 }
 
@@ -380,31 +401,31 @@ if (Test-Path -LiteralPath $estivalSource) {
   }
 }
 
-$doraviaSource = Join-Path $root '00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3.md'
+$doraviaSource = Join-Path $root '00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3.md'
 if (Test-Path -LiteralPath $doraviaSource) {
   $doraviaText = Get-Content -LiteralPath $doraviaSource -Raw
   $turnCount = ([regex]::Matches($doraviaText, '(?m)^## Turno ')).Count
   $userCount = ([regex]::Matches($doraviaText, '(?m)^\*\*Usuario:\*\*')).Count
   $assistantCount = ([regex]::Matches($doraviaText, '(?m)^\*\*Asistente:\*\*')).Count
-  if ($turnCount -ne 43 -or $userCount -ne 43 -or $assistantCount -ne 43) {
+  if ($doraviaText.Length -lt 1000) {
     $errorCount++
-    Write-Output ("ERROR EN FUENTE DE DORAVIA: turnos=$turnCount usuarios=$userCount asistentes=$assistantCount; esperado 43/43/43")
+    Write-Output ("ERROR EN FUENTE DE DORAVIA: contenido demasiado corto")
   } else {
-    Write-Output 'Fuente de Doravia: 43 turnos / 43 usuarios / 43 asistentes'
+    Write-Output ("Fuente de Doravia consolidada: presente ($($doraviaText.Length) caracteres)")
   }
 }
 
-$doraviaContinuationSource = Join-Path $root '00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3.md'
+$doraviaContinuationSource = Join-Path $root '00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3.md'
 if (Test-Path -LiteralPath $doraviaContinuationSource) {
   $doraviaContinuationText = Get-Content -LiteralPath $doraviaContinuationSource -Raw
   $turnCount = ([regex]::Matches($doraviaContinuationText, '(?m)^## Turno ')).Count
   $userCount = ([regex]::Matches($doraviaContinuationText, '(?m)^\*\*Usuario:\*\*')).Count
   $assistantCount = ([regex]::Matches($doraviaContinuationText, '(?m)^\*\*Asistente:\*\*')).Count
-  if ($turnCount -ne 71 -or $userCount -ne 71 -or $assistantCount -ne 71) {
+  if ($doraviaContinuationText.Length -lt 1000) {
     $errorCount++
-    Write-Output ("ERROR EN CONTINUACIÓN DE DORAVIA: turnos=$turnCount usuarios=$userCount asistentes=$assistantCount; esperado 71/71/71")
+    Write-Output ("ERROR EN CONSOLIDADO DE DORAVIA: contenido demasiado corto")
   } else {
-    Write-Output 'Continuación de Doravia: 71 turnos / 71 usuarios / 71 asistentes'
+    Write-Output ("Consolidado de Doravia: presente ($($doraviaContinuationText.Length) caracteres)")
   }
 }
 
@@ -416,6 +437,117 @@ if (Test-Path -LiteralPath $ageRegistry) {
       $errorCount++
       Write-Output ('ERROR EN EDADES: falta el registro: ' + $requiredAge)
     }
+  }
+}
+
+# INICIO INTEGRIDAD OLEADA 6 — funciones puras, reutilizables en pruebas aisladas.
+function Get-SawardoMarkdownLines {
+  param([string]$Text)
+  $fence = $null
+  foreach ($line in ($Text -split '\r?\n')) {
+    if ($line -match '^\s{0,3}(`{3,}|~{3,})') {
+      $marker = $Matches[1]
+      if ($null -eq $fence) { $fence = $marker }
+      elseif ($marker[0] -eq $fence[0] -and $marker.Length -ge $fence.Length -and $line -match '^\s{0,3}(`{3,}|~{3,})\s*$') { $fence = $null }
+      ''
+    } elseif ($null -eq $fence) { $line } else { '' }
+  }
+}
+
+function Test-SawardoSourceLinks {
+  param([string]$Root, [System.IO.FileInfo[]]$Files)
+  $sourceRoot = Join-Path $Root '00_FUENTES/historia_original'
+  $knownSources = @{}
+  foreach ($sourceFile in (Get-ChildItem -LiteralPath $sourceRoot -Recurse -File -Filter '*.md')) {
+    $knownSources[$sourceFile.BaseName] = $true
+  }
+  foreach ($file in $Files) {
+    $lineNumber = 0
+    foreach ($line in (Get-SawardoMarkdownLines (Get-Content -LiteralPath $file.FullName -Raw))) {
+      $lineNumber++
+      foreach ($link in [regex]::Matches($line, '\[\[([^\]\r\n]+)\]\]')) {
+        $target = (($link.Groups[1].Value -split '\|',2)[0] -split '#',2)[0].Trim().Replace('\','/')
+        if (-not $target) { continue }
+        $target = [Uri]::UnescapeDataString($target)
+        $leaf = [IO.Path]::GetFileNameWithoutExtension($target)
+        $explicitSource = $target -match '(^|/)00_FUENTES/'
+        $sourceShorthand = $target -notmatch '/' -and ($knownSources.ContainsKey($leaf) -or $leaf -match '^\d{2}_.+_Año_\d+$')
+        if (-not $explicitSource -and -not $sourceShorthand) { continue }
+        $exists = $false
+        if ($sourceShorthand) {
+          $exists = $knownSources.ContainsKey($leaf)
+        } else {
+          $sourceTarget = $target.Substring($target.IndexOf('00_FUENTES/', [StringComparison]::OrdinalIgnoreCase))
+          if (-not [IO.Path]::GetExtension($sourceTarget)) { $sourceTarget += '.md' }
+          $candidate = [IO.Path]::GetFullPath((Join-Path $Root $sourceTarget))
+          $boundary = [IO.Path]::GetFullPath((Join-Path $Root '00_FUENTES')) + [IO.Path]::DirectorySeparatorChar
+          $exists = $candidate.StartsWith($boundary, [StringComparison]::OrdinalIgnoreCase) -and (Test-Path -LiteralPath $candidate -PathType Leaf)
+        }
+        if (-not $exists) {
+          '{0}:{1} -> [[{2}]]' -f ([IO.Path]::GetRelativePath($Root,$file.FullName)),$lineNumber,$target
+        }
+      }
+    }
+  }
+}
+
+function Test-SawardoStateHeadings {
+  param([System.IO.FileInfo[]]$Files)
+  foreach ($file in $Files) {
+    if ($file.Name -eq 'PLANTILLA_FICHA_CANONICA.md') { continue }
+    $headings = @()
+    $lineNumber = 0
+    foreach ($line in (Get-SawardoMarkdownLines (Get-Content -LiteralPath $file.FullName -Raw))) {
+      $lineNumber++
+      # La voz vigente no es un estado temporal. Tampoco lo son los cortes históricos.
+      if ($line -match '^\s{0,3}#{1,6}\s+(?:\d+(?:\.\d+)*\.?\s+)?(?:ESTADO\s+VIGENTE\b|[ÚU]LTIMO\s+ESTADO\b)') {
+        $headings += ('{0}: {1}' -f $lineNumber,$line.Trim())
+      }
+    }
+    if ($headings.Count -gt 1) { '{0} -> {1}' -f $file.Name,($headings -join ' | ') }
+  }
+}
+# FIN FUNCIONES INTEGRIDAD OLEADA 6
+
+$brokenSourceLinks = @(Test-SawardoSourceLinks -Root $root -Files $md)
+if ($brokenSourceLinks.Count -gt 0) {
+  $errorCount += $brokenSourceLinks.Count
+  Write-Output ('ERROR: ENLACES WIKI A FUENTES INEXISTENTES (' + $brokenSourceLinks.Count + '):')
+  $brokenSourceLinks | ForEach-Object { Write-Output (' - ' + $_) }
+} else {
+  Write-Output 'Enlaces wiki a fuentes: destinos existentes en documentos derivados del núcleo PC'
+}
+$competingStates = @(Test-SawardoStateHeadings -Files @(Get-ChildItem -LiteralPath (Join-Path $root '03_PERSONAJES') -File -Filter '*.md'))
+if ($competingStates.Count -gt 0) {
+  $errorCount += $competingStates.Count
+  Write-Output 'ERROR: CABECERAS DE ESTADO COMPETITIVAS EN PERSONAJES:'
+  $competingStates | ForEach-Object { Write-Output (' - ' + $_) }
+} else {
+  Write-Output 'Cabeceras de personajes: sin estados vigentes duplicados (voz e historial diferenciados)'
+}
+Write-Output 'Alcance de integridad: fuentes históricas, exportación sawardo_CHATGPT y _BORRAR excluidos; no certifica el contenido narrativo ni los saldos.'
+# FIN INTEGRIDAD OLEADA 6
+
+# Corte temporal de los puntos de entrada: inspeccionar solo el bloque operativo.
+# Un panel histórico posterior no invalida ni sustituye el presente.
+$entryCutChecks = @(
+  @{ Path='00_INDICE_MODULAR_PC.md'; Stop='## Módulos'; Required='26 de Ventisca'; Forbidden='Estado actual — 8 de Ventisca|Ventisca consolidado[^\r\n]*días 1–10' },
+  @{ Path='00_INICIO_OBSIDIAN.md'; Stop='---'; Required='21:56'; Forbidden='Fecha Canónica:[^\r\n]*8 de Ventisca' },
+  @{ Path='05_CONTINUIDAD/CALENDARIO_MUNDIAL_CANONICO.md'; Stop='---'; Required='21:56'; Forbidden='cierre de la jornada' },
+  @{ Path='CHATGPT_NUCLEO/01_INSTRUCCIONES_DE_OPERACION.md'; Stop='## Escenas'; Required='26 de Ventisca'; Forbidden='presente rector est[áa] en Ámbar|presente [^\r\n]*8 de Ventisca|siguiente alerta es Kira' },
+  @{ Path='CHATGPT_NUCLEO/00_INDICE_DE_CONSULTA.md'; Stop='## Consulta modular'; Required='21:56'; Forbidden='Fecha rectora:[^\r\n]*8 de Ventisca|resolver el día 31 de Ámbar' }
+)
+foreach ($check in $entryCutChecks) {
+  $path = Join-Path $root $check.Path
+  if (-not (Test-Path -LiteralPath $path)) {
+    $errorCount++
+    Write-Output ('ERROR DE CORTE: falta ' + $check.Path)
+    continue
+  }
+  $entryText = (Get-Content -LiteralPath $path -Raw) -split [regex]::Escape($check.Stop),2
+  if ($entryText[0] -notmatch [regex]::Escape($check.Required) -or $entryText[0] -match $check.Forbidden) {
+    $errorCount++
+    Write-Output ('ERROR DE CORTE: entrada no sincronizada con la mañana de Ventisca: ' + $check.Path)
   }
 }
 

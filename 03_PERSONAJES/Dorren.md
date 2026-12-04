@@ -1,5 +1,11 @@
 # Maestro Dorren — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Dorren#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Dorren.
@@ -16,7 +22,7 @@
 - **Actitud ante innovaciones:** Exige ver planos, comprobar el peso del material y probar la resistencia antes de dejarse llevar por el entusiasmo.
 - **Defensa de la dignidad obrera:** Cuando la facción de Veinhardt intentó intimidar a los artesanos, Dorren defendió a Max con firmeza, señalando que jamás habían tenido un patrón tan honorable y generoso.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Gutiérrez Estate y talleres de construcción de Aldoria y Thornhaven.
 - **Responsabilidad actual:** Mantenimiento de estructuras maestras de la hacienda y supervisión de las reformas en almacenes portuarios.
@@ -104,7 +110,7 @@ Cuando Max compró la finca abandonada de Dorian Velthris para fundar **Gutiérr
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` terminar obras con medidas y seguridad reproducibles. `Ambición:` ser maestro mayor que proteja salarios y estándares de cuadrilla. `Vínculo:` Galwin y obreros. `Obstáculo / hito:` rechazar una orden prestigiosa que comprometa la seguridad.

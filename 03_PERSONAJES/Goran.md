@@ -1,5 +1,25 @@
 # Goran
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Goran#ADDENDUM DE ESTADO — 1–18 DE DORAVIA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **37 años**. Cumpleaños: 29 de Cosecha. Edad normalizada del canon derivado; director, dramaturgo y miembro de los Cinco del Barril.
+
+## ECONOMÍA CANÓNICA
+
+- **Participación en Cervecería Esmeralda:** 12%.
+- **Dividendo personal confirmado — Lluvia, Año 3:** **1.920 oro**, correspondiente a su participación en la distribución societaria de 16.000 oro.
+- **Dividendo de Floris, Año 3:** **2.400 oro**; dividendos cerrados Lluvia + Floris: **4.320 oro**.
+- **Escala operativa atribuida desde Lluvia:** **700 oro/mes** por marca y enlace editorial de Esmeralda. La suma nominal hasta el 10 de Ventisca es **5.133,33 oro**; los recibos personales aún deben cotejarse. Véase [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]].
+- **Capital editorial de Año 1:** Max le entregó **1.000 oro** para fundar Editorial Estrella Verde, contratar copistas y establecer distribución. Ese dinero se convirtió en patrimonio institucional de la editorial; no es un sueldo ni un cobro personal pendiente.
+- **Aporte teatral de Año 2:** Max destinó **1.500 oro** a mantenimiento, escenografía, vestuario, instrumentos y mejoras técnicas. Es capital de producción de la compañía, no salario de Goran.
+- **Editorial Estrella Verde:** el segmento editorial conserva una referencia empresarial histórica de **750 oro/mes**; ese ingreso pertenece a la empresa y no se convierte automáticamente en sueldo personal.
+- **Ingresos de teatro y editorial:** taquilla, publicaciones y contratos siguen siendo variables y se suman a su nómina solo cuando exista asiento. El nuevo honorario de 700 oro/mes corresponde exclusivamente a sus funciones operativas en Esmeralda.
+- **Límite contable:** el excedente provisional de 210 oro del estreno de Biro permanece en la cuenta de producción hasta que se documente una distribución.
+
 ## Identidad estable
 Goran es director escénico, dramaturgo, editor, empresario de la Compañía Teatral Goran y miembro de los Cinco del Barril. Su identidad nace como estudiante que transcribe historias oídas y madura en alguien que organiza, protege al elenco y forma autores sin apropiarse de sus voces.
 
@@ -18,7 +38,7 @@ La autoridad final es `00_FUENTES/historia_original/`; véanse también [[PUNTO_
 
 > **Corte histórico de este bloque:** 5 de Verdalia, Año 3. Director de compañía, editor y miembro de los Cinco del Barril. Asesora a Biro, mientras la obra de éste y la comedia de convivencia siguen `PENDIENTES`.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 
 - Sostiene la Compañía Teatral Goran, sus turnos, su salud laboral y su continuidad editorial.
 - Corrige ritmo y coherencia de *La tragedia del último barril* sin ocupar la autoría de Biro.
@@ -80,7 +100,7 @@ En el proyecto de *La tragedia del último barril*, Goran conserva el papel de a
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Asesora la estructura y el ritmo de La tragedia del último barril sin apropiarse de la autoría de Biro. Continúa administrando compañía y proyectos culturales sin que cada idea se convierta automáticamente en estreno.
 - **Ruta autónoma vigente:** `Meta:` dirigir compañía, editorial, _Tragedia_ y búsqueda óptica. `Ambición:` que la cultura local continúe con autores propios. `Vínculo:` Biro, Darian, actores, copistas y estudiantes. `Obstáculo / hito:` escoger qué obra producir sin sobrecargar a la compañía.
@@ -120,4 +140,4 @@ En el proyecto de *La tragedia del último barril*, Goran conserva el papel de a
 
 - Goran dirigió la edición y la coordinación del estreno de *Mi fin de semana con el muerto*. Los cuatro actos y quince escenas llegaron al público sin cambiar el final aprobado.
 - Recibió críticas y aplausos preliminares junto a Max, Haruto, Biro y Darian. Taquilla, gastos y repercusión política aún no tienen asiento definitivo.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].

@@ -1,9 +1,15 @@
 # Daichi — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Daichi#ADDENDUM DE ESTADO — 1–15 DE SOLALTO, AÑO 3]]; [[Daichi#ADDENDUM DE ESTADO — 16–30 DE SOLALTO, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Daichi es un llegado de otro mundo, el más veterano del trío formado con Mika y Ren, e investigador senior de la Corona para la Torre y los nodos antiguos. Es prudente, escéptico, protector y metódico; su habilidad personal sigue desconocida y no se le asigna una por analogía.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Dirige método y seguridad de la investigación Vaelor/ACF-3: separa observación, hipótesis y prueba. El G1/G2 continúa sujeto a pruebas repetibles, límites escritos y retirada segura.
 
 ## CRONOLOGÍA CANÓNICA
@@ -77,7 +83,7 @@ Su crecimiento está en aceptar que el método también debe enseñar y no solo 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Aplicó pruebas adversariales a G1 y sostuvo límites técnicos frente a ruinas y permisos. Su desconfianza se convierte en método transmisible sin desaparecer como rasgo personal.
 - **Ruta autónoma vigente:** `Meta:` probar G1 adversarialmente y custodiar la seguridad de las ruinas. `Ambición:` convertir la desconfianza en método que otros puedan enseñar. `Vínculo:` Mika, Ren, Galwin y Thalion. `Obstáculo / hito:` aprobar una exploración pequeña sin abandonar sus criterios.

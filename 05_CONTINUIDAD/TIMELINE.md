@@ -1,6 +1,12 @@
-# CRONOLOGÍA MAESTRA UNIFICADA — DÍA 1 AL DÍA 634
+# CRONOLOGÍA MAESTRA UNIFICADA — DÍA 1 AL DÍA 985
 
-> **ENCABEZADO HISTÓRICO:** el documento fue iniciado con corte en el Día 634, pero recibió adiciones posteriores. El presente operativo es [[CURRENT_STATE_1_FLORIS_AÑO3]]; los cortes anteriores son históricos y no deben usarse para reanudar.
+> **PRESENTE OPERATIVO:** [[CURRENT_STATE_26_VENTISCA_AÑO3]], 26 de Ventisca, Año 3, día continuo 985, 21:56. El documento fue iniciado con corte en el Día 634 y recibió adiciones posteriores. Los cortes anteriores, incluido [[CURRENT_STATE_30_AMBAR_AÑO3]], son históricos y no deben usarse para reanudar.
+
+## ERA XXV — 10 A 26 DE VENTISCA, AÑO 3 (DÍAS 969–985)
+
+- San Jerónimo completa las primeras dieciséis pruebas de KURONO; la instalación se consolida como sistema de rutas y aprendizaje, no como dispensador automático de poder.
+- La bolsa `MAX_NO_TOCAR` es abierta e inventariada sin activar los objetos desconocidos. El disco de seis marcas y la Piedra de Brasa permanecen bajo guardarraíles.
+- La grabación de Max23 confirma la existencia física de un colaborador de identidad pendiente. El presente termina el 26 de Ventisca a las 21:56, con los días 27–30 y el cierre mensual todavía abiertos.
 
 ## INTEGRACIÓN HISTÓRICA — 4 A 5 DE VERDALIA, AÑO 3 (fecha corregida)
 
@@ -10,7 +16,7 @@
 - **Veylan/Averne:** intermediación provisional; no patrocinador final. V. Sable/Ravenwood se cruzan lentamente y sin unificar identidades o culpas.
 - **Economía:** último saldo líquido conciliado, 905.905 oro; flujo estructural 7.270 oro/mes antes de dividendos variables; el lote rechazado de Esmeralda carece de importe fijado.
 
-## ÚLTIMA INTEGRACIÓN — 26 DE BRUMA A 4 DE VERDALIA, AÑO 3
+## INTEGRACIÓN HISTÓRICA — 26 DE BRUMA A 4 DE VERDALIA, AÑO 3
 
 - **26 Bruma:** Biro continúa _La tragedia del último barril_; Goran ve la película original de _Austin Powers_ y empieza a pensar en cine. Surge una comedia tentativa de convivencia.
 - **1 Verdalia:** Natalia reconoce la nueva nómina; Esmeralda queda rentable sin cifra exacta. Corven activa presión sobre Ravenwood. Yuki dirige su contraoperación. G1 prueba terminales Doctor/Bakarina.
@@ -252,7 +258,7 @@ Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/16_01_de_Estival_a_01_de_
 - **17 de Doravia:** Kazuki envía una carta personal; Max la lee y decide no responder todavía.
 - **18 de Doravia, 20:00–23:04:** estreno completo de *Mi fin de semana con el muerto*. Cuatro actos, quince escenas, final intacto y recepción inmediata favorable. La noche social continúa abierta.
 
-Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
 
 ## ERA XX — 19 A 20 DE DORAVIA, AÑO 3 (DÍAS 886–887)
 
@@ -260,4 +266,52 @@ Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_
 - **20 de Doravia:** Rowan y Efraín llegan al conflicto directo con Max. Haruto, Siri, Mizuki, Yuki, Leo, Ren y Aria participan en el análisis de Gran Sabio.
 - **20 de Doravia, 17:17:** Max conoce la convivencia Rowan–Efraín–Gran Sabio. Great Sage/Raphael queda como hipótesis; no se elige separación ni evolución. Las cinco alternativas quedan abiertas.
 
-Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]].
+Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+## ERA XXI — 20 A 31 DE DORAVIA, AÑO 3 (DÍAS 887–898)
+
+- Max aplica `ACTC-ROWAN-01`: Efraín queda preservado y suspendido dentro de Rowan; Rowan conserva el cuerpo y Gran Sabio sigue siendo una habilidad analítica.
+- La culpa rompe a Max y lo impulsa a abandonar Aldoria. Cruza fuera del continente hasta Valthera y entra en los circuitos de lucha de Puerto Nácar.
+- Nimra Dov se convierte en su manager. `Kiryu` es alias privado; `Dragon Mask`, identidad pública.
+- El **31 de Doravia es día continuo 898**. El mes queda cerrado; el almuerzo reservado del 25 no se declara ocurrido sin evidencia.
+
+## ERA XXII — COSECHA, AÑO 3 (DÍAS 899–928)
+
+- Dragon Mask atraviesa Puerto Nácar, Vardessa y Keralis; emplea estilos terrestres como espectáculo, sin revelar Sawardo.
+- Serath emprende la búsqueda a bordo del barco Serath-Maru con Aria, Haruto, Leo, Ren, Biro, Amane, Misa, Jasmine, Ryu y Kenji.
+- No existen cámaras modernas. El S25 solo reproduce música mediante fonocristales; G1 y la red de Aldoria no funcionan en Valthera.
+- Cosecha tiene 30 días. Las fechas 31–33 que aparecen en la transcripción son rótulos históricos corregidos.
+
+## ERA XXIII — 1 A 30 DE ÁMBAR, AÑO 3 (DÍAS 929–958)
+
+- **4 de Ámbar:** Mara Veylen retiene el título ante Dragon Mask tras una pelea de cinco estrellas. Max abandona máscara y vestuario y continúa su peregrinación.
+- Max llega a San Jerónimo de los Cárdenas y convive con la familia Gutiérrez.
+- **15 de Ámbar, 09:22–09:32:** Chronos lo desplaza a la fundación del pueblo y lo devuelve diez minutos externos después, tras años subjetivos. Sus decisiones producen efectos positivos multigeneracionales.
+- Durante la defensa final, Null Field suprime los poderes isekai de Max y Riven Kaor. Max vuelve gravemente herido; Misa lo estabiliza.
+- **29 de Ámbar:** se cumplen catorce días de inconsciencia.
+- **30 de Ámbar, día 958, 00:31:** Chronos canaliza Reversi, estabiliza a Max a los 39 años biológicos y muestra «NECESITABAS SANAR». Max despierta parcialmente en San Jerónimo.
+- **30 de Ámbar, 00:31–03:39:** Max habla de su culpa con Serath, Aria, Misa, Amane, Jasmine, Ryu y Kenji; pregunta por Aldoria y por su experiencia histórica.
+- **30 de Ámbar, aproximadamente 04:05:** Misa impone descanso y Max duerme.
+- **30 de Ámbar, 08:35–10:22:** llega Elian Gutiérrez, cazador local de 19 años. Se confirma parecido con Max y detención temporal parcial; Haruto, Leo, Ren y Biro participan en el análisis sin resolver el origen.
+
+Fuentes: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]], [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+Continuación: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## ERA XXIV — 9 A 10 DE VENTISCA, AÑO 3 (DÍAS 968–969)
+
+- **9 de Ventisca, día 968:** Max convoca a la familia Gutiérrez y al grupo en San Jerónimo. Nicanor Gutiérrez, abuelo de Elian, autoriza abrir la caja heredada. Reversi restaura solo la estructura exterior; aparece `くろの`, que se canoniza como **KURONO**, el nombre usado por Max23.
+- La caja muestra el **Samsung Galaxy Y** en estasis temporal, la mochila `MAX_NO_TOCAR` todavía cerrada, documentos terrestres, monedas, identificación, llavero, cuaderno, fotografía, tarjetas incompletas, un disco de seis marcas y un anillo sin función confirmada.
+- Las seis familias ven vídeos y fotografías de **Tadeo Cárdenas, Beatriz Gutiérrez, Amaru Quispe, Luz Huamán, Salvador Salazar y Pilar Paredes**. El libro de bodas registra a **Max23 Gutiérrez** unido a **Adela Salazar**, con Julián Gutiérrez, Mariela Cárdenas, Tomás Quispe y Efraín Salazar como testigos.
+- **10 de Ventisca, día 969:** se revisan archivos de viaje de Max23: rechazo de una misión mal pagada, ciudad de tres puertas, encuentro con un dragón, mercado de objetos, reconocimiento del otro viajero, regreso a San Jerónimo y explicación de KURONO. Se confirma que Max23 viajó durante años, reunió objetos raros y volvió por voluntad propia.
+- KURONO queda definido como un proyecto de mazmorra/archivo con rutas **APRENDER, ELEGIR y VOLVER**, incluyendo preparación individual para quien quiera salir del pueblo. No se activa, no entrega recompensas y no se conecta con Chronos, Sawardo, Diavolo, Torre, G1.04, Aguja Muerta, relés o nodos.
+- Ren y Eloy conservan solo una intuición estructural; no se confirma ninguna ruina. Aldoria y sus frentes siguen fuera del conocimiento actual de Max.
+
+Estado rector histórico posterior a este tramo: [[CURRENT_STATE_10_VENTISCA_AÑO3]]. Delta histórica: [[DELTA-RP-039_09_A_10_VENTISCA_AÑO3]]. El presente rector posterior es [[CURRENT_STATE_26_VENTISCA_AÑO3]].
+
+## ADDENDUM — LEGADO POST-DRAGON MASK Y VENTISCA 11–26
+
+- El expediente [[ARCO_POST_DRAGON_MASK_Y_LEGADO_SAN_JERONIMO]] consolida la fundación de San Jerónimo, el moldeo de maná, la autonomía comunitaria, la defensa bajo Null Field y la recuperación posterior de Max.
+- Max volvió de Chronos diez minutos externos después, gravemente herido; Misa lo estabilizó, Chronos/Reversi dejó «NECESITABAS SANAR» tras catorce días inconsciente y Sawardo + Diavolo completaron la rehabilitación en aproximadamente veinticuatro días subjetivos sin combate ni salida.
+- Ventisca 11–26 muestra el despertar de la escuela comunitaria: adaptación colectiva, Peldaños, rutas de Elian y cohortes locales, activación de KURONO, dieciséis primeras pruebas y `MAX_NO_TOCAR` abierta e inventariada.
+- Al corte vigente, Max tiene 40 años cronológicos; San Jerónimo conserva autoridad propia; las cámaras superiores, colaborador de Max23, anomalía y Piedra de Brasa siguen pendientes.

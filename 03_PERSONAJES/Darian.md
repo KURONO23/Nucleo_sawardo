@@ -1,14 +1,31 @@
 # Darian (Capitán Darian Holt)
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Darian#ADDENDUM DE ESTADO — 1–18 DE DORAVIA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre completo:** Capitán Darian Holt (reconocido en círculos íntimos y por Los Cinco del Barril como Darian; posterior dignidad de Barón Darian Holt tras el reconocimiento de la Corona).
 - **Oficio y Rango:** Capitán veterano del Ejército Real y la Guardia de Aldoria; comandante militar respetado con diecisiete años de campañas fronterizas.
 - **Cumpleaños Canónico:** 7 de Ventisca (calendario oficial de Aldoria).
+- **Edad vigente — 8 de Ventisca, Año 3:** **42 años**. Edad normalizada del canon derivado; los diecisiete años de campañas junto a Serath se conservan como trayectoria, no como edad automática.
 - **Apariencia:** Militar en la madurez de su carrera, constitución robusta y porte erguido; mirada curtida por el campo de batalla, cicatrices de campaña y uniforme reglamentario impecable sin excesos ceremoniales.
 - **Personalidad:** Pragmático, directo, leal hasta la médula, riguroso con los reglamentos y la lógica operativa. No tolera la arrogancia cortesana ni la improvisación negligente. Para Serath Vale es un hermano de vida; para Los Cinco del Barril, el cable a tierra de la causalidad.
 - **Habilidades:** Mando táctico, combate marcial con espada pesada y escudo, fortificación, logística militar y análisis deductivo de seguridad.
 - **Límites:** No tiene aptitud mágica ofensiva; desconfía visceralmente de la intriga política que no presenta evidencias documentadas.
+
+## ECONOMÍA CANÓNICA
+
+- **Participación en Cervecería Esmeralda:** 11%.
+- **Dividendo personal confirmado — Lluvia, Año 3:** **1.760 oro**, correspondiente a su participación en la distribución societaria de 16.000 oro.
+- **Dividendo de Floris, Año 3:** **2.200 oro**; dividendos cerrados Lluvia + Floris: **3.960 oro**.
+- **Escala operativa atribuida desde Lluvia:** **700 oro/mes** por seguridad y protocolos de Esmeralda. La suma nominal hasta el 10 de Ventisca es **5.133,33 oro**; los recibos personales aún deben cotejarse. Véase [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]].
+- **Sueldo militar:** Darian recibe remuneración institucional por su rango, servicio y responsabilidades de capitán, pero el importe no está fijado en ninguna fuente vigente. Se mantiene como `SUELDO_MILITAR_PENDIENTE_DE_CUANTIFICAR`.
+- **Seguridad y organización de Esmeralda:** la escala operativa es independiente de su sueldo militar institucional. El importe militar sigue pendiente de asiento.
+- **Límite contable:** Max no le paga una nómina personal por amistad, pertenencia a Los Cinco del Barril o participación societaria. Todo honorario extraordinario requiere contrato o escena explícita.
 
 ## 1.1 Voz y comportamiento en escena — obligatorio
 
@@ -23,7 +40,7 @@
   > —Necesitaba confirmar.»  
   Tras evaluar a Max personalmente, sentenció: *«Entiendo por qué te eligió»*.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Cuartel General de la Guardia Real de Aldoria y enlaces frecuentes con la Casa Gutiérrez.
 - **Responsabilidad actual:** Coordinación de la seguridad perimetral de Aldoria, supervisión de veteranos reinsertados y socio activo de Cervecería Esmeralda.
@@ -124,7 +141,7 @@ Darian no es un colaborador ocasional ni un actor: es el **quinto miembro origin
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Mantuvo turnos y abastecimiento bajo el mando de Serath y sigue funcionando como contrapeso reglamentario de Los Cinco del Barril. Puede criticar la obra de Biro sin sustituir su voz.
 - **Ruta autónoma vigente:** `Meta:` mantener mando militar y responsabilidad creativa en Los Cinco. `Ambición:` ser puente entre disciplina, cultura y camaradería. `Vínculo:` Serath, Goran, Biro y Haruto. `Obstáculo / hito:` elegir qué batalla no librar y qué obra sí defender.
@@ -139,4 +156,29 @@ Darian no es un colaborador ocasional ni un actor: es el **quinto miembro origin
 
 - Darian actuó como el soldado y sostuvo la disciplina del montaje. La revancha cómica con la marioneta del noble se mantuvo como recurso escénico, con seguridad revisada.
 - Participó en los saludos finales junto a Los Cinco del Barril. No se fija todavía un contrato, una gira ni una alianza política.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+
+## ARCHIVO TRASLADADO DEL ALIAS DARIAN HOLT
+
+Los siguientes bloques proceden de [[Darian_Holt]] y se conservan íntegros como antecedentes. Las menciones a «esta nota» describen el antiguo alias; no constituyen una segunda trayectoria ni una actualización del presente.
+
+### CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
+
+- **Crecimiento y estado:** Esta nota continúa siendo un alias de [[Darian]]. El estado del 1 de Lluvia, su crecimiento y su ruta se actualizan únicamente en la ficha canónica, para no duplicar a la misma persona.
+- **Ruta autónoma vigente:** La ruta se conserva en la ficha canónica indicada; esta nota no genera hechos independientes.
+- **Rumores y límites:** los rumores pueden provocar decisiones, investigación o escenas futuras, pero no prueban culpabilidad, romance, ascenso, victoria, viaje ni resultado material. El crecimiento requiere actividad, evidencia y coste o límite.
+- **Fuente del corte:** [[ACTUALIZACION_CANONICA_1_LLUVIA_AÑO3]], [[INTEGRACION_VERDALIA_19_A_1_LLUVIA_AÑO3]] y 00_FUENTES/historia_original/AÑO_3/12_01_de_Verdalia_a_31_de_Verdalia_Año_3.md.
+
+### ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3
+
+- **Acción propia:** mantuvo responsabilidades militares, registró observaciones teatrales y defendió la última palabra de Biro.
+- **Crecimiento:** usa disciplina como apoyo creativo sin confundir experiencia con autoría.
+- **Coste y límite:** dividir tiempo reduce presencia en ambos espacios.
+- **Relaciones vivas:** aconseja a Biro y Goran sin reemplazarlos.
+- **Siguiente hito:** ayudar al ensayo general desde seguridad y ritmo, no desde control del texto.
+- **Continuidad:** [[RECUPERACION_FRENTES_FUERA_DE_CAMARA_AÑOS_2_3]] y [[CICLO_AUTONOMO_21_LLUVIA_A_1_FLORIS_AÑO3]].
+
+### CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3
+
+- Esta ficha participa en [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]]. Su avance, coste y siguiente hito deben consultarse allí y propagarse de forma acumulativa en la próxima revisión individual. La ausencia de cámara no congela su trayectoria.

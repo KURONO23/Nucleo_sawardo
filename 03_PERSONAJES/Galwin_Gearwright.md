@@ -1,9 +1,17 @@
 # Maestro Galwin Gearwright — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Galwin_Gearwright#ADDENDUM DE ESTADO — 1–18 DE DORAVIA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Galwin Gearwright es maestro mayor artífice, herrero rúnico e inventor enano de la Corona y House Gutiérrez. Es apasionado, explosivo y preciso; su oficio abarca infraestructura, fonocristales, Esmeralda y nodos. Mantiene un contrato vigente de 500 oro mensuales por mantenimiento de nodos y puede desplazarse entre nodos habilitados y su taller, sin gobernar ni conceder acceso a la red.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+> **Edad vigente — 8 de Ventisca, Año 3:** **55 años**. Cumpleaños: 27 de Albor. Edad normalizada del canon derivado por su trayectoria de maestro y formador; no se convierte automáticamente en edad enana equivalente.
+
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Su prioridad vigente es G1 funcional limitado: piezas auditables, permisos de destino, historial limitado y clasificación prudente de infraestructura antigua. G2 no está activado ni terminado. Celebró su cumpleaños del 27 de Albor según su deseo de una jornada pequeña de taller.
 
 ## CRONOLOGÍA CANÓNICA
@@ -119,7 +127,7 @@ La delegación del horno continúa. Galwin concentra su tiempo en hacer reproduc
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Con Mika y Daichi convirtió G1 en un proceso repetible, auditable y reparable; mantuvo dos terminales autorizados y separó la cámara de Ardel de la Red de Nodos. G2 y toda activación de ruinas siguen pendientes.
 - **Ruta autónoma vigente:** `Meta:` consolidar G1, estudiar ruinas y dejar que sus aprendices mejoren el horno. `Ambición:` pasar de ejecutor indispensable a maestro que forma reemplazos y luego diseñar G2 con seguridad. `Vínculo:` aprendices, Daichi, Mika y Dorren. `Obstáculo / hito:` tolerar una solución de aprendiz distinta a la suya.
@@ -189,4 +197,4 @@ Galwin tiene preparada una presentación de G1-0.3 para Max, Aria, Daichi, Mika,
 - Galwin mantiene el G1.04 bajo mantenimiento reproducible y delega pruebas a sus discípulos; no convierte la Instalación Occidental ni los relés antiguos en una red abierta.
 - Coordinó una prueba del Serath-Maru con carga media de treinta minutos. Temperatura, desgaste y autorización para viajes largos continúan pendientes.
 - El siguiente hito es una tercera validación del G1.04 con Daichi y Mika, con documentación completa y sin detener el resto del taller.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].

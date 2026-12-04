@@ -1,5 +1,11 @@
 # Orren Halven — Ficha Canónica de Continuidad
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Orren_Halven#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Orren_Halven#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Orren Halven.
@@ -15,7 +21,7 @@
 - **En escena confirmada (trato con Marcos/Max):** Observó el desempeño de «Marcos» con mirada evaluadora; notó su disciplina física y le permitió volver a prestar servicio tras verificar que no hacía preguntas indiscretas ni causaba desorden (`00_FUENTES/historia_original/AÑO_3/11_01_de_Bruma_a_28_de_Bruma_Año_3.md` y `00_FUENTES/historia_original/AÑO_3/12_01_de_Verdalia_a_31_de_Verdalia_Año_3.md`).
 - **Tratamiento:** Exige respeto hacia Lord Severin y disciplina estricta entre la servidumbre.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Mansión de Casa Ardel, Aldoria.
 - **Responsabilidad actual:** Coordinación del personal doméstico, turnos de guardia doméstica y mantenimiento de las instalaciones.
@@ -87,7 +93,7 @@ No atribuirle conocimiento de la identidad de Max, de G1 ni del patrocinador fin
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Pasó de administrador funcional a protector activo del personal y custodio prudente del archivo de Casa Ardel. Detuvo cualquier apertura de la cámara histórica hasta contar con evaluación y permisos; queda pendiente un cierre honesto con Marcos.
 - **Ruta autónoma vigente:** `Meta:` mantener el funcionamiento diario de Casa Ardel. `Ambición:` conservar poder práctico aunque no controle el financiamiento. `Vínculo:` Severin, Corven y trabajadores. `Obstáculo / hito:` detectar una orden contradictoria y decidir a quién obedecer.

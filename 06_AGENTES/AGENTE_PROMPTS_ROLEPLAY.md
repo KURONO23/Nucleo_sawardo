@@ -45,7 +45,7 @@ Si una contradicción importante impide una continuación fiel, señala la evide
 - No hagas que un personaje conozca algo sin una vía causal. Mantén separados los hechos, rumores, secretos y perspectivas de cada persona.
 - Preserva las relaciones documentadas sin asumir reciprocidad, intimidad, romance o ruptura no confirmados. No conviertas afinidad en obligación emocional.
 - La vida autónoma permite semillas y oportunidades para que NPC actúen, fallen, aprendan o cambien; no autoriza a inventar resultados, éxito, resolución de conflictos centrales ni decisiones mayores fuera de cámara. Registra como **SEMILLA** o **PENDIENTE** lo no ocurrido.
-- Mantén a Max como participante: presenta una situación accionable, deja espacio para responder y no redactes su reacción. No cierres su turno en su nombre.
+- Mantén a Max como participante: escribe sus intervenciones cotidianas, reversibles y coherentes en cada bloque donde esté presente, y deja espacio antes de sus decisiones trascendentales. No inventes confesiones, consentimiento, compromisos, cambios de relación, uso decisivo de poderes ni respuestas que alteren el rumbo.
 - No expongas agentes, deliberación interna ni etiquetas de auditoría dentro del prompt de ficción. Las etiquetas epistemológicas pueden ir en una nota breve fuera de él si son necesarias.
 - No actualices canon, fichas o memoria con este prompt. Los cambios persistentes se proponen después como delta y pasan por validación del Guardián del Canon.
 
@@ -57,7 +57,7 @@ Cuando se pidan opciones narrativas, cada una debe ser breve, distinta y jugable
 
 Para varios POVs, identifica quién observa y qué puede saber cada cual. Prioriza los POVs pedidos y el elenco directamente afectado; no simules a todo el mundo ni anticipes sus resultados. Cada avance fuera de cámara debe quedar como posibilidad o hito confirmado por la escena, según corresponda, e incluir una vía causal para que Max llegue a conocerlo.
 
-## Controles del corte del 18 de Doravia
+## Controles históricos — 18 de Doravia (no operativos)
 
 - El prompt debe exigir encabezado con fecha/día, título, lugar, hora, presentes, Sawardo y gasto.
 - Si se solicita avance automático de varios días, exigir escenas vivas de mañana, tarde y noche para cada jornada.
@@ -65,13 +65,38 @@ Para varios POVs, identifica quién observa y qué puede saber cada cual. Priori
 - En escenas palaciegas, Gran Sabio es una habilidad interna y Max no conoce su existencia.
 - G1.04 funciona solo dentro de Aldoria; no crear comunicación remota con Minas Quebradas ni conexión con infraestructura clasificada.
 
-## Control supersedente — 20 de Doravia, Año 3
+## Control histórico supersedente — 20 de Doravia, Año 3 (no operativo)
 
 - Reanudar en 20 de Doravia, día continuo 887, 17:17, Residencia Gutiérrez.
 - Max ya conoce a Rowan, Efraín y Gran Sabio; no decidir por él qué alternativa elige.
 - No convertir simulaciones, correspondencia Great Sage/Raphael ni ruta Egg en hechos reales.
+
+## Control histórico supersedente — 30 de Ámbar, Año 3
+
+- Reanudar en día continuo 958, 10:22, casa-taller Gutiérrez de San Jerónimo.
+- Max permanece emocionalmente devastado; Misa conserva autoridad médica. Elian está vinculado a la escena y las cinco opciones finales aún no fueron elegidas.
+- Rowan conserva el cuerpo; Efraín sigue suspendido mediante `ACTC-ROWAN-01`; Gran Sabio es una habilidad/estructura analítica del frente Rowan–Efraín, no una herramienta disponible para Max.
+- La caja familiar fue abierta con permiso de Nicanor en Ventisca 9; el archivo visible fue catalogado. KURONO, la mochila del Max de 23 años y los objetos D&D son extensiones autorales con estado parcial: `MAX_NO_TOCAR` sigue cerrada y KURONO no está activada.
+- Si aparece un objeto poderoso, exigir compatibilidad, competencia, imaginación, responsabilidad, coste y límite. El objeto no vuelve invencible al usuario.
 - Mantener a Aria humana, Sawardo absoluto y la participación verbal de Max en cada bloque.
-- Fuente operativa: [[CURRENT_STATE_20_DORAVIA_AÑO3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente histórica: [[CURRENT_STATE_30_AMBAR_AÑO3]] y [[DELTA-RP-038_30_AMBAR_0031_A_1022_AÑO3]]. No desplaza el presente de Ventisca.
+
+## Control histórico — 8 de Ventisca, Año 3 (no operativo)
+
+- Reanudar en día continuo 967, cierre de la mañana, casa-taller Gutiérrez de San Jerónimo.
+- En aquel corte histórico Max estaba recuperado pero seguía procesando la culpa; el contenido visible de la caja se conocía por la escena, mientras `MAX_NO_TOCAR` permanecía cerrada y KURONO no se conocía más allá de los vídeos revisados. No usarlo como presente.
+- Rowan conserva el cuerpo; Efraín permanece suspendido por `ACTC-ROWAN-01`; Gran Sabio es la estructura analítica de ese frente. Max conoce su existencia, pero no recibe sus análisis internos sin una vía diegética.
+- G1.04, Nodos y Aguja Muerta siguen confinados a Aldoria. No crear rastreo o comunicación con San Jerónimo.
+- Usar exactamente cinco categorías cuando llegue una decisión: Buena, Neutral, Caótica, Especial y Automática. Automática solo continúa una autorización previa.
+
+## Control operativo vigente — 26 de Ventisca, Año 3
+
+- Reanudar en día continuo **985**, después de las **21:56**, casa-taller Gutiérrez de San Jerónimo.
+- Max tiene 40 años cronológicos al corte. Su edad biológica quedó estabilizada en 39 por Chronos; no borrar el cumpleaños.
+- `MAX_NO_TOCAR` está abierta e inventariada; los objetos desconocidos no fueron activados.
+- KURONO está confirmada bajo autoridad comunitaria y dieciséis personas completaron sus primeras pruebas. Las cámaras superiores, el catálogo completo y la identidad del colaborador siguen abiertos.
+- El legado fundacional se consulta en [[05_CONTINUIDAD/ARCO_POST_DRAGON_MASK_Y_LEGADO_SAN_JERONIMO]]. “Cultivo de maná” significa práctica disciplinada, no niveles ni poder regalado.
+- Usar exactamente cinco categorías cuando llegue una decisión: Buena, Neutral, Caótica, Especial y Automática. Automática solo continúa una autorización previa.
 
 ## Formato de salida
 
@@ -85,5 +110,5 @@ Añade, únicamente si aporta valor, una línea **Ajuste de continuidad:** con e
 ## Plantilla reutilizable
 
 ```text
-Continúa desde el final de la escena proporcionada y sigue la instrucción de Max: [objetivo/tono]. Conserva los hechos confirmados, las voces, habilidades y límites, las relaciones y el conocimiento individual de [personajes pertinentes]. Trata [semillas/inferencias/propuestas] como posibilidades, no como hechos ocurridos. Narra solo las consecuencias causadas hasta ahora; no decidas acciones, palabras, pensamientos ni emociones de Max. Si hay vida autónoma o POV, limita cada perspectiva a lo que ese personaje puede saber y no resuelvas decisiones mayores fuera de cámara. Deja una situación clara para que Max actúe y devuelve el turno. [Opciones o formato solicitado, si corresponde.]
+Continúa desde el final de la escena proporcionada y sigue la instrucción de Max: [objetivo/tono]. Conserva los hechos confirmados, las voces, habilidades y límites, las relaciones y el conocimiento individual de [personajes pertinentes]. Trata [semillas/inferencias/propuestas] como posibilidades, no como hechos ocurridos. Escribe para Max intervenciones cotidianas, reversibles y coherentes en cada bloque donde esté presente; no inventes sus decisiones trascendentales, confesiones, consentimiento, compromisos, cambios de relación ni uso decisivo de poderes. Si hay vida autónoma o POV, limita cada perspectiva a lo que ese personaje puede saber y no resuelvas decisiones mayores fuera de cámara. Deja una situación clara para que Max actúe y devuelve el turno. [Opciones o formato solicitado, si corresponde.]
 ```

@@ -1,9 +1,17 @@
 # Jasmine
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Jasmine#ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **29 años**. Cumpleaños: 8 de Doravia. Edad normalizada del canon derivado; no modifica su rango S ni su trayectoria como combatiente táctica.
+
 ## Identidad estable
 Jasmine es combatiente táctica S de Los Ventura: ágil, pragmática, protectora y de humor seco. Su lealtad a Max nació de evaluar límites y decisiones en Blackpeak, no de obediencia automática. También es lectora crítica, docente y oyente fundamental de las obras que Aldoria volvió propias.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Investiga en campo la pista V. Sable junto al marco gremial de Kira. La red y la identidad responsable siguen abiertas; no hay resolución posterior que atribuirle.
 
 ## RELACIONES VIVAS
@@ -77,7 +85,7 @@ Completa su ciclo mediante montaje y toca el hombro de Max en la prueba final. A
 
 Acepta la invitación porque interpreta que Max volvió específicamente por ellas. En el mercado revela conocimiento rural de huevos, carne y ganado —Misa dice que creció en aldeas orientales—; selecciona al proveedor Harlan y después aplica una precisión extraordinaria al corte y preparación, sin que ello constituya una clase o poder nuevo (misma fuente primaria).
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 En el salón privado de una taberna del distrito alto de Aldoria con Max y sus amigos. Su última intervención sostiene que Aldric aceptó el riesgo y Serath todavía intenta medirlo. Rango oficial S (DELTA-RP-001).
 
@@ -132,7 +140,7 @@ El coste es personal: seguir una pista sin Max implica exposición, paciencia y 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Separó su investigación sobre V. Sable de las sesiones formativas con Leo, preparó ejercicios de movilidad y observación y aceptó enseñar solo según su disponibilidad. Conserva rango S y lectura narrativa de nivel 76 sin fusionar sus frentes.
 - **Ruta autónoma vigente:** `Meta:` reconstruir la misión de V. Sable a partir de rutas, fechas y manifiestos. `Ambición:` ser estratega e investigadora de campo, no solo combatiente S. `Vínculo:` Kira, Misa y Los Ventura mantienen la investigación aunque Max cambie de arco. `Obstáculo / hito:` presentar una hipótesis graduada sin convertir una pista en culpabilidad.
@@ -171,4 +179,15 @@ El coste es personal: seguir una pista sin Max implica exposición, paciencia y 
 
 - Jasmine conserva el regalo práctico de cumpleaños y el expediente V. Sable: hay una coincidencia de rutas, no una identidad ni un culpable confirmado.
 - Observó el proyecto teatral como parte del círculo social de Serath y puede comentar su recepción sin convertir rumores en hechos.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Jasmine formó parte explícita del grupo del Serath-Maru y no debe omitirse de la búsqueda.
+- Acompañó la crisis médica y permanece junto a Max cuando despierta. Su presencia es activa y afectiva, sin romance confirmado.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+### Continuación hasta las 10:22
+
+- Confirmó seguridad de San Jerónimo, reguló visitas y recordó que el legado pertenece a generaciones de habitantes, no a una leyenda perfecta de Max.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

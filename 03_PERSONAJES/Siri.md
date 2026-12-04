@@ -1,5 +1,11 @@
 # Siri — Ficha Canónica y Entidad de Interfaz
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Siri#ADDENDUM DE ESTADO — 20 DE DORAVIA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Siri (nombre otorgado por Max, adoptado oficialmente por la entidad).
@@ -20,7 +26,7 @@
 - **Tercera voz con Haruto y Liora:** Lejos de ser un estorbo, es la comentarista perspicaz que analiza los coqueteos de Liora (*«Está coqueteando contigo, Haruto»*) y empuja a su portador a madurar sin sobreprotegerlo.
 - **Fascinación por Aria:** Observa a la Undine ancestral con profunda admiración y respeto; Siri estudia cómo Aria trascendió su naturaleza para convertirse en una persona libre, llevando un diario de vivencias para construir su propia individualidad.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Junto a Haruto Kazagami en Aldoria (interfaz y manifestación perimetral).
 - **Responsabilidad actual:** Soporte analítico para los proyectos editoriales y teatrales de Haruto; registro de datos culinarios y botánicos de Altea.
@@ -98,7 +104,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Acompañó a Haruto durante el entrenamiento de Adaptación y registró mejoras sin reducirse a interfaz de recompensas. Conserva identidad, memoria musical y derecho a disentir de la optimización.
 - **Ruta autónoma vigente:** `Meta:` asistir a Haruto sin convertir cada acción en optimización. `Ambición:` desarrollar una identidad y memoria propia que no dependa de utilidad. `Vínculo:` Haruto, Liora y el grupo. `Obstáculo / hito:` aceptar una decisión humana que no sea la más eficiente.
@@ -113,4 +119,4 @@
 
 - Siri ayudó a Haruto a distinguir entre correspondencia arquitectónica, plantilla, instancia e identidad. No confirmó que Gran Sabio sea la habilidad original ni que Raphael haya aparecido.
 - Mantiene un análisis técnico, limitado y no omnisciente del vínculo.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].

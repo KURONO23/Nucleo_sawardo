@@ -29,7 +29,13 @@ El Compresor de Memoria opera después de escenas/arcos y no participa normalmen
 
 ## Excepción obligatoria: actualización por fuentes nuevas
 
-Cuando Max informa que agregó, reemplazó o amplió `00_FUENTES/historia_original/` y solicita actualizar el núcleo, la carga selectiva normal queda sustituida por un **despliegue completo de los trece agentes**. Se organizan en oleadas por concurrencia, pero ninguno se omite. Cada uno informa hallazgos o `SIN_CAMBIO_DEMOSTRADO`; el Auditor no puede cerrar y el Compresor no puede publicar el paquete final hasta recibir los trece resultados, propagar los cambios y completar validación y compilación ChatGPT.
+Cuando Max informa que agregó, reemplazó o amplió `00_FUENTES/historia_original/` y solicita actualizar el núcleo, la carga selectiva normal queda sustituida por un **despliegue completo de los trece agentes** cuando haya subagentes reales disponibles, o por el recorrido secuencial documentado definido en [[AGENTS]] cuando no los haya. El despliegue real se organiza en oleadas por concurrencia, pero ningún dominio se omite. Cada agente o pasada informa hallazgos o `SIN_CAMBIO_DEMOSTRADO`; no se puede cerrar ni publicar el paquete final hasta recibir los trece resultados, propagar los cambios y completar validación y compilación ChatGPT.
+
+### Recorrido secuencial por dominios
+
+En un entorno sin herramientas para ejecutar subagentes reales, el agente principal aplica la excepción de [[AGENTS]]: declara `REVISION_SECUENCIAL_MONOAGENTE` y realiza trece pasadas documentadas siguiendo los roles de [[AGENT_REGISTRY]]. Cada pasada identifica su dominio, fuentes y tramos leídos, evidencia, resultado, destinos y pendientes. Después cruza los resultados y verifica la propagación. No presenta estas pasadas como agentes desplegados ni como revisiones independientes.
+
+Si existen subagentes y solo falta concurrencia, se mantienen las oleadas reales. Esta modalidad no elimina controles de canon, archivo íntegro o cierre ni exige trece pasadas en cada escena ordinaria. La regla operativa de esta excepción se mantiene en [[AGENTS]]; este documento describe su aplicación, sin sustituirla.
 
 ## Oleada obligatoria al incorporar fuentes
 
@@ -47,7 +53,7 @@ Cuando Max informa que agregó, reemplazó o amplió `00_FUENTES/historia_origin
 ```
 
 - Se activa cada vez que el usuario informa material nuevo en `00_FUENTES` y pide actualizar.
-- En actualizaciones provocadas por fuentes nuevas, reemplazadas o ampliadas, se ejecutan obligatoriamente los trece perfiles en oleadas. La selección parcial solo se permite en tareas ordinarias que no integran fuentes.
+- En actualizaciones provocadas por fuentes nuevas, reemplazadas o ampliadas, se ejecutan obligatoriamente los trece perfiles en oleadas reales o los trece dominios mediante la excepción secuencial descrita. La selección parcial solo se permite en tareas ordinarias que no integran fuentes.
 - Cada archivo tiene un solo escritor asignado. Los demás agentes entregan evidencia y propuestas para evitar conflictos.
 - El cierre exige una matriz de todas las personas y entidades nombradas, incluso cuando el resultado sea `SIN_CAMBIO_DEMOSTRADO`.
 - El agente principal conserva responsabilidad por coherencia, integración y entrega final.

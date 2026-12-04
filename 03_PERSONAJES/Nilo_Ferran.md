@@ -1,9 +1,15 @@
 # NILO FERRAN
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Nilo_Ferran#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Nilo_Ferran#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Actor y narrador-comediante de la Compañía Teatral Goran, elegido en convocatoria abierta. Sus papeles confirmados son Milo Trent, Austin Powers y Jesse Fox. Su herramienta propia es el timing: pausa, economía de gesto y la capacidad de dejar que una microfractura revele a Milo bajo Austin; no es un imitador de Max.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Es un rostro público de *Austin Powers: El Espía Seductor*. La fuente no fija una escena individual posterior al corte vigente; por ello no se le asigna ubicación ni resultado fuera de cámara.
 
 ## CRONOLOGÍA CANÓNICA
@@ -70,7 +76,7 @@ Transición deseada:
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener la gira de Austin y su salud escénica. `Ambición:` ser actor protagonista sin quedar atrapado en Milo Trent. `Vínculo:` Mara, Bram, Kellan y Vivienne. `Obstáculo / hito:` negociar una fecha que proteja al elenco.

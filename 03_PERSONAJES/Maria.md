@@ -1,9 +1,15 @@
 # Maria y Martha — Fichas Canónicas del Gremio y la Taberna
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Maria#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Maria#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Esta ficha reúne dos trabajadoras distintas sin confundirlas: Maria, jefa de recepción del Gremio de Thornhaven, y Martha, tabernera de The Silver Flagon. Maria sostiene protocolo, confidencialidad y circulación documental; Martha sostiene un refugio cotidiano para aventureros y mercaderes.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Maria continúa vinculada a la recepción del Gremio y Martha a la barra del Silver Flagon. No hay escena individual posterior que permita adjudicarles hechos nuevos.
 
 ## CRONOLOGÍA CANÓNICA
@@ -49,7 +55,7 @@ La fuente primaria de `00_FUENTES/historia_original/` tiene prioridad sobre cual
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener la recepción del gremio y orientar aventureros. `Ambición:` que la memoria institucional del gremio no dependa de una sola guildmaster. `Vínculo:` Martha y Los Ventura. `Obstáculo / hito:` registrar una mejora de atención a nuevos rangos.

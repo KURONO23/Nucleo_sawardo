@@ -2,15 +2,47 @@
 
 > **ÚNICA AUTORIDAD OPERATIVA PARA DINERO Y PATRIMONIO.** Los cortes anteriores se conservan exclusivamente en [[HISTORIAL_FINANCIERO_CONSOLIDADO]]. Si otra ficha contiene una cifra diferente, prevalece este documento salvo corrección posterior del usuario o nueva escena contable explícita.
 
+> **Rectificación societaria vigente:** consultar [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]]. Los 3.000 oro mensuales de Max son su 15 % del reparto ordinario, no un sueldo adicional. Cosecha y Ámbar fueron abonados a su cuenta personal por Natalia en el cierre de cada mes; Max no hizo retiros durante el viaje. Ventisca permanece abierta.
+
+> **Administración mensual vigente:** [[LIBRO_ADMINISTRACION_NATALIA_SOLALTO_VENTISCA_A3]]. Max salió de Aldoria el **21 de Doravia, 16:18**. Natalia cerró Doravia el 1 de Cosecha, Cosecha el 1 de Ámbar y Ámbar el 1 de Ventisca, con Elise y Vivienne en el control. **Saldo personal de Max: 998.815,3 oro** en Aldoria; **1.165 oro** históricos de Solalto permanecen en sociedades. Ventisca permanece sin cierre.
+
+> **Registro económico del elenco:** [[REGISTRO_ECONOMICO_CIRCULO_MAX]]. Esta ficha define las fuentes de ingreso y los guardarraíles de dinero personal de cada personaje; los saldos exactos solo se fijan cuando existe conciliación.
+
+> **Guardarraíl Quest Log — Leo:** los dos cortes históricos de 18 recompensas/paquetes ya fueron abiertos y reclamados. El bloque posterior quedó distribuido entre Leo, Haruto, Ren y el equipo según el registro permanente; no contiene oro registrado. Los **11.550 oro** de Leo son cobros directos separados y sus **20 puntos de atributo ya fueron asignados**: Fuerza +4, Resistencia +4, Agilidad +4, Maná +5 y Control de maná +3.
+
 ## Corte narrativo
 
-- **Presente financiero de auditoría:** 1 de Doravia, Año 3, día continuo 868.
+> **Libro mensual rector de Esmeralda:** [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]]. Lluvia y Floris tienen repartos cuantificados en fuente; Solalto a Ámbar tienen repartos ordinarios reconstruidos administrativamente. La escala laboral pertenece a costes de trabajo separados. Los 800 de Natalia proceden de su única nómina administrativa. Los 3.000 mensuales de Max son su participación societaria, ya abonada por Cosecha y Ámbar.
+
+- **Presente financiero de auditoría:** 26 de Ventisca, Año 3, día continuo 985. El cierre de negocios sigue abierto; la bolsa Dragon Mask pertenece exclusivamente a Max y queda fuera de la contabilidad de Aldoria.
 - **Último cierre líquido exacto jugado:** cierre mensual de Estival.
-- **Tesorería personal líquida disponible después de capitalizar ambos festivales:** **898.323,3 oro**.
+- **Base histórica después de capitalizar ambos festivales:** **898.323,3 oro**. No es el saldo presente: la tasación administrativa posterior y los cobros de Doravia ya están propagados.
 - **Saldo inmediatamente anterior a las nuevas reservas culturales:** 925.223,3 oro.
 - **Último cierre mensual completado:** Floris, con **928.175 oro** antes de los movimientos de Solalto.
+- **Tasación administrativa final autorizada al corte de Ventisca:** [[CONCILIACION_ADMINISTRATIVA_FINAL_SOLALTO_VENTISCA_AÑO3]]. La referencia de Doravia antes del cierre era **968.005,3 oro**; tras los cierres de Doravia, Cosecha y Ámbar el saldo personal en Aldoria es **998.815,3 oro**, más **15 plata/−50 cobre** de CONTR-151.
+- **Acumulación empresarial de referencia:** **1.165 oro** históricos de Solalto. Los **30.810 de Doravia/Cosecha/Ámbar** se abonaron a la cuenta personal de Max y no se suman de nuevo. Ventisca sigue abierto.
+- **Ingreso personal de Serath:** **1.500 oro/mes** (**1.200 base + 300 asignación de mando y riesgo**), pagados por la Corona como Comandante Suprema. Es una cuenta individual de Serath; no se suma al saldo de Max, a los negocios ni al presupuesto de la Guardia.
 - **Advertencia temporal:** los cierres incompletos de Albor–Verdalia se conservan como historia contable, pero el asiento rector posterior del 1 de Floris ya fija liquidez, distribución de Lluvia y el cierre complementario de pendientes. No volver a sumar meses anteriores.
 - No volver a usar 824.000, 827.000, 827.695, 890.935, 898.955, 899.895, 908.365 o 914.375 como saldo presente. Son bases, cortes, subtotales o proyecciones históricas explicadas en el historial.
+
+
+## COBROS CONFIRMADOS — DOS MISIONES S DEL 2 DE DORAVIA
+
+- **Primera S, Matriarca de Vidrio:** Max cobra **10.000 oro**; Ren y Leo reciben otros 10.000 cada uno, exclusivamente suyos.
+- **Segunda S-09, Devorador de Salmuera:** Max actúa solo y cobra **20.000 oro** (16.000 base + 4.000 de bono).
+- **Total contractual de Max: +30.000 oro**, separado de las ventas de materiales y de los ingresos empresariales. No debe perderse por la discrepancia de tasación ni acreditarse dos veces.
+- **Subtotal histórico antes de vender materiales:** 898.323,3 − 180 + 10.000 + 20.000 = **928.143,3 oro**. Ya está documentado en la liquidación S-09; no es el saldo definitivo de Ventisca.
+- La rama que reduce ese subtotal a 918.143,3 omite los 10.000 de la primera S. No usar esa omisión para negar un cobro confirmado. La venta de CONTR-150 queda fijada administrativamente en 42.120 oro; las cifras alternativas se conservan solo como historial.
+- Los negocios siguieron operando durante la ausencia de Max. La falta de cierre mensual no significa ingresos cero; sus importes y distribuciones deben reconstruirse sin duplicar movimientos ya incluidos.
+- Evidencia, fechas y límites: [[CONCILIACION_MISIONES_S_02_DORAVIA_A3]] y [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+## GUARDARRAÍL OPERATIVO — CONTR-150
+
+- Las valoraciones **27.450**, **21.240** y **42.120 oro netos** son tres ramas incompatibles del mismo lote de Doravia. Por autorización administrativa expresa, **42.120 oro** queda seleccionada como tasación final de `CONTR-150`; 27.450 y 21.240 se conservan como variantes históricas descartadas. No se suman entre sí.
+- **898.323,3 oro** se conserva como base histórica después de reservar los festivales: **925.223,3 − 15.000 − 11.900 = 898.323,3**. La cadena posterior suma los dos cobros S, la tasación final y los gastos de Doravia; por eso la referencia personal vigente pasa a **968.005,3 oro**.
+- Los premios de Dragon Mask y los ingresos empresariales retenidos siguen fuera de la liquidez personal. La tasación de materiales sí altera la cadena personal vigente; el almuerzo de 180 oro y demás movimientos posteriores ya registrados permanecen en sus cortes, sin borrarlos ni descontarlos nuevamente.
+- Se conservan separados los fondos: **24.000 oro** cervecero, **15.000 oro** infantil y **9.445 oro** del Terreno A en sus respectivos cortes. Reservas y presupuestos no equivalen a gasto ejecutado ni a caja personal libre.
+- `CONTR-150` queda resuelta administrativamente para el libro rector; la discrepancia histórica sigue visible en `CONTRADICCIONES.md` como ramas descartadas. La tasación patrimonial de mercado continúa separada.
 
 ## ACTUALIZACIÓN CANÓNICA — 1–15 DE SOLALTO, AÑO 3
 
@@ -28,7 +60,7 @@ La fuente de 1–15 de Solalto confirma la siguiente cadena, que sustituye el sa
 - La liquidez personal permanece en **925.185 oro** al 15 de Solalto. Los costes empresariales del periodo siguen pendientes de cierre mensual y no se inventa un débito adicional.
 - Solalto todavía **no** está cerrado como mes. Esta actualización no convierte ingresos brutos, taquilla ni fondos restringidos en dinero personal sin asiento explícito.
 - Fuente primaria: `00_FUENTES/historia_original/AÑO_3/15_01_de_Solalto_30 de Solalto_Año_3.md`.
-- Delta aplicado: `05_CONTINUIDAD/DELTA-RP-031_01_A_15_SOLALTO_AÑO3.md`.
+- La trazabilidad histórica se conserva en `00_FUENTES/historia_original/`; no se carga un delta antiguo como estado operativo.
 
 ## Conciliación que produce 905.905
 
@@ -58,7 +90,7 @@ La fuente financiera del Año 2 fija un bloque recurrente histórico de **8.970 
 - **Dragón de Oro:** dos sedes canónicas, Tornhaven y Aldoria. La sede de Aldoria tiene **4.000 oro netos/mes** explicitados en el documento de cocina; el rendimiento mensual separado de la sede de Tornhaven queda `DESGLOSE_NO_CONFIRMADO`.
 - **Editorial Estrella Verde:** **750 oro/mes** como ingreso recurrente histórico; no existe un cierre individual más reciente que actualice esa cifra.
 - **Participaciones mercantes:** **1.350 oro/mes** en el bloque histórico; no se ha presentado un libro individual actualizado.
-- **Cervecería Esmeralda:** rentable. Desde la corrección autoral de Estival, Max recibe un **pago fijo mensual de 3.000 oro**; beneficios extraordinarios o dividendos variables se mantienen separados hasta conciliación.
+- **Cervecería Esmeralda:** rentable. Los **3.000 oro/mes de Max** son su 15 % del reparto ordinario; beneficios extraordinarios permanecen separados hasta conciliación.
 - **Thornhaven:** mantiene actividad comercial y la sede fundacional del Dragón de Oro, pero la tabla financiera no permite separar con seguridad el importe de 2.870.
 
 ## Seguimiento histórico de los tres meses del Año 3 antes del cierre de Floris
@@ -73,7 +105,7 @@ La fuente financiera del Año 2 fija un bloque recurrente histórico de **8.970 
 ## Cervecería Esmeralda
 
 - Estado: rentable.
-- Pago fijo mensual de Max: **3.000 oro**, canonizado y acreditado en el cierre de Estival.
+- Cuota ordinaria mensual de Max en Esmeralda: **3.000 oro**, canonizada por su 15 %; Estival, Cosecha y Ámbar constan en los cierres correspondientes.
 - Dividendos o beneficios extraordinarios: variables y sujetos a conciliación separada.
 - El Festival tuvo impacto comercial positivo.
 - Los dividendos antiguos de Noctalia–Albor–Bruma quedan reconocidos como antecedente y cerrados **sin asiento adicional**, porque no pueden separarse con seguridad de saldos ya consolidados.
@@ -96,9 +128,10 @@ La fuente financiera del Año 2 fija un bloque recurrente histórico de **8.970 
 
 - Fecha: **4 de Otoño, Año 3**.
 - Presupuesto anual fijo aprobado el 1 de Doravia: **15.000 oro**.
-- Capitalización inicial: **15.000 oro transferidos desde la liquidez personal de Max** a una cuenta cultural independiente.
+- Capitalización inicial: **15.000 oro en una cuenta cultural independiente**. El origen exacto del asiento se mantiene separado de la bolsa de peleas y de la tesorería personal hasta que Natalia lo documente.
+- La edición del 4 de Cosecha **ya se celebró autónomamente** mientras Max estaba fuera. El programa, costes, ingresos y saldo final todavía requieren reconstrucción; no se inventa un asiento.
 - La participación infantil esencial no depende de cobrar a los niños. La recuperación puede proceder de patrocinadores, puestos para adultos, comida, artesanía, donaciones y excedentes autorizados.
-- Regla de autofinanciación: los ingresos reponen primero la reserva anual de 15.000 oro. Una vez recuperada, el festival debe sostener futuras ediciones desde su propia cuenta; cualquier aporte nuevo de Max requiere déficit documentado y aprobación expresa.
+- Regla de autofinanciación: los ingresos del evento deben reponer primero la reserva anual de 15.000 oro. El saldo real de esta edición queda `PENDIENTE_DE_CONCILIAR`.
 - Natalia, Elise y Vivienne pueden detener, reducir o devolver una partida desproporcionada. Presupuesto aprobado no equivale a gasto automático.
 
 ### Movimiento de capital del 1 de Doravia
@@ -125,7 +158,7 @@ La auditoría histórica documenta aportes de Max al Gremio que deben permanecer
 - La tasa gremial del 10 % que aparece en algunas liquidaciones es ingreso institucional obligatorio, no beneficencia.
 - Por instrucción autoral vigente, Max destina siempre una parte de sus recompensas de misión a beneficencia gremial y/o veteranos. Los importes no expresos quedan `IMPORTE_NO_ESPECIFICADO` hasta recuperar una escena contable.
 
-El saldo actual del fondo no se infiere de esos depósitos históricos: pensiones, enfermería y gastos posteriores requieren libro propio. Véase [[AUDITORIA_GREMIO_FONDO_VETERANOS_AÑO3]].
+El saldo actual del fondo no se infiere de esos depósitos históricos: pensiones, enfermería y gastos posteriores requieren libro propio. Mantenerlo como pendiente hasta contar con un asiento contable explícito.
 
 ## Patrimonio
 
@@ -141,7 +174,7 @@ El saldo actual del fondo no se infiere de esos depósitos históricos: pensione
 3. Festival Año 3: remanente restringido conciliado de **12.100 oro**.
 4. Patrimonio del Año 3: valoración contable conservadora de **1.495.348 oro**; solo la tasación de mercado permanece abierta.
 5. Lluvia: cerrado en **919.241 oro** de liquidez personal.
-6. Aportes voluntarios antiguos sin importe: permanecen históricos y no alteran caja sin comprobante; véase [[AUDITORIA_GREMIO_FONDO_VETERANOS_AÑO3]].
+6. Aportes voluntarios antiguos sin importe: permanecen históricos y no alteran caja sin comprobante.
 
 ## Reglas contra errores
 
@@ -158,7 +191,7 @@ El saldo actual del fondo no se infiere de esos depósitos históricos: pensione
 - `00_FUENTES/historia_original/AÑO_3/11_01_de_Bruma_a_28_de_Bruma_Año_3.md`.
 - `00_FUENTES/historia_original/AÑO_3/11_01_de_Bruma_a_28_de_Bruma_Año_3.md` y `00_FUENTES/historia_original/AÑO_3/12_01_de_Verdalia_a_31_de_Verdalia_Año_3.md`.
 - Para reconstrucción anterior: [[HISTORIAL_FINANCIERO_CONSOLIDADO]].
-- Para la auditoría de los tres meses: [[AUDITORIA_FINANCIERA_AÑO3_1_LLUVIA]].
+- Para reconstrucción histórica: consultar las fuentes mensuales de `00_FUENTES/historia_original/`.
 
 ## PROYECTO TERRENO A — CORTE 16 DE ESTIVAL, AÑO 3
 
@@ -213,6 +246,13 @@ Este fondo está separado para su administración, pero el capital inicial de **
 - **Total administrado incluyendo 12.100 del Festival:** **1.507.448 oro**.
 - **Segmentos recurrentes:** Dragón de Oro Aldoria 4.000/mes; Circuito comercial de Tornhaven 2.870/mes; Editorial 750/mes; participaciones 1.350/mes.
 - **Distribución total de Esmeralda en Lluvia:** 16.000 oro; Max 2.400 y Sayaka/Evelyn 4.800. Los dividendos antiguos quedan cerrados sin asiento adicional para evitar doble conteo.
+- **Desglose individual de la distribución de Lluvia:** Natalia 1.600; Goran **1.920**; Darian **1.760**; Haruto 1.600; Biro 1.120; reserva societaria 800. Estos importes pertenecen a sus titulares y no vuelven a sumarse a la caja de Max.
+- **Goran:** los 1.000 oro de fundación editorial y 1.500 oro de aporte teatral son capital institucional de la compañía, no sueldo personal. Su dividendo personal confirmado en Lluvia es 1.920; honorarios de dirección, taquilla y contratos siguen variables.
+- **Darian:** su dividendo personal confirmado en Lluvia es 1.760. El sueldo militar existe por cargo y servicio, pero su importe permanece pendiente de asiento; no se deduce ni se inventa desde la participación de Esmeralda.
+- **Escala de trabajo atribuida desde Lluvia:** Sayaka/Evelyn 1.200, Goran 700, Darian 700, Haruto 600 y Biro 500 oro/mes: **3.700 mensuales atribuibles a Esmeralda**. Natalia recibe 800 mensuales de la nómina administrativa general ya vigente. La acumulación nominal hasta el 10 de Ventisca es 27.133,33 atribuibles a Esmeralda y 5.866,67 de la nómina general de Natalia; son cálculos de trabajo, no pagos personales probados ni nuevo gasto sobre los cierres. Max tiene su concepto fijo propio desde Estival.
+- **Rentabilidad de Esmeralda:** el 26 de Bruma ya figuraba como empresa rentable con dividendos periódicos. Lluvia es el primer reparto plenamente cuantificado (16.000 oro). La reconstrucción administrativa posterior reconoce los 3.000 mensuales de Max como su cuota del 15 %. Cosecha y Ámbar suman 6.000 ya abonados en su cuenta personal; no son beneficio empresarial retenido.
+- **Segundo reparto cerrado:** el cierre de Floris documenta otros **20.000 oro** disponibles para distribución y reserva: 19.000 acreditados a los socios y 1.000 retenidos. Dividendos cerrados Lluvia + Floris: **36.000 oro** en total; no son sueldos.
+- **Ventisca, días 1–10:** la actividad continúa, pero no se prorratean sueldo ni reparto para crear un asiento mensual antes del cierre del día 1 siguiente. Las proyecciones históricas no son transferencias adicionales.
 - **Lote rechazado:** coste bruto 720, recuperación 120 y pérdida neta societaria **600 oro**, absorbida antes de distribución y sin nuevo débito personal a Max.
 - **Fondo del Festival:** remanente restringido conciliado de **12.100 oro**.
 - Desarrollo y método: [[CIERRE_PENDIENTES_ECONOMICOS_1_FLORIS_A3]].
@@ -269,7 +309,7 @@ Fuente derivada: `00_FUENTES/historia_original/AÑO_3/15_01_de_Solalto_30 de Sol
 
 Fuente mensual: `00_FUENTES/historia_original/AÑO_3/16_01_de_Estival_a_01_de_Doravia_Año_3.md`.
 
-## CORTE PARCIAL — 18 DE DORAVIA, AÑO 3
+## CORTE HISTÓRICO — 18 DE DORAVIA, AÑO 3
 
 ### Anclas confirmadas
 
@@ -281,14 +321,44 @@ Fuente mensual: `00_FUENTES/historia_original/AÑO_3/16_01_de_Estival_a_01_de_Do
 | Festival de la Cerveza | 24.000 | Fondo restringido |
 | Terreno A | 9.445 | Fondo separado |
 
-### Conciliación bloqueada
+### Conciliación administrativa posterior
 
-- La fuente contiene tres tasaciones incompatibles del lote de Max: **27.450**, **21.240** y **42.120 oro netos** (`CONTR-150`).
-- La misión botánica conserva recompensas incompatibles en oro, especie y plata/cobre (`CONTR-151`).
-- Barril ceremonial y cerveza tienen gastos confirmados de **2.000** y **240 oro**, pero no se aplican a una cifra final mientras la rama de ingresos permanezca abierta.
-- El regalo de Jasmine registra **18 oro**; la taquilla y los costes del estreno no están cerrados.
-- **Liquidez exacta al 18 de Doravia:** `PENDIENTE_DE_CONCILIAR`.
+- La fuente conserva tres ramas incompatibles del lote: **27.450**, **21.240** y **42.120 oro netos** (`CONTR-150`). La tasación administrativa posterior seleccionó **42.120 oro** como asiento único; las otras dos no se suman.
+- La misión botánica (`CONTR-151`) queda registrada como **+15 plata / −50 cobre**, sin ingreso en oro; las ramas alternativas se archivan como históricas.
+- Barril ceremonial, cerveza y regalo de Jasmine se aplican en la cadena posterior: **−2.000**, **−240** y **−18 oro**.
+- La taquilla y los costes del estreno siguen sin cierre definitivo; no se incorporan a la liquidez personal.
+- El corte exacto de la escena de Doravia queda histórico en **968.005,3 oro**; la referencia administrativa vigente tras los cierres de Doravia, Cosecha y Ámbar es **998.815,3 oro**, con fondos restringidos y 1.165 empresariales en cuentas separadas.
 
-No escoger una rama por ser la última escrita ni sumar taquilla. La próxima escena contable con Natalia, Elise y Vivienne debe seleccionar evidencia, descartar duplicados y producir un asiento único.
+El detalle y la trazabilidad están en [[CONCILIACION_ADMINISTRATIVA_FINAL_SOLALTO_VENTISCA_AÑO3]].
 
-Fuente: `00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3.md`.
+Fuente: `00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3.md`.
+
+## CORTE DE GRAN ACTUALIZACIÓN — 30 DE ÁMBAR, AÑO 3
+
+- Última base líquida compatible: **898.323,3 oro**, anterior a las ramas incompatibles de Doravia.
+- Fondos separados que no deben sumarse a la liquidez: Terreno A **9.445 oro**; Festival Infantil **15.000 oro**; Festival de la Cerveza **24.000 oro**.
+- La peregrinación contiene premios, apuestas, alojamiento, viajes y gastos del propio Max; Nimra fue únicamente su manager temporal y ya no participa en su vida ni en sus cuentas.
+- **Saldo al cierre de 30 de Ámbar, asentado el 1 de Ventisca:** **998.815,3 oro** en la cuenta personal de Max en Aldoria; él no realizó retiros durante su ausencia.
+- Gasto inmediato del 30 de Ámbar a las 00:31: **0 oro**. Los cuidados comunitarios y su eventual reposición siguen pendientes de asiento.
+- No atribuir a Max los fondos de otros personajes ni convertir recompensas de circuito en ingresos de Aldoria sin conciliación de Natalia, Elise y Vivienne.
+
+## CORTE DE VENTISCA — 10 DE VENTISCA, AÑO 3
+
+- La apertura de la caja de San Jerónimo no generó ingreso, gasto ni transferencia de patrimonio.
+- El Samsung Galaxy Y, los documentos, las monedas, el disco, el anillo y la mochila `MAX_NO_TOCAR` no tienen tasación contable ni se incorporan a la tesorería.
+- KURONO entregó recompensas concretas en las primeras pruebas, pero no se les asigna valor monetario automático ni se activa una ruta económica de Aldoria.
+- La tesorería de Aldoria, los fondos restringidos y el dinero de Dragon Mask permanecen separados. Natalia cerró Doravia, Cosecha y Ámbar en los días 1 correspondientes; el saldo personal queda en **998.815,3 oro**. Ventisca sigue sin cerrar.
+
+Fuentes: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]], [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## CORRECCIÓN AUTORAL — BOLSA PERSONAL Y DINERO DE PELEAS
+
+Esta regla posterior del usuario prevalece sobre cualquier saldo provisional anterior:
+
+- Max **no ha tocado su oro personal** durante la peregrinación ni durante el arco Dragon Mask.
+- Premios, apuestas y gastos de las peleas pertenecen exclusivamente a **Max**, ganados a puño limpio en Valthera. No son ingresos de Aldoria ni patrimonio de sus negocios. Nimra fue solo la manager contratada durante ese tramo y no tiene autoridad financiera actual.
+- Los negocios continúan generando ingresos autónomos. Esos ingresos son patrimonio/caja empresarial hasta que Natalia, Elise y Vivienne los cierren y documenten; no se descuentan gastos de pelea de ellos.
+- Los fondos del Festival Infantil, Festival de la Cerveza y Terreno A siguen restringidos y separados.
+- La cifra histórica de 898.323,3 oro queda como **corte provisional anterior**. No es el saldo presente definitivo bajo esta regla y no debe modificarse sumando o restando premios de pelea sin un libro mayor verificable.
+
+El asiento correcto para el próximo balance es: `tesorería personal de Aldoria protegida + dinero de peleas de Max fuera de Aldoria + negocios autónomos + fondos restringidos`. La conciliación de negocios queda `PENDIENTE_DE_CONCILIAR`; no se espera ni se solicita ningún registro a Nimra.

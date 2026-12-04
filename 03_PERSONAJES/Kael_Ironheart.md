@@ -1,9 +1,16 @@
 # Kael Ironheart
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Kael_Ironheart#ADDENDUM DE ESTADO — 1–15 DE SOLALTO, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Kael Ironheart.
 - **Oficio y Rango:** Espadachín de dos armas; guardián de Gutiérrez Estate y aventurero de **Rango Oficial A del Gremio**.
+- **Edad vigente — 8 de Ventisca, Año 3:** **29 años**. Cumpleaños: 15 de Ámbar. Edad normalizada del canon derivado; su descripción como joven aventurero y su interés mutuo con Natalia siguen sin formalización.
 - **Apariencia:** Joven espadachín atlético, porte ágil y mirada chispeante; porta dos espadas gemelas cruzadas a la espalda y armadura de cuero ligero con refuerzos de acero para máxima movilidad.
 - **Personalidad:** Sociable, bromista, curioso, competitivo y perseverante. Aprendió a moderar su impulsividad ofensiva y canalizarla en una esgrima dual coordinada y adaptativa.
 - **Vínculo afectivo rector:** **Interés mutuo en desarrollo con Natalia Thornwell** (la fuente registra cercanía buscada, comidas compartidas, aceptación de bromas de Max y Biro, y celos leves ante Leo Mercer; aún sin formalización). Su dupla deportiva con Amane en el Festival fue estrictamente profesional.
@@ -16,7 +23,7 @@
 - **Con Natalia Thornwell:** Pierde parte de su soltura fanfarrona; muestra una torpeza contenida y dulce, buscando su aprobación indirecta y compartiendo comidas con evidente interés recíproco.
 - **En combate / guardia:** Rápido de reflejos, concentrado en cadenas de tajos y paradas dobles; sabe frenar su avance para no romper la línea de Torin.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Gutiérrez Estate y enlaces de patrulla en Thornhaven y Aldoria.
 - **Responsabilidad actual:** Seguridad perimetral de la finca junto a Torin y Lyssa.
@@ -109,7 +116,7 @@ Fuente: `00_FUENTES/historia_original/AÑO_1/02_01_Bruma_a_18_Bruma_y_05_Solalto
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` proteger la casa, cumplir como combatiente y sostener su vínculo creciente con Natalia. `Ambición:` desarrollar una disciplina propia fuera de las bromas de pareja que otros le asignen. `Vínculo:` Natalia, Amane como compañera de equipo y los guardianes. `Obstáculo / hito:` resolver una tarea y elegir por sí mismo cómo hablar de Natalia.

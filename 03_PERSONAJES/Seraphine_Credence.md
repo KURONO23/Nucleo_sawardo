@@ -1,9 +1,15 @@
 # Lady Seraphine Credence — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Seraphine_Credence#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Seraphine_Credence#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Lady Seraphine Credence es matriarca de House Credence y figura de la nobleza comercial. Calculadora, implacable y protectora de privilegios textiles, fiscales y urbanos, es adversaria política de intereses independientes; los antecedentes que figuran como extensión pendiente no se elevan a fuente primaria sin cruce.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Su frente vigente es observar la cultura y redes comerciales que alteran incentivos en Aldoria. No se la vuelve aliada por haber reído o aprendido de *Austin Powers*.
 
 ## CRONOLOGÍA CANÓNICA
@@ -85,7 +91,7 @@ Tras el enlace matrimonial de Max y Serath (Día 260):
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` absorber negocios vulnerables mediante presión fiscal y judicial. `Ambición:` ampliar el poder de House Credence. `Vínculo:` Tobias, Veinhardt y redes legales. `Obstáculo / hito:` una resistencia coordinada que le quite un objetivo sin cerrar su arco.

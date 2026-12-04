@@ -58,6 +58,8 @@ La revisión no encuentra una cadena capaz de separar distribuciones antiguas de
 
 Esto no afirma que Esmeralda no produjera beneficios; afirma que no se volverán a pagar importes que pueden estar absorbidos por cierres anteriores. Desde Lluvia, toda distribución utilizará acta, periodo y tabla societaria.
 
+> **Corrección posterior — corte de Ventisca:** la escala de trabajo atribuida desde Lluvia y los cobros realmente probados se concilian en [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]]. El acumulado nominal no crea una deuda salarial nueva ni otro gasto en este cierre.
+
 ## 4. Lote rechazado de Esmeralda
 
 La fuente demuestra que fue un problema localizado: no detuvo toda la fábrica, se separaron partidas conformes, observadas y rechazadas y continuaron contratos vigentes.

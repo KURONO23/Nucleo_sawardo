@@ -138,7 +138,7 @@ Fuente íntegra: [[00_FUENTES/historia_original/AÑO_3/16_01_de_Estival_a_01_de_
 - **Elise–Goran:** colaboración profesional fortalecida; no romance confirmado.
 - **Casas antagonistas–Max:** el aplauso reservado no crea alianza ni reconciliación.
 
-Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
 
 ## Actualización de relaciones — 20 de Doravia, Año 3
 
@@ -148,4 +148,42 @@ Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_A
 - **Rowan–Gran Sabio:** vínculo funcional y disputa sobre autonomía; Gran Sabio sigue como estructura/habilidad, no persona independiente confirmada.
 - **Grupo analista:** Aria, Haruto, Siri, Mizuki, Yuki, Leo y Ren conocen el caso; Haruto–Mizuki conserva reparación pendiente.
 
-Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## Actualización de relaciones — 30 de Ámbar, Año 3
+
+- **Max–Serath:** matrimonio vigente bajo herida emocional. Serath cruzó el mar para buscarlo y presenció su retorno crítico; no lo abandonó ni lo perdonó automáticamente.
+- **Max–Aria:** amor familiar profundo y autónomo. Aria participó en la búsqueda, temió perderlo y permanece junto a la cama; nunca reducirla a asistente secundaria ni romance improvisado.
+- **Max–Misa:** discípula y sanadora con autoridad médica real. Misa puede contradecirlo e impedir que se levante.
+- **Max–Amane / Max–Jasmine:** afecto, miedo y presencia activa; no romance confirmado.
+- **Max–Rowan:** vínculo dañado por la intervención mental. Rowan conserva el cuerpo y necesita agencia propia.
+- **Max–Efraín:** conflicto suspendido, no resuelto. La culpa de Max no equivale a absolución ni sentencia final.
+- **Max–Nimra:** vínculo profesional interrumpido; no romance.
+- **Dragon Mask–Mara Veylen / Naila Vercen:** rivalidades profesionales de Valthera; identidad civil no confirmada públicamente.
+
+### Corte de las 10:22
+
+- **Max–Ryu–Kenji:** fraternidad adoptiva reafirmada. Ryu y Kenji son huérfanos de Zhong-Kyo; no pertenecen biológicamente al linaje local Gutiérrez.
+- **Max–Elian:** primer encuentro; parecido visible, parentesco remoto desconocido. Elian debe ser tratado como persona, no sustituto ni experimento.
+- **Elian–grupo investigador:** cooperación cauta. Aria y Leo necesitan permiso familiar; Haruto, Ren y Biro pueden proponer analogías, nunca declarar conclusiones.
+
+### Desarrollo de San Jerónimo — 26 de Ventisca
+
+- **Elian–Aria/Amane/Misa:** entrenamiento regulado de Seconda. Elian conserva el derecho de detener la prueba; las tres aportan regulación, maná y criterio médico.
+- **Ren–Eloy:** cooperación en percepción territorial. Ren aporta método telúrico; Eloy aporta resonancia de maná. Ninguno sustituye la capacidad del otro.
+- **Nicanor–Rosa–seis familias:** custodia y administración compartidas de KURONO. Nicanor protege memoria y permisos; Rosa mantiene solicitudes y turnos; ninguna persona posee autoridad unilateral.
+- **Max–San Jerónimo:** mentor, visitante y figura histórica compleja. Su influencia no concede propiedad sobre la comunidad, sus recursos o KURONO.
+- **Serath–San Jerónimo:** reconocida como familia por matrimonio con Max (Max39 es el alias histórico del periodo; 40 años al corte) y participante de KURONO; esto no la convierte en autoridad civil local.
+- **Dalia–Tobías–Maura–Esteban:** primera cohorte local posterior a Elian. Compartieron periodo de pruebas, pero sus rutas, objetos y futuros siguen siendo individuales.
+- **Celina–Max:** intercambio sobre Seda de Acero Estelar. El valor pagado por Max en Aldoria no crea derecho de explotación ni contrato comercial.
+- **Ryu/Kenji–Gutiérrez locales:** aceptación afectiva como hermanos de Max; sin parentesco biológico con el linaje local.
+
+Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]], corregida por [[ERRATA_CANONICA_ISEKAI_10_A_26_VENTISCA_A3]].
+
+### Recuperación de Max y legado comunitario
+
+- **Serath–Max:** la movilidad y la risa de Max regresaron después de la rehabilitación con Sawardo + Diavolo; la culpa por Efraín/Rowan permanece y Serath no debe perdonar ni decidir por él automáticamente.
+- **Aria/Misa–Max:** ambas acompañan la recuperación con voz propia. Misa conserva autoridad médica; Aria conserva autonomía afectiva y técnica.
+- **Max–San Jerónimo:** el legado de Max es método, memoria e infraestructura. La comunidad posee autoridad sobre familias, archivos y KURONO; no es propiedad del fundador.
+
+Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]], [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

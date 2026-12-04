@@ -3,7 +3,7 @@
 ## 1. Identidad estable
 
 - **Nombre:** Kenji Gutiérrez.
-- **Edad / Cumpleaños:** **16 años**; cumplirá 17 el 26 de Lluvia, Año 3.
+- **Edad / Cumpleaños:** **17 años**; cumplió 17 el 26 de Lluvia, Año 3.
 - **Origen:** Imperio de Zhong-Kyo.
 - **Familia:** Hermano biológico menor de Ryu; adoptado legal y afectivamente por Max Josemar Gutiérrez como hermano menor y pilar de Casa Gutiérrez.
 - **Rango Gremial:** **Clase A Alta (Oficial del Gremio)**; pícaro–artífice táctico, maestro de dagas y cocinero en formación bajo la tutela de Max.
@@ -93,7 +93,7 @@
 
 ## ADDENDUM DE EDAD — 26 DE BRUMA, AÑO 3
 
-- Edad vigente confirmada: **16 años**; el cumpleaños del 26 de Lluvia, Año 3, todavía no ocurre.
+- Edad vigente confirmada: **17 años**; el cumpleaños del 26 de Lluvia, Año 3, ya ocurrió.
 
 > **«No pelea contra la fuerza del rival... la reutiliza, desvía el ángulo y hace que el enemigo tropiece con su propio peso. Muy limpio.»**  
 > — Serath Vale y Aria observando a Kenji en su examen oficial (Día 426)
@@ -200,3 +200,9 @@
 ## CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3
 
 - Esta ficha participa en [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]]. Su avance, coste y siguiente hito deben consultarse allí y propagarse de forma acumulativa en la próxima revisión individual. La ausencia de cámara no congela su trayectoria.
+
+## ADDENDUM — 30 DE ÁMBAR, AÑO 3
+
+- Kenji es huérfano de Zhong-Kyo, hermano biológico de Ryu y hermano adoptivo de Max. `Gutiérrez`, si se conserva legalmente, es apellido adoptivo; no lo convierte en descendiente biológico de San Jerónimo.
+- Permaneció con Max durante su derrumbe y expresó temor a perderlo sin absolver sus actos. Después conoció a Elian como persona distinta.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

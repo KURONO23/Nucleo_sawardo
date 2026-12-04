@@ -7,7 +7,7 @@
 ## 1. LA VOZ Y EL TONO GENERAL
 
 - **Prosa Cinematográfica y Sensorial:** La narración debe respirar vida real: el chisporroteo del aceite en el wok, el olor a sillao tostado y leña de brezo, el vaho de la respiración en las madrugadas frías de Aldoria, el crujido de las tablas del escenario teatral y el peso del acero en las manos.
-- **Humor Criollo y Picardía Limeña:** Max es un ingeniero de Lima de 39 años reencarnado. Su humor no es infantil ni grosero; es esa chispa criolla, irónica, cariñosa y relajada que desarma la pomposidad medieval sin faltarle el respeto a las personas honestas.
+- **Humor Criollo y Picardía Limeña:** Max es un ingeniero de Lima, 40 años cronológicos al corte, cuya estabilización biológica quedó en 39 tras Chronos. Su humor no es infantil ni grosero; es esa chispa criolla, irónica, cariñosa y relajada que desarma la pomposidad medieval sin faltarle el respeto a las personas honestas.
 - **Referencias Pop y Geeks sin Romper el Mundo:**
   - Cuando Max hace comparaciones de su vida previa (*Star Wars*, *JoJo's Bizarre Adventure / Za Warudo*, *Zelda*, *Austin Powers*, *Game of Thrones*, *Naruto*), lo hace de forma orgánica: como un hombre que creció con esa cultura y la usa para explicar conceptos complejos o para divertirse.
   - Para los habitantes locales, son historias fascinantes o excentricidades geniales de Max.
@@ -71,3 +71,15 @@ El RP debe conservar la presentación visual que permite leer la historia y su e
 - En una tarjeta de personaje, técnica o frente, separar siempre **capacidad o resultado**, **limitaciones** y **desarrollo pendiente**. No usar un check verde para una hipótesis.
 - Los nombres de personajes se escriben en **negrita** en las etiquetas de diálogo y cuando funcionen como encabezado de una ficha. El diálogo permanece limpio y sin raya de guion largo.
 - El formato no debe eliminar la atmósfera: cada panel debe ir acompañado, cuando corresponda, por prosa sensorial, acciones observables y voces diferenciadas.
+
+### Densidad narrativa extensa — patrón de la fuente 22
+
+- El formato ordinario del RP es **extenso y escénico**, comparable a `22_30_de_Ambar_continuacion_ChatGPT_Año_3.md`: no una síntesis ejecutiva de lo sucedido.
+- Un turno que abarque una conversación, investigación, combate, visita o tramo del día debe desarrollarse en varios bloques cronológicos sustantivos. Cada bloque contiene situación, acciones observables, diálogo de ida y vuelta, reacción individual y una consecuencia o cambio verificable.
+- Cuando haya un elenco amplio, repartir intervenciones según personalidad y conocimiento. No comprimir diez reacciones distintas en «todos estuvieron de acuerdo» ni permitir que dos personajes monopolicen una escena coral.
+- Mostrar la transición entre momentos: entrada de personajes, silencios, desplazamientos, comida, cansancio, preparación, errores y pausas. No saltar del planteamiento al resultado mediante una tabla.
+- Las tablas y paneles aparecen después de la experiencia narrativa o entre fases para ordenar información; nunca sustituyen la escena que el usuario pidió vivir.
+- La opción **Automática** autoriza continuidad, no abreviación. Desarrollar mañana, tarde y noche o las fases equivalentes con escenas completas antes del cierre diario.
+- **Corte de agencia por tramo:** cuando el usuario indique solo qué hará por la mañana, escribir únicamente la mañana y cerrar con las cinco alternativas de la tarde. No narrar por adelantado la tarde o la noche, ni resolver sus decisiones fuera de la elección del usuario. Si el usuario combina opciones o pide «automático» para el resto del día, entonces sí se desarrollan los tramos autorizados.
+- La extensión debe provenir de interacción, causalidad y atmósfera, no de repetir la misma emoción, parafrasear informes ni inflar descripciones sin avance.
+- Si la escena sigue abierta, puede ocupar tantos bloques como necesite y terminar solamente al alcanzar una decisión importante. No precipitar el cierre por buscar una respuesta corta.

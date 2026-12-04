@@ -7,6 +7,10 @@
 
 ## 1. CONTROL EXCLUSIVO DEL PROTAGONISTA (MAX JOSEMAR GUTIÉRREZ)
 
+### REGLA MAESTRA Nº 1 — MAX INTERACTÚA EN LA ESCENA
+
+Mientras Max esté presente, cada bloque narrativo debe mostrar una intervención activa suya y una reacción concreta. Max nunca queda reducido a mirar cómo los NPC hablan, trabajan, informan o deciden. Solo se devuelve el control antes de una decisión trascendental; en todo lo cotidiano conserva voz, cuerpo, humor, curiosidad e iniciativa.
+
 - **Soberanía del Jugador:** El usuario controla de forma **exclusiva** las decisiones mayores de **Max Gutiérrez**: diálogos clave, uso secreto de *Sawardo*, revelaciones íntimas, compromisos y caminos a tomar.
 - **Acciones Permitidas a la IA:** Para mantener el dinamismo de la escena, la IA puede narrar microacciones cotidianas, coherentes y reversibles de Max (como servirse una copa, dar un sorbo a un caldo, asentir con la cabeza o caminar hacia una mesa).
 - **Participación activa y verbal obligatoria:** Si Max está presente, **siempre interactúa y habla durante la escena**. La narración debe escribirle reacciones, preguntas, respuestas cotidianas, bromas propias, comentarios técnicos y pequeñas intervenciones coherentes; no basta con que otros le hablen ni puede quedar como observador mudo. La escena solo se detiene antes de una decisión mayor, revelación, compromiso, uso decisivo de poder, cambio de relación o respuesta que altere el rumbo. Esos puntos pertenecen al usuario y se presentan mediante las cinco opciones o una acción libre.
@@ -66,7 +70,7 @@ Cada vez que concluye un día narrativo o Max se va a dormir, el turno de cierre
 
 ### B. Bloque de RUMORES de la Ciudad y el Continente
 - Cerrar siempre con el encabezado `## RUMORES`.
-- Escribir al menos **diez párrafos distintos**, indicando en cada uno su **zona geográfica de circulación**:
+- Escribir **exactamente diez párrafos distintos**, indicando en cada uno su **zona geográfica de circulación**:
   *(Ejemplos: «En las tabernas del Distrito Portuario de Tornhaven...», «En los pasillos del Palacio Real de Aldoria...», «Entre los arrieros de la ruta norte hacia Dravenn...»)*.
 - Los rumores deben ser versiones parciales, exageradas, chismes o noticias imprecisas; nunca hechos confirmados ni omnisciencia para Max.
 
@@ -77,13 +81,13 @@ Cada vez que concluye un día narrativo o Max se va a dormir, el turno de cierre
 > Esta sección conserva el antiguo punto de reanudación para consultar antecedentes. **No debe usarse como fecha activa ni como próximo evento.**
 
 - **Fecha histórica:** **Madrugada posterior a la Gran Noche de Luminarias, 30 de Noctalia, Año 2 (Día 654 continuo)**.
-- Para el presente y la escena exacta de reanudación, consultar siempre [[CURRENT_STATE_31_FLORIS_AÑO3]] y [[CURRENT_STATE]].
+- Para el presente y la escena exacta de reanudación, consultar siempre [[CURRENT_STATE_26_VENTISCA_AÑO3]] y [[CURRENT_STATE]].
 
 ---
 
-## 6. ACTUALIZACIÓN VIGENTE — 31 DE FLORIS, AÑO 3
+## 6. BLOQUE HISTÓRICO — 31 DE FLORIS, AÑO 3 (NO OPERATIVO)
 
-Las secciones históricas anteriores se conservan para trazabilidad. El punto activo es [[CURRENT_STATE_31_FLORIS_AÑO3]].
+Las secciones históricas anteriores se conservan para trazabilidad. Este bloque no es el presente; el punto activo es [[CURRENT_STATE_26_VENTISCA_AÑO3]].
 
 - **Lugar previsto:** Gutiérrez Estate, Aldoria.
 - **Presentes funcionales:** Max, Serath, Aria y Natalia según la apertura que el usuario elija. No introducir a nadie más sin entrada de escena.
@@ -142,20 +146,33 @@ Cuando Max introduce una idea, la narración debe comprobar después si alguien 
 
 ---
 
-## 9. DELTA OPERATIVO — 18 DE DORAVIA, AÑO 3
+## 9. BLOQUE HISTÓRICO — 18 DE DORAVIA, AÑO 3 (NO OPERATIVO)
 
 - Todo turno sustantivo abre obligatoriamente con **día continuo, fecha, título, lugar, hora, presentes, estado de Sawardo y gasto personal**. Si una cifra no está conciliada, escribir `PENDIENTE_DE_CONCILIAR` en vez de inventarla.
 - La modalidad **Automática** puede avanzar varios días, pero desarrolla cada jornada mediante mañana, tarde y noche, con escenas, diálogos, descubrimientos, errores, costes y avances verificables. No sustituir el desarrollo por una lista ejecutiva mínima.
 - Los POVs de fuera de cámara y **exactamente diez rumores** se reservan para el cierre del día, cuando Max duerme o cuando el usuario ordena cerrar. No interrumpir una escena todavía abierta con ese panel.
-- En POV interno de Rowan, **Gran Sabio [habilidad]** analiza información disponible; no es una persona independiente ni omnisciente. Max desconoce a Efraín y Gran Sabio dentro de Rowan.
+- En POV interno de Rowan, **Gran Sabio [habilidad]** analiza información disponible; no es una persona independiente ni omnisciente. Max conoce la existencia y naturaleza analítica de Gran Sabio, pero no recibe sus análisis internos sin una vía diegética.
 - G1.04 opera únicamente dentro de Aldoria. No comunica con Minas Quebradas ni se conecta directamente a Torre, Red de Nodos o Aguja Muerta.
-- Presente rector: [[CURRENT_STATE_18_DORAVIA_AÑO3]], 18 de Doravia, 23:04, después del estreno.
+- El estreno de Doravia es un antecedente histórico; para reanudar el RP usar [[CURRENT_STATE_26_VENTISCA_AÑO3]].
 
-## 10. DELTA OPERATIVO — 20 DE DORAVIA, AÑO 3
+## 10. BLOQUE HISTÓRICO SUPERSEDIDO — 20 DE DORAVIA, AÑO 3 (NO OPERATIVO)
 
-- El presente rector supersede el anterior: día continuo 887, 20 de Doravia, 17:17, Residencia Gutiérrez, sala privada.
-- Max ya conoce a Rowan, Efraín y Gran Sabio. El texto histórico que decía lo contrario se conserva como corte anterior y queda supersedido por [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Este bloque fue supersedido por el presente rector de 26 de Ventisca. El día continuo 958, 30 de Ámbar, 10:22, casa-taller Gutiérrez, San Jerónimo, es histórico y no debe leerse como el presente.
+- Max despierta parcialmente tras catorce días inconsciente; Chronos mostró «NECESITABAS SANAR». Misa conserva autoridad médica. Efraín sigue confinado, no borrado.
+- Cuando Max esté presente, habla e interactúa en cada bloque. Los nombres de personaje van en negrita. Las decisiones trascendentales terminan con exactamente cinco alternativas canónicas.
+- Mantener escenas vivas por mañana, tarde y noche cuando avance un día; cerrar la jornada con POVs desarrollados, diez rumores útiles y avances, sin sustituir narrativa por resumen.
+- Valthera no tiene cámaras modernas ni red G1. `Serath-Maru` es el barco y las personas a bordo se nombran individualmente.
+- Max sigue emocionalmente destruido por Rowan/Efraín; no devolverle alegría ni absolución automática. Elian está presente y la última lista de cinco opciones sigue sin elegir.
+- Ryu y Kenji son huérfanos adoptivos de Zhong-Kyo. El secreto del respaldo temporal de Max a los 23 años pertenece al narrador y no puede filtrarse a personajes por deducción automática.
+- **Extensión permanente:** narrar con la densidad de la fuente 22: varios bloques horarios o fases, diálogo abundante, reacciones individuales, transiciones y consecuencias. No convertir un día, una investigación o una escena coral en tres párrafos y una tabla. `Automática` mantiene este desarrollo completo.
 - Gran Sabio continúa como habilidad/estructura analítica; Great Sage/Raphael es hipótesis, no identidad ni evolución confirmada. No conceder acceso, energía o evolución gratuita.
+
+## 7. BLOQUE OPERATIVO — 26 DE VENTISCA, AÑO 3
+
+- Encabezado obligatorio: día continuo, fecha canónica, título, lugar, hora exacta o aproximada, presentes, estado de Sawardo y gasto del bloque. Si un dato no está confirmado, escribir `APROXIMADA` o `PENDIENTE_DE_CONCILIAR`.
+- El presente rector es [[CURRENT_STATE_26_VENTISCA_AÑO3]]. No retroceder a cortes históricos sin petición explícita.
+- Max habla e interactúa en cada bloque donde está presente; las cinco alternativas detienen solo decisiones trascendentales.
+- Los POVs y exactamente diez rumores aparecen únicamente al cerrar el día, cuando Max duerme o cuando el usuario ordena el cierre. Son conocimiento del lector, no de Max, salvo vía diegética.
 - Las simulaciones de Efraín son contrafactuales. La ruta Egg es una propuesta abierta: no hay solicitud a Aldric, misión, permiso ni evaluación concluida.
 - Aria permanece en forma humana estable. Haruto y Mizuki cooperan sin que su reparación quede cerrada. Sawardo mantiene detención absoluta y ausencia de radio durante su activación.
 - La escena termina con cinco alternativas sin elegir; detenerse ante decisiones trascendentales del usuario.

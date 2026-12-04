@@ -1,9 +1,17 @@
 # Mika — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Mika#ADDENDUM DE ESTADO — 1–15 DE SOLALTO, AÑO 3]]; [[Mika#ADDENDUM DE ESTADO — 16–30 DE SOLALTO, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Mika es llegada de otro mundo, investigadora de campo de la Corona y especialista en mapeo de nodos y artefactos. Directa, práctica y leal, aporta experiencia previa de archivo universitario. Tiene Ancla de Tránsito y Resonancia de Nodo limitadas: ninguna permite abrir, gobernar o reprogramar una red por sí sola.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+> **Edad vigente — 8 de Ventisca, Año 3:** **27 años**. Cumpleaños: 24 de Ámbar. Edad normalizada del canon derivado; su llegada de otro mundo no duplica ni altera la edad cronológica.
+
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Integra el equipo requerido de G1 y trabaja con mapas, registro y validación de respuestas antiguas. La activación de G1-A histórica no fue autorizada en Bruma; las pruebas posteriores no le atribuyen presencia sin escena.
 
 ## CRONOLOGÍA CANÓNICA
@@ -78,7 +86,7 @@ Su primera mejora tendrá un coste: un falso positivo obligará al equipo a repe
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Conservó calibraciones, falsos positivos, versiones e historial de pruebas de G1. Su avance es metodológico: una medición que retrasa una conclusión vale más que una certeza inventada.
 - **Ruta autónoma vigente:** `Meta:` calibrar ruinas y distinguir Resonancia de Nodo de falso positivo. `Ambición:` crear una memoria técnica reproducible para G1 y G2. `Vínculo:` Daichi y Ren, además de Hwan-Rei. `Obstáculo / hito:` repetir una medición que retrase una entrega.

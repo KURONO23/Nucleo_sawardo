@@ -1,5 +1,11 @@
 # Romina — Exploradora de Blackpeak
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Romina_Exploradora_Blackpeak#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Romina_Exploradora_Blackpeak#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre canónico vigente:** Romina.
@@ -15,7 +21,7 @@
 - **Humor y reacciones:** Humor sombrío y seco, forjado tras haber sobrevivido a tragedias en las que vio perecer a camaradas. Reacciona favorablemente ante quienes escuchan con respeto y pagan una ronda honesta.
 - **En escena confirmada (The Cracked Shield):** En la taberna *The Cracked Shield* de Thornhaven, tras recibir una jarra de cerveza de manos de Max y Jasmine, comparte información vital sobre los patrones de caza de los wyverns acorazados de Blackpeak, advirtiendo sobre el líder de la bandada y recordando que de su propia expedición de cuatro solo regresaron tres (`00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`).
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Tabernas y refugios de avanzada entre Thornhaven y las estribaciones de Blackpeak.
 - **Responsabilidad actual:** Asesora libre de expediciones de alta montaña y cartografía de cordilleras para el Gremio de Aventureros.
@@ -93,7 +99,7 @@ Quiere evitar que otras expediciones repitan la pérdida de la suya. Es superviv
 
 Comparte inteligencia con Max y Jasmine después de recibir una ronda; no hay vínculo posterior demostrado. Su conocimiento procede de una expedición de la que volvieron tres de cuatro.
 
-## ÚLTIMO ESTADO CONOCIDO
+## ESTADO HISTÓRICO DOCUMENTADO
 
 En The Cracked Shield, Thornhaven.
 
@@ -107,7 +113,7 @@ Ficha anterior `03_PERSONAJES/Kael_Exploradora_Blackpeak.md`; fuente primaria: `
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` mantener la identidad diferenciada de su archivo y sus expediciones. `Ambición:` mapear una zona que no dependa del relato de Max. `Vínculo:` equipos de exploración y Blackpeak. `Obstáculo / hito:` separar sus datos de las menciones antiguas ambiguas y sostener una ruta propia.

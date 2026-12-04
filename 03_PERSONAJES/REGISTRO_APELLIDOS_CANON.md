@@ -26,3 +26,9 @@ La regla de unicidad se añadió después de la auditoría de nombres de Año 3.
 
 - **Verdalia, Año 3:** se registran Weissmann, Hoffmann y Falkenberg para las amigas de Liora. La repetición del nombre Elena es una decisión autoral explícita y queda desambiguada siempre mediante **Elena Weissmann** frente a [[Elena]], madre de Suri. «Mara» fue rechazado como nombre provisional de Greta Hoffmann.
 - **1 de Floris, Año 3:** se registran Bronzeforge, Runespan, Coppervein y Greypin para los cuatro discípulos individualizados de Galwin. La búsqueda previa no halló colisiones.
+# Addendum — apellidos de Valthera
+
+- `Dov`: Nimra.
+- `Veylen`: Mara, campeona de Valthera.
+- `Vercen`: Naila.
+- `Cárdenas`, `Gutiérrez`, `Quispe`, `Huamán`, `Salazar` y `Paredes`: linajes fundadores de San Jerónimo; compartir apellido no prueba identidad ni parentesco inmediato con personajes de Aldoria.

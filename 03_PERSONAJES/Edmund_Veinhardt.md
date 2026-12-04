@@ -1,5 +1,11 @@
 # Lord Edmund Veinhardt — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Edmund_Veinhardt#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Edmund_Veinhardt#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Lord Edmund Veinhardt es patriarca de House Veinhardt y representante de nobleza terrateniente conservadora. Defiende jerarquía estamental, mano de obra contenida y privilegios; su oposición funciona a través de costos, crédito y procedimiento.
 
@@ -7,7 +13,7 @@ Lord Edmund Veinhardt es patriarca de House Veinhardt y representante de nobleza
 
 Habla con formalismo severo y clasista. Antes de decidir, apunta a columnas, aforo, duración, consumo, transporte y costos; no lo escribir como villano emocional plano ni como alguien incapaz de reconocer logística.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Continúa como oposición procedimental contenida por Corona, Celene y Maelis; no hay ofensiva nueva confirmada al 5 de Verdalia.
 
 ## CRONOLOGÍA CANÓNICA
@@ -80,7 +86,7 @@ Al no poder atacar militarmente debido a la protección real que el Rey Aldric o
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` defender privilegios estamentales. `Ambición:` recuperar control sobre salarios y jerarquías. `Vínculo:` nobles conservadores y rivales políticos. `Obstáculo / hito:` una derrota pública o regulación que le obligue a cambiar de táctica, no de ideología.

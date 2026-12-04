@@ -15,3 +15,7 @@ tmp/
 *.key
 credentials.json
 secrets.json
+
+.endo/
+__pycache__/
+_BORRAR/

@@ -1,7 +1,15 @@
 # Thalion Evernight
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Thalion_Evernight#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Thalion_Evernight#ADDENDUM — FLORIS, AÑO 3]]; [[Thalion_Evernight#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Thalion Evernight es Archmage de Corte y custodio académico de Vaelor, nodos y G1. Su curiosidad no equivale a propiedad sobre Sawardo ni sobre el conocimiento que otros producen.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **78 años**. Cumpleaños: 12 de Noctalia. Edad normalizada por su trayectoria: lleva casi sesenta años persiguiendo el Proyecto Vaelor; no se confunde con apariencia ni con tiempo subjetivo.
 
 ## VOZ Y COMPORTAMIENTO EN ESCENA
 
@@ -18,7 +26,7 @@ La autoridad final es `00_FUENTES/historia_original/`. Las correcciones autorale
 
 > **Corte histórico de este bloque:** 5 de Verdalia, Año 3. Archmage de Corte y aliado científico con autonomía académica; Vaelor, nodos y G1 son investigación con límites, no propiedad de Max.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 
 - Continúa como Archmage de la Corte y dirige investigación y preservación de conocimiento con vida académica propia.
 - El Proyecto Vaelor ya fue reactivado como regalo de cumpleaños; no vuelve a figurar como evento pendiente.
@@ -113,7 +121,7 @@ Fuente primaria: `00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Añ
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` enseñar, investigar nodos y preservar archivos. `Ambición:` que la ciencia de Aldoria sobreviva a los nombres actuales. `Vínculo:` Daichi, Mika, Ren, Galwin y colegas. `Obstáculo / hito:` publicar un criterio de seguridad sin revelar secretos de Estado.

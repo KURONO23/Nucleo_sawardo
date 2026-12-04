@@ -1,5 +1,11 @@
 # Gareth Stonebrook
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Gareth_Stonebrook#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Gareth_Stonebrook#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Gareth Stonebrook («El Veterano de Treinta Años»).
@@ -16,7 +22,7 @@
 - **Comportamiento en escena confirmado:** Fue uno de los primeros en observar el estilo de combate de Max y reconocer que no era esgrima de academia, sino un método letal y eficiente de supervivencia real, prediciendo tempranamente que Max superaría el rango A.
 - **Agencia económica propia:** Sirve productos de hornos nuevos y usa el recalzado de ruedas como argumento comercial propio; sabe de logística y costes reales de transporte.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Tabernas del Gremio en Thornhaven y Aldoria.
 - **Responsabilidad actual:** Asesor de expediciones veteranas, participante en el circuito logístico de transporte y apoyo moral a los fondos de retiro de veteranos.
@@ -98,7 +104,7 @@ Gareth sirve productos de hornos nuevos y usa el recalzado de ruedas como argume
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` mantener misiones de rango B y experiencia táctica. `Ambición:` convertirse en instructor confiable para aventureros jóvenes. `Vínculo:` Marcus, Lyra y Biro. `Obstáculo / hito:` organizar una práctica sin depender del grupo principal.

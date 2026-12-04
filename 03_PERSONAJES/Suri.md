@@ -1,5 +1,11 @@
 # Elena y Suri — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Suri#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Elena:** Madre de Suri, mujer adulta trabajadora del distrito del mercado popular de Aldoria, vendedora de panecillos y verduras.
@@ -19,7 +25,7 @@
   - En escena confirmada: Se acerca a Max sin miedo, le entrega con sus manitas un pedazo de papel rústico con un dibujo de carbón donde retrata a Max caminando a través de la niebla como una figura protectora y luminosa (`00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Año_1.md`, líneas 27774–27777).
 - **Tratamiento:** Elena se dirige a Max como «señor Max» con profunda devoción popular.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Puestos populares del mercado central de Aldoria.
 - **Responsabilidad actual:** Venta pacífica de sus productos en el mercado protegido y asistencia de Suri a juegos y actividades infantiles.
@@ -97,7 +103,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` aprender y cuidar su relación con Elena. `Ambición:` desarrollar una habilidad o interés propio. `Vínculo:` Elena y su entorno. `Obstáculo / hito:` tomar una iniciativa pequeña sin esperar permiso.

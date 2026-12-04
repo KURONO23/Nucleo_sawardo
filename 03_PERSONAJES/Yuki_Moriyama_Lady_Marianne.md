@@ -5,6 +5,7 @@
 - **Nombre real (Tierra):** Yuki Moriyama.
 - **Identidad social (Altea):** Lady Marianne von Ravenwood.
 - **Origen:** Japón moderno. Lectora apasionada de novelas otome y fantasía histórica; reencarnada en el mundo de Altea.
+- **Edad vigente — 8 de Ventisca, Año 3:** **22 años corporales**. Cumpleaños: 11 de Cosecha. La fuente terrestre la describe con 20 años al morir; Yuki Moriyama y Lady Marianne son una sola persona y no duplican la edad.
 - **Rol actual:** Joven aristócrata de la alta nobleza de Aldoria, música aficionada, diplomática cultural, aliada estratégica de la Corona y de Casa Gutiérrez, y directora operativa del contraespionaje frente a la conspiración de Ravenwood, Ardel y Veylan.
 - **Apariencia:** Joven noble de porte distinguido, ojos almendrados muy expresivos, tez clara, vestidos de corte cortesano impecable en tonos azulados, gris perla y plata, con peinados aristocráticos sobrios.
 - **Personalidad:** Sensible, profundamente perceptiva, melómana y prudente. Maduró desde el temor cómico inicial a las *death flags* hasta convertirse en una estratega madura que combina la sensibilidad cultural con la cautela política.
@@ -210,4 +211,9 @@ Yuki compara el informe independiente de Mizuki con la cadena Max–Aria–Yuki 
 
 - Yuki participó en el análisis y distinguió una posible evolución de la confirmación de identidad. Su reacción es inquieta y emocional, no una aceptación ciega.
 - Conoce la propuesta de buscar experiencia real para Gran Sabio, pero no existe misión ni decisión de Max.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3
+
+- Sigue investigando Ravenwood–Ardel–Veylan, separando originales, copias, testimonios y la pista de «R». No ha identificado patrocinador final ni convertido a Corven en culpable.
+- Próximo hito: presentar una pieza documental trazable y mantener separados Ravenwood, Ardel, Veylan, Veyra, Dorsen y Corven.

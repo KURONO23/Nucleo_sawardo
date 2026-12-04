@@ -1,9 +1,17 @@
 # Elise Goldcrest
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Elise_Goldcrest#CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **27 años**. Cumpleaños: 13 de Estival. Edad normalizada del canon derivado; conserva su trayectoria de artesana, comerciante y amiga de infancia de Natalia y Vivienne.
+
 ## Identidad estable
 Elise Goldcrest es artesana y comerciante textil vinculada a Casa Gutiérrez. Cálida, entusiasta y conciliadora, combina sensibilidad social con persistencia técnica: aprende de fallos materiales y los convierte en colaboración, en vez de quedar definida por ingenuidad.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Su trabajo de taller, inventario y fabricación siguió sosteniendo la Casa durante la ausencia de Max; recibe 800 oro mensuales desde el 26 de Bruma, sin retroactividad.
 
 ## CRONOLOGÍA CANÓNICA
@@ -125,7 +133,7 @@ Elise revisa calidad y costes del circuito de Cerveza Esmeralda junto a Natalia 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Sostuvo compras, calidad, costes y tiempos junto a Natalia y Vivienne, sin convertirse en extensión de ninguna de ellas. Continúa transformando prototipos en oficios y estándares transferibles.
 - **Ruta autónoma vigente:** `Meta:` convertir prototipos en manuales, repuestos y oficios transferibles. `Ambición:` que los talleres sobrevivan aunque cambien los mecenas. `Vínculo:` Natalia, Galwin y artesanos. `Obstáculo / hito:` elegir qué estándar proteger cuando una imitación barata llegue al mercado.
@@ -170,4 +178,9 @@ Elise revisa calidad y costes del circuito de Cerveza Esmeralda junto a Natalia 
 
 - Elise revisó producción, vestuario y seguridad del montaje. Su relación con Goran continúa siendo profesional; el estreno no crea romance ni contrato automático.
 - Trabajará con Natalia y Vivienne sobre los gastos y la recepción de la obra cuando existan cifras conciliadas.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
+
+## CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3
+
+- Continúa como responsable de talleres, inventario y procedencia de materiales; sus conocimientos se enriquecen con G1.04 y la logística teatral, sin inventar nuevos contratos.
+- Próximo hito: cerrar una tasación reproducible y detectar facturas duplicadas o proveedores presionados.

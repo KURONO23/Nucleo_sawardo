@@ -18,22 +18,37 @@
 ## Familia de Gutiérrez Estate y Hermanos de Max
 
 - [[Max38|Max Josemar Gutiérrez]] — Patriarca de la Casa Gutiérrez; humano reencarnado a los 38 años, rogue/espadachín, rango S, portador de [[Sawardo]].
-- [[Serath_Vale|Comandante Serath Vale]] — Esposa legítima de Max (Día 260); Comandante Suprema de Aldoria; hija biológica secreta del Rey Aldric.
-- [[Ryu_Gutierrez|Ryu Gutiérrez]] — Hermano adoptivo menor de Max (18 años); Rango Clase A Alta; primer oficial naval del *Serath-Maru* y cartógrafo de rutas.
-- [[Kenji_Gutierrez|Kenji Gutiérrez]] — Hermano adoptivo menor de Max (16 años); Rango Clase A Alta; maestro cocinero en formación (cuchillos grabados en Luminarias).
+- [[Serath_Vale|Comandante Serath Vale]] — Esposa legítima de Max (34 años; Día 260); Comandante Suprema de Aldoria; hija biológica secreta del Rey Aldric.
+- [[Ryu_Gutierrez|Ryu Gutiérrez]] — Hermano adoptivo menor de Max (**19 años**); Rango Clase A Alta; primer oficial naval del *Serath-Maru* y cartógrafo de rutas.
+- [[Kenji_Gutierrez|Kenji Gutiérrez]] — Hermano adoptivo menor de Max (**17 años**); Rango Clase A Alta; maestro cocinero en formación (cuchillos grabados en Luminarias).
 - [[Aria]] — Gran Undine ancestral independiente; socia fundadora y ancla del hogar.
+- [[Elian_Gutierrez|Elian Gutiérrez]] — Cazador de San Jerónimo (**19 años**); detención temporal parcial; agencia propia y custodio joven del archivo familiar.
+- [[Nicanor_Gutierrez|Nicanor Gutiérrez]] — Abuelo de Elian y custodio de la caja; edad no fijada; autoriza copias, no activaciones.
+
+## San Jerónimo de los Cárdenas
+
+- [[SAN_JERONIMO_ELENCO_Y_FAMILIAS|Elenco y seis familias de San Jerónimo]] — expediente coral, afinidades, oficios, influencia de Aldoria y rutas autónomas.
+- [[Elian_Gutierrez|Elian Gutiérrez]] — 19 años; usuario de `Seconda`; primera ruta de KURONO completada.
+- [[Nicanor_Gutierrez|Nicanor Gutiérrez]] — custodio comunitario de archivos y KURONO.
+- [[Eloy_Huaman|Eloy Huamán]] — resonancia de maná y cartografía sensorial no invasiva.
+- [[Rosa_Quispe|Rosa Quispe]] — registro permanente de solicitudes y turnos de KURONO.
+- [[Dalia_Huaman|Dalia Huamán]] — 18 años; aprendiz de herbolaria; escucha contrastada.
+- [[Tobias_Paredes|Tobías Paredes]] — 20 años; tejedor y trabajador de altura. No confundir con [[Tobias]], comerciante de Aldoria.
+- [[Maura_Quispe|Maura Quispe]] — 19 años; canales y transporte; fuerza aplicada con técnica.
+- [[Esteban_Cardenas|Esteban Cárdenas]] — 21 años; herrero y reparador; templado preciso.
+- [[Celina_Paredes|Celina Paredes]] — artesana de redes y especialista en Seda de Acero Estelar.
 
 ## Núcleo presente en la continuación
 
 - [[Max38]] — jugador; humano reencarnado, rogue/espadachín, rango S, portador de [[Sawardo]].
 - [[Aria]] — Undine ancestral independiente; partner de Max.
-- [[Jasmine]] — Los Ventura; rango inicial A, actual S.
-- [[Misa]] — Los Ventura; healer; rango inicial C, actual S.
-- [[Amane]] — Los Ventura; maga de fuego; rango inicial B, actual S.
-- [[Biro]] — Los Ventura; tanque; rango inicial B, actual A.
-- [[Natalia_Thornwell|Natalia Thornwell]] — armas, seguridad e información; amiga de Max.
-- [[Vivienne_Silverstream|Vivienne Silverstream]] — logística/naviera; amiga de Max.
-- [[Elise_Goldcrest|Elise Goldcrest]] — textiles, negociación y arte; amiga de Max.
+- [[Jasmine]] — **29 años**; Los Ventura; rango inicial A, actual S.
+- [[Misa]] — **27 años**; Los Ventura; healer; rango inicial C, actual S.
+- [[Amane]] — **20 años**; Los Ventura; maga de fuego; rango inicial B, actual S.
+- [[Biro]] — **28 años**; Los Ventura; tanque; rango inicial B, actual A.
+- [[Natalia_Thornwell|Natalia Thornwell]] — **28 años**; armas, seguridad e información; amiga de Max.
+- [[Vivienne_Silverstream|Vivienne Silverstream]] — **26 años**; logística/naviera; amiga de Max.
+- [[Elise_Goldcrest|Elise Goldcrest]] — **27 años**; textiles, negociación y arte; amiga de Max.
 - [[Aldric_Theron|Aldric Theron]] — rey; alianza independiente con Max.
 - [[Serath_Vale|Serath Vale]] — comandante de Royal Guard; cautela y entrevista pendiente.
 - [[Thalion_Evernight|Thalion Evernight]] — archmage; conversación temporal pendiente.
@@ -103,13 +118,13 @@ Todas las fichas canónicas y recurrentes tienen una ruta de metas, ambiciones, 
 - [[Jorik_Runespan|Jorik Runespan]] — discípulo de Galwin; ensamblaje y documentación reproducible.
 - [[Sivra_Coppervein|Sivra Coppervein]] — discípula de Galwin; calibración rúnica y control de calidad.
 - [[Uldan_Greypin|Uldan Greypin]] — discípulo adulto de Galwin; mantenimiento de campo y diagnóstico.
-- [[Sayaka_Fujimoto_Evelyn_Cross]] — Socia cervecera (30% Cervecería Esmeralda); doble identidad.
+- [[Sayaka_Fujimoto_Evelyn_Cross]] — **23 años corporales** (27 terrestres al morir); socia cervecera (30% Cervecería Esmeralda); doble identidad.
 - [[Iria_Representante_Esmeralda|Iria]] — representante comercial de Esmeralda y miembro del círculo propio de Sayaka.
 - [[Tomas_Representante_Esmeralda|Tomas]] — representante de rutas, retornos y capacidad comercial de Esmeralda.
 - [[Samira_Enlace_Solaria|Samira]] — enlace solariana, compañera de idiomas y amiga de Sayaka.
 - [[Lenn_Asistente_Esmeralda|Lenn]] — asistente de producción que sostiene registros y delegación operativa.
-- [[Yuki_Moriyama_Lady_Marianne]] — Diplomática y noble de corte; respeto estricto de límites personales.
-- [[Cecilia]] — Observadora técnica exterior de sistemas.
+- [[Yuki_Moriyama_Lady_Marianne]] — **22 años corporales**; diplomática y noble de corte; respeto estricto de límites personales.
+- [[Cecilia]] — **21 años corporales**; observadora técnica exterior de sistemas.
 
 ## Casa Real de Aldoria
 - [[Aldric_Theron]] — Rey de Aldoria; pacto soberano y suegro secreto de Max.

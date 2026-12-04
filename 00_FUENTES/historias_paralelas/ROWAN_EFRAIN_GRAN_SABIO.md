@@ -233,7 +233,7 @@ Núcleo Sawardo actualizado correctamente.
 - Validador: `VALIDACIÓN CORRECTA`.
 - Paquete regenerado localmente:
   - [Estado e instrucciones](C:\Users\mgutierrez\Documents\Codex\Nucleo_sawardo\sawardo_CHATGPT\00_INSTRUCCIONES_Y_ESTADO.md)
-  - [Núcleo completo](C:\Users\mgutierrez\Documents\Codex\Nucleo_sawardo\sawardo_CHATGPT\01_NUCLEO_SAWARDO_COMPLETO_15_SOLALTO_AÑO3.md)
+  - [Compilación histórica archivada](C:\Users\Max\Documents\Codex\Nucleo_sawardo\sawardo_CHATGPT\ARCHIVO_HISTORICO_MONOLITOS\01_NUCLEO_SAWARDO_COMPLETO_15_SOLALTO_AÑO3.md)
   - [Manifiesto](C:\Users\mgutierrez\Documents\Codex\Nucleo_sawardo\sawardo_CHATGPT\02_MANIFIESTO_DEL_PAQUETE.md)
 
 ---

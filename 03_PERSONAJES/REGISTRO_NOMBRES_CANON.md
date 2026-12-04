@@ -58,3 +58,23 @@ Los cuatro nombres pasaron búsqueda completa sin coincidencias en fichas ni mat
 - **Lenn:** asistente de producción de Esmeralda integrado en su círculo.
 
 Los cuatro nombres se fijan por recuperación autoral después de búsqueda sin coincidencia exacta. Sus apellidos permanecen `DESCONOCIDOS` para no fabricar familias o procedencias no demostradas.
+# Addendum de nombres — Valthera y San Jerónimo
+
+- **Nimra Dov:** manager de Dragon Mask; no fusionar con otros intermediarios.
+- **Mara Veylen:** campeona de Valthera; apellido obligatorio para diferenciarla de cualquier otra Mara.
+- **Naila Vercen:** luchadora del circuito; identidad propia.
+- **Efraín Quispe Aramayo:** isekai confinado dentro de Rowan. No es Salvador Salazar ni ningún fundador.
+- **Salvador Salazar:** fundador histórico de San Jerónimo.
+- Fundadores restantes: Tadeo Cárdenas, Beatriz Gutiérrez, Amaru Quispe, Luz Huamán y Pilar Paredes.
+- **Elian Gutiérrez:** cazador de San Jerónimo, 19 años; no confundir con Max, con una copia original ni con Ryu/Kenji.
+- **Nicanor Gutiérrez:** abuelo de Elian y custodio de la caja familiar; nombre fijado en Ventisca, Año 3. Edad no fijada.
+- **Eloy Huamán:** joven sensor de maná de San Jerónimo; no confundir con Ren ni atribuirle percepción telúrica completa.
+- **Rosa Quispe:** administradora del registro de KURONO; parentescos exactos no fijados.
+- **Dalia Huamán:** 18 años, aprendiz de herbolaria; primera participante local posterior a Elian.
+- **Tobías Paredes:** 20 años, tejedor y trabajador de altura. Es una persona distinta de **Tobias**, comerciante de Aldoria.
+- **Maura Quispe:** 19 años, trabajadora de canales y transporte agrícola.
+- **Esteban Cárdenas:** 21 años, herrero y reparador de caminos.
+- **Celina Paredes:** artesana de redes y conocedora de la Seda de Acero Estelar.
+- **Mariela Salazar, Beatriz Cárdenas, Leonor Paredes y Tomás Huamán:** habitantes actuales mostrados durante afinidades y Peldaños; no fusionar con personas históricas de nombre parecido.
+- **Adela Salazar:** esposa histórica de la copia independiente de Max23; no confundir con Serath ni tratarla como vínculo del Max39 presente.
+- **Ryu y Kenji:** hermanos adoptivos huérfanos de Zhong-Kyo; el uso de Gutiérrez no crea linaje biológico.

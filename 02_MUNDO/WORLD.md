@@ -4,7 +4,7 @@
 
 El mundo operativo se rige formalmente por la cartografía visual canónica consolidada en `MAPA_MUNDO_CONOCIDO_CANONICO.png` y descrita en detalle en [[MAPA_DEL_MUNDO_Y_ATALAYAS]].
 
-El mundo conocido se compone de un continente central, un continente oriental transoceánico, archipiélagos marítimos estratégicos y confines meridionales inexplorados:
+El mundo conocido se compone de un continente central, el continente extranjero de **Valthera**, un continente oriental transoceánico, archipiélagos marítimos estratégicos y confines meridionales inexplorados:
 
 - **[[ALDORIA]]**: El corazón dinástico y político del continente; sede de la Corona del Rey Aldric Theron, el Valle del Río Claro y la Casa Gutiérrez.
 - **[[VALDORIA]]**: Reino agrícola y artesanal de colinas onduladas; guardianes del Paso del León y hogar del fervor popular por Duncan el Alto.
@@ -14,6 +14,7 @@ El mundo conocido se compone de un continente central, un continente oriental tr
 - **[[PRINCIPADO_DE_ELARIS]]**: Principado de las artes refinadas, la filosofía y jardines colgantes sobre el Mar de Jade; demandantes de ediciones de lujo y mecenas cultos.
 - **[[TORN_HAVEN]]**: Gran puerto franco y metrópoli comercial en la Bahía Serena; nexo entre rutas terrestres y transoceánicas, y sede de la Finca Velthris.
 - **[[ZHONG_KYO]]**: Imperio oriental al otro lado del Mar del Este y Mar de Jade; cuna de la Ciudad del Jade, Shen-Li, artes marciales, arrozales y la veneración por Egg/Aegon.
+- **[[VALTHERA]]**: Continente extranjero de la peregrinación de Max durante el Año 3; alberga Puerto Nácar, Vardessa, Keralis y San Jerónimo de los Cárdenas. Su posición exacta no está rotulada en el mapa visual general.
 - **[[TIERRAS_INEXPLORADAS]]**: Cordilleras australes veladas por la niebla al sur del Mar del Sur; dominio del mítico Coloso marino y vestigios anteriores al aislamiento.
 - **[[RED_DE_ATALAYAS]]**: Red milenaria de torres rúnicas de monitoreo territorial continuo (rutas, fauna, sismos, cauces) que conectan las capitales mediante haces celestes.
 - **[[CASA_VEYLAN]]**: Red mercantil de capital, caravanas y talleres detectada en el Año 3; su papel puede ser intermediario y no equivale todavía a patrocinador final.
@@ -23,7 +24,7 @@ El mundo conocido se compone de un continente central, un continente oriental tr
 ## 2. DOMINIOS Y SISTEMAS
 
 - **Cartografía Oficial:** [[MAPA_DEL_MUNDO_Y_ATALAYAS]], `MAPA_MUNDO_CONOCIDO_CANONICO.png`.
-- **Naciones del Mundo:** [[ALDORIA]], [[VALDORIA]], [[MAREVIA]], [[SOLARIA]], [[DRAVENN]], [[PRINCIPADO_DE_ELARIS]], [[TORN_HAVEN]], [[ZHONG_KYO]], [[TIERRAS_INEXPLORADAS]].
+- **Naciones y continentes documentados:** [[ALDORIA]], [[VALDORIA]], [[MAREVIA]], [[SOLARIA]], [[DRAVENN]], [[PRINCIPADO_DE_ELARIS]], [[TORN_HAVEN]], [[ZHONG_KYO]], [[VALTHERA]], [[TIERRAS_INEXPLORADAS]].
 - **Infraestructura Antigua:** [[RED_DE_ATALAYAS]].
 - **Política y Geopolítica:** [[POLITICS]], [[FACTIONS]], [[ROYAL_GUARD]].
 - **Economía y Finanzas:** [[ECONOMY]], `04_SISTEMAS/CERVECERIA_ESMERALDA.md`.

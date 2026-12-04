@@ -1,7 +1,15 @@
 # Aldric Theron
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Aldric_Theron#ADDENDUM DE DESARROLLO — LECTURA PATERNAL Y POLÍTICA DE ROWAN HASTA EL 15 DE SOLALTO, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Aldric Theron es rey de Aldoria: pragmático, conciso y políticamente incisivo. Su autoridad busca equilibrio entre Corona, gremio, rutas, innovación y casas nobles, y acepta alianzas con límites en vez de exigir obediencia teatral.
+
+> **Edad vigente — 8 de Ventisca, Año 3:** **57 años**. Cumpleaños: 5 de Lluvia. Edad normalizada del canon derivado por su etapa vital, su paternidad de Serath y su trayectoria de gobierno; su rejuvenecimiento corporal no cambia este registro.
 
 ## RELACIONES VIVAS
 - Max: alianza legal y condicionada mediante House, writ y Letter of Marque.
@@ -16,7 +24,7 @@ Fuente primaria y [[MICROINTERACCIONES_PERSONAJES_A_I]] prevalecen.
 
 > **Corte histórico de este bloque:** 5 de Verdalia, Año 3. Rey de Aldoria; mantiene una alianza legal y condicionada con House Gutiérrez sin controlar a Max ni apropiarse de la investigación de la Torre.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 
 - Gobierna el equilibrio entre corte, gremio, rutas, innovación y casas nobles.
 - La alianza con Max permanece sujeta a límites frente a guerra, gobierno y conocimiento privado.
@@ -98,7 +106,7 @@ Fuente primaria: `00_FUENTES/historia_original/AÑO_1/01_01_Albor_a_01_Bruma_Añ
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Recibió informes de consejo y encargó estudios antes de comprometer fondos o aprobar cambios. Su avance reciente es gobernar mediante evaluación institucional, sin utilizar a Max como atajo.
 - **Ruta autónoma vigente:** `Meta:` gobernar, equilibrar nobles, gremios y rutas. `Ambición:` dejar una corona más estable que su propia generación. `Vínculo:` Serath, Caelan, Rowan, Oswin y la corte. `Obstáculo / hito:` tomar una decisión económica o judicial sin usar a Max como atajo.

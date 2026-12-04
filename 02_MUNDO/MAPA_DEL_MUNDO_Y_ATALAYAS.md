@@ -11,6 +11,7 @@ Este documento describe la geografía oficial, geopolítica, conexiones y simbol
 - **Escala de Navegación y Marcha:** 0 a 500 leguas (marcas a 50, 100, 250 y 500 leguas).
 - **Morfología Territorial:**
   - **Continente Central:** Alberga las naciones de Aldoria, Valdoria, Marevia, Solaria, Dravenn, el Principado de Elaris y la ciudad-estado marítima de Tornhaven.
+  - **Continente de Valthera:** Continente extranjero de la peregrinación de Max durante el Año 3. Sus ciudades confirmadas son Puerto Nácar, Vardessa, Keralis y San Jerónimo de los Cárdenas; su posición exacta no está representada en la cartografía visual actual.
   - **Continente Oriental (Zhong-Kyo):** Separado por el Mar del Este y el Mar de Jade; arquitectura, cultura y flora netamente orientales.
   - **Tierras Inexploradas:** Macizo montañoso velado por nieblas al sur del Mar del Sur. La leyenda advierte: *«Más allá de las atalayas solo hay rumores...»*.
 

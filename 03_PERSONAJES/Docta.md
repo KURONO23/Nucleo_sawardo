@@ -1,5 +1,11 @@
 # Docta — Ficha Canónica y Guía de Voz
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Docta#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Docta es amigo terrestre de Max, compañero de eventos, ferias y logística de fin de semana en Lima. Su presencia en Aldoria es memoria; no tiene comunicación bidireccional con ese mundo.
 
@@ -7,7 +13,7 @@ Docta es amigo terrestre de Max, compañero de eventos, ferias y logística de f
 
 Habla en ráfagas mínimas y prácticas: `yap`, `sep`, `bro`, `mano`; prioriza ubicación, hora, entrada y transporte. El humor es seco y relajado (`ptmmmm`, `monse`, `tarao`) y nunca convierte una coordinación simple en discurso dramático.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 No hay una escena individual posterior consolidada en esta ficha. Usar [[CURRENT_STATE_1_LLUVIA_AÑO3]] y las relaciones expresamente confirmadas; no inferir ubicación, acciones o conocimiento adicional.
 
 ## CRONOLOGÍA CANÓNICA
@@ -101,7 +107,7 @@ Basado en el análisis del chat directo en `Chat de WhatsApp con Docta.txt`:
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` organizar salidas, ferias y logística de su círculo. `Ambición:` ser la persona que convierte planes en experiencias sostenibles. `Vínculo:` Take, Aysha y Graceskoll. `Obstáculo / hito:` mantener una actividad por iniciativa propia.

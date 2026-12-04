@@ -1,5 +1,11 @@
 # Dorian Velthris — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Dorian_Velthris#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Dorian Velthris es antiguo noble y terrateniente cuya finca en ruina se convierte después en Gutiérrez Estate. Su legado confirmado es histórico y material; no se le atribuye presencia activa sin escena.
 
@@ -7,7 +13,7 @@ Dorian Velthris es antiguo noble y terrateniente cuya finca en ruina se conviert
 
 No existe diálogo directo suficiente para fijar una voz personal. Si aparece en relato histórico, debe distinguirse como capa documental de la caída de su casa, nunca como diálogo moderno inventado.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 No existe estado personal vigente narrado. Su finca conserva memoria de deudas, pleitos y gestión agrícola fallida; la propiedad ya no le pertenece.
 
 ## CRONOLOGÍA CANÓNICA
@@ -45,7 +51,7 @@ La finca asociada a Dorian se transforma en Gutiérrez Estate, conservando su ca
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` permanecer como memoria histórica de la finca sin recuperar poder perdido. `Ambición:` que su antiguo patrimonio tenga una lectura menos idealizada. `Vínculo:` registros, trabajadores y descendientes. `Obstáculo / hito:` un documento que revele otra capa de la propiedad.

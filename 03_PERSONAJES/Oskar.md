@@ -1,5 +1,11 @@
 # Oskar (y Maren) — Maestros de Cocina de Casa Gutiérrez
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Oskar#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Oskar.
@@ -17,7 +23,7 @@
   > «Un guiso de taberna necesita fuego lento y buen fondo; pero lo que Max trajo a este puerto... eso es fuego nuevo.»  
   — Oskar conversando con Maren durante la preparación de un banquete en la finca.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Cocinas centrales de Casa Gutiérrez en Thornhaven y apoyo logístico en eventos de Aldoria.
 - **Responsabilidad actual:** Coordinación de las brigadas de cocina de la finca, preparación de banquetes del Consorcio y adaptación de menús a gran escala.
@@ -98,7 +104,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` sostener la cocina cotidiana y enseñar técnica básica. `Ambición:` ser referente de cocina de taberna sin abandonar el oficio. `Vínculo:` Maren y aprendices. `Obstáculo / hito:` documentar una receta propia y medir su coste.

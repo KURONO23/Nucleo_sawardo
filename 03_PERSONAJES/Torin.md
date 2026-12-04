@@ -1,5 +1,11 @@
 # Torin — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Torin#ADDENDUM DE CRECIMIENTO AUTÓNOMO — 1 DE FLORIS, AÑO 3]]; [[Torin#EVOLUCIÓN RELACIONAL — MISA, 1 DE FLORIS]]; [[Torin#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Torin.
@@ -8,6 +14,7 @@
 - **Clase / Combate:** Guerrero pesado de espada ancha y escudo en torre; especialista en líneas de contención y contraataques defensivos.
 - **Rango:** **Oficial A del Gremio**. Ascendió desde B tras el entrenamiento de 20 días en Sawardo y la reevaluación pública de Kira.
 - **Cumpleaños:** **2 de Ventisca** (Día 596).
+- **Edad vigente — 8 de Ventisca, Año 3:** **43 años**. Edad normalizada del canon derivado; veterano de guardia y capitán de patrullas, sin convertir su tiempo subjetivo en edad biológica.
 - **Personalidad:** Pragmático, lacónico, de pocas palabras y sentido común impecable. Valora la preparación, el relevo a tiempo y el deber cumplido sin buscar medallas.
 
 ## 1.1 Voz y comportamiento en escena — obligatorio
@@ -19,7 +26,7 @@
   > «Mi espada y mi escudo están jurados a la defensa de esta casa y de esta gente. Si hay peligro en los caminos de Tornhaven o en los muros de la finca, allí estaré.»  
   — Torin durante el despliegue de patrullas.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Gutiérrez Estate y enlaces de patrulla perimetral en Thornhaven y Pequeño Zhong-Kyo.
 - **Responsabilidad actual:** Coordinación de la defensa territorial junto a Ryu y Kenji Gutiérrez; supervisión de turnos de guardia de la finca.
@@ -117,7 +124,7 @@ Torin presenta a Kira la petición de un **Turno de umbral** y una ronda entre l
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` mantener patrullas, guardianes y rutas seguras. `Ambición:` formar una guardia profesional que pueda responder sin el mito de Max. `Vínculo:` Misa, Lyssa y los guardianes. `Obstáculo / hito:` registrar una mejora de seguridad y el coste de cubrir más territorio.

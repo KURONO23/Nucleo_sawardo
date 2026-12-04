@@ -1,5 +1,11 @@
 # Corven Marr
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Corven_Marr#CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Corven Marr es observador político de identidad, presión y sistemas de control. Su frente Ravenwood/Ardel/Veylan es propio: no equivale a nobleza tradicional, a Cecilia ni a una afiliación automática con Marlowe.
 
@@ -11,7 +17,7 @@ Corven Marr fue quien **movió a Adrian Voss**: lo eligió, orientó y puso en c
 
 Habla y actúa mediante preguntas, pruebas y presión indirecta. Lee reacciones, no proclama certezas; su error posible es reducir a Max a hambre de poder e ignorar libertad, afecto y curiosidad.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Provoca respuestas medibles en Ravenwood junto a Verrick, Orren y Severin. Sabe que Veylan está en el circuito, pero no conoce al patrocinador final ni está probado que identifique a Marcos como Max.
 
 ## CRONOLOGÍA CANÓNICA
@@ -78,7 +84,7 @@ Por orden directo del usuario, Corven prepara un intento de infiltración de Gut
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Aumentó la presión documental sobre Ravenwood y quedó fracturado con Verrick. Continúa activo, pero no se le atribuye todavía patrocinio final, culpabilidad total ni control omnisciente.
 - **Ruta autónoma vigente:** `Meta:` medir respuestas de Ravenwood y conservar control de intermediarios. `Ambición:` que la red sobreviva sin que él quede expuesto. `Vínculo:` Verrick, Casa Ardel y patrocinador desconocido. `Obstáculo / hito:` reaccionar a una señal sin revelar el objetivo final.
@@ -95,3 +101,8 @@ Por orden directo del usuario, Corven prepara un intento de infiltración de Gut
 ## CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3
 
 - Esta ficha participa en [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]]. Su avance, coste y siguiente hito deben consultarse allí y propagarse de forma acumulativa en la próxima revisión individual. La ausencia de cámara no congela su trayectoria.
+
+## CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3
+
+- Permanece libre y sin operación confirmada posterior a la salida de Max. Las coincidencias entre «R», Ravenwood, Veyra y Corven siguen siendo pistas documentales, no prueba de mando.
+- Ruta autónoma: observar, probar intermediarios o reducir exposición sin conocer Chronos, San Jerónimo ni KURONO.

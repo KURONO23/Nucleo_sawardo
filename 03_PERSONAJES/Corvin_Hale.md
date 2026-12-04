@@ -1,5 +1,11 @@
 # Corvin Hale — Ficha Canónica de Continuidad
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Corvin_Hale#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Corvin Hale.
@@ -13,7 +19,7 @@
 - **Estado de registro de voz:** `VOZ AÚN NO LOCALIZADA EN FUENTE`.
 - **Directiva canónica:** Conforme a las reglas rectoras del núcleo, no se rellena su voz con arquetipos genéricos. Se registra su presencia formal en escenas de interacción pública (`00_FUENTES/historia_original/AÑO_2/05_26_Solalto_a_14_Ambar_Año_2.md`, líneas 212600–213115), a la espera de diálogos directos extendidos que fijen cadencia, vocabulario y modismos.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Distritos comerciales y salones de Aldoria.
 - **Responsabilidad actual:** Gestiones de enlace mercantil y social dentro de los círculos aristocráticos ampliados.
@@ -76,7 +82,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` precisar su identidad profesional y sus vínculos. `Ambición:` conservar una posición propia sin ser confundido con Corven Marr. `Vínculo:` círculos laborales aún por fijar. `Obstáculo / hito:` una escena que demuestre dónde trabaja y qué protege.

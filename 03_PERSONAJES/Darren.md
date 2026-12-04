@@ -1,5 +1,11 @@
 # Maestro Darren — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Darren#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Darren es posadero y dueño de The Silver Flagon, conocedor del pulso portuario de Thornhaven. Su hospitalidad incluye discreción profesional: sabe diferenciar descanso, charla, cortejo y juerga sin convertir privacidad en chisme.
 
@@ -7,7 +13,7 @@ Darren es posadero y dueño de The Silver Flagon, conocedor del pulso portuario 
 
 Habla afable, tranquilo y útil. Ofrece una habitación, una chimenea, desayuno o una orientación local concreta; jamás vende secretos de sus huéspedes ni dramatiza un servicio sencillo.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
 Mantiene The Silver Flagon como refugio discreto de puerto. No hay hecho individual posterior que permita darle nuevos huéspedes, negocios o secretos.
 
 ## CRONOLOGÍA CANÓNICA
@@ -53,7 +59,7 @@ Darren entrega la Suite 12, distingue privacidad de cortejo y mantiene un pacto 
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` proteger privacidad, inventario y empleo de The Silver Flagon. `Ambición:` ser posadero de referencia del puerto. `Vínculo:` mercaderes, informantes y huéspedes. `Obstáculo / hito:` elegir cuándo una confidencia exige aviso a Kira.

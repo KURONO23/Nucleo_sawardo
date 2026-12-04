@@ -983,16 +983,20 @@ Cada entrada debe contener: identificador, afirmaciones en conflicto, jerarquía
 
 ## CONTR-150 — Tres tasaciones del lote de Doravia
 
-- La fuente de Doravia registra ventas netas incompatibles de **27.450**, **21.240** y **42.120 oro** para materiales atribuidos a Max.
-- Las ramas producen saldos posteriores incompatibles y ninguna fue descartada por una corrección autoral inequívoca.
-- **Estado:** `PENDIENTE_DE_CONCILIAR`. No fijar liquidez al 18 de Doravia ni sumar una tasación hasta una auditoría con Natalia, Elise y Vivienne o corrección directa del autor.
+- La fuente de Doravia muestra tres informes de tasación sucesivos para el mismo lote: **27.450**, **21.240** y finalmente **42.120 oro** para los materiales atribuidos a Max.
+- Los dos primeros informes son ramas intermedias conservadas para relectura; la propia secuencia culmina con la tasación final de **42.120 oro**.
+- **Estado histórico:** las tres cifras permanecen visibles como procedencia narrativa, pero no son tres ingresos ni tres decisiones abiertas.
+- **Resolución vigente al corte de Ventisca:** se usa **42.120 oro netos** como asiento único de `CONTR-150`. Las ramas de 27.450 y 21.240 quedan descartadas para la contabilidad rectora y no se suman.
+- **Propagación:** la liquidez administrativa personal queda en **968.005,3 oro** después de barril, cerveza y regalo de Jasmine. Véase [[FINANZAS/CONCILIACION_ADMINISTRATIVA_FINAL_SOLALTO_VENTISCA_AÑO3]].
+
+- **Precisión económica posterior:** CONTR-150 afecta a la venta de materiales, no a la existencia de las dos misiones S del 2 de Doravia. Max cobró 10.000 en la primera y 20.000 en S-09: **30.000 oro contractuales**. La rama con subtotal 918.143,3 omite los primeros 10.000; el subtotal previo a venta documentado es 928.143,3. No equivale al saldo presente de Ventisca. Véase [[CONCILIACION_MISIONES_S_02_DORAVIA_A3]].
 
 ## CONTR-151 — Recompensa divergente de la misión botánica
 
 - Una versión registra +26 oro y −5,6 oro de gastos.
 - Otra registra cero oro y recompensa en especie.
 - La versión final del contrato habla de 20 platas brutas, 15 platas netas y 50 cobres de gasto.
-- **Estado:** conservar el hecho estable —misión C completada con Aria y materiales botánicos destinados al Terreno A—; el asiento monetario queda `PENDIENTE_DE_CONCILIAR`.
+- **Resolución vigente:** conservar la misión C completada con Aria, los materiales botánicos destinados al Terreno A y el asiento final de **+15 plata / −50 cobres**, sin ingreso en oro. Las versiones de +26 oro y de recompensa en especie quedan como ramas históricas descartadas.
 
 ## CONTR-152 — Duplicación de días 2–3 de Doravia
 
@@ -1016,3 +1020,23 @@ Cada entrada debe contener: identificador, afirmaciones en conflicto, jerarquía
 - Un estado derivado intermedio situó la escena a las 17:24 y describió una evaluación concluida de la ruta Egg.
 - La fuente archivada termina a las 17:17 con cinco alternativas sin elegir.
 - **Estado:** 17:24 y la evaluación concluida se marcan como no demostradas. La ruta Egg queda como propuesta abierta; no hay solicitud a Aldric, permiso ni misión.
+
+## CONTR-156 — Precedencia del legado de San Jerónimo y cortes superados
+
+- Un bloque temprano de la fuente usa nombres como Micaela Quispe, Nicolás Gutiérrez, Jacinta Huamán, Inés Salazar y Baltasar Paredes; los registros operativos posteriores usan Tadeo Cárdenas, Beatriz Gutiérrez, Amaru Quispe, Luz Huamán, Salvador Salazar y Pilar Paredes. No se fusionan las listas. **Estado:** `RESUELTA_POR_PRECEDENCIA`; la segunda lista gobierna el núcleo mientras no exista corrección autoral nueva.
+- La fuente alterna “meses” y un intervalo de muchos años subjetivos. **Estado:** `RESUELTA_POR_PRECEDENCIA`; se conserva “intervalo subjetivo prolongado suficiente para fundar, enseñar y defender”, con diez minutos externos como dato fijo, sin inventar una suma.
+- La prohibición de Diavolo en la fundación ordinaria no contradice la excepción defensiva: Diavolo no se usó como herramienta cotidiana, tuvo una evasión no letal antes de Null Field y después participó en la rehabilitación de Max dentro de Sawardo. **Estado:** `RESUELTA_POR_PRECEDENCIA`.
+- “Sin nivel” no significa “sin poder”. Las mediciones individuales son provisionales; la adaptación colectiva de San Jerónimo es excepcional. **Estado:** `RESUELTA_POR_PRECEDENCIA`.
+- Los estados “KURONO no activada” y “MAX_NO_TOCAR cerrada” pertenecen a cortes históricos de Ventisca 10 o anteriores. El presente del día 26 registra 16 primeras pruebas y mochila abierta/inventariada con objetos desconocidos sin activar. **Estado:** `RESUELTA_POR_PRECEDENCIA`.
+# Gran actualización al 30 de Ámbar, Año 3
+
+- **Calendario omitido:** los rótulos `31–33 de Cosecha` son errores de transcripción. Cosecha termina el 30; 1 de Ámbar es día 929, 15 de Ámbar es 943 y 30 de Ámbar es 958.
+- **Lugar del retorno:** donde alguna respuesta diga «Taller Gutiérrez, Aldoria», prevalece la corrección explícita: casa-taller Gutiérrez, **San Jerónimo de los Cárdenas**.
+- **Pelea titular:** prevalece el 4 de Ámbar sobre una mención preliminar al día 3.
+- **Tecnología:** no existen cámaras de vigilancia modernas. S25 + fonocristales solo reproducen música localmente; G1/Nodos no cubren Valthera.
+- **Efraín:** `ACTC-ROWAN-01` lo preserva y suspende dentro de Rowan; no fue borrado, asesinado ni transferido. Gran Sabio no es una tercera alma confirmada.
+- **Dragon Mask:** la identidad pública no prueba que el público conozca a Max. `Kiryu` fue un alias privado.
+- **Ryu/Kenji:** son huérfanos de Zhong-Kyo adoptados por Max. El apellido Gutiérrez, si aparece, es adoptivo/legal y no los vincula biológicamente con San Jerónimo.
+- **Última opción:** el `5` del usuario eligió la lista de las 09:28 para escuchar a Elian. La opción 5 ofrecida a las 10:22 no fue respondida.
+- **Secreto de Chronos:** la copia de Max a los 23 años es verdad del narrador, no conocimiento de los personajes ni resultado analítico de Gran Sabio.
+- **Gran Sabio y Elian:** una alternativa del MD ofreció a Max consultar a Gran Sabio sobre Elian. Es un error de interacción: Gran Sabio pertenece a Rowan/Efraín. La alternativa canónica es pedir a Aria y Leo un análisis observacional con permiso de Elian.

@@ -16,6 +16,20 @@ En el mundo conocido, los objetos mágicos circulan en tiendas gremiales, taller
 | **Muy Raro** | Tesoros de dragones, cámaras reales, subastas restringidas de Tornhaven. | 12.000 – 45.000 oro | Rango A |
 | **Legendario / Artefacto** | Reliquias de la era anterior al Aislamiento, monumentos antiguos. | Invaluable (+50.000 oro) | Rango S / Leyenda Viva |
 
+### Principio de agencia del portador — regla KURONO
+
+La rareza de un objeto describe su potencial, no una victoria automática. **El objeto no vuelve invencible al usuario; el usuario descubre hasta dónde puede llevar el objeto.** La eficacia real depende de competencia, imaginación, compatibilidad, posicionamiento, coste, mantenimiento y responsabilidad.
+
+| Objeto de alto potencial | Si se usa sin dominio | Qué puede descubrir un usuario competente |
+|---|---|---|
+| Martillo de los Truenos | Desequilibrio, daño colateral, agotamiento y aturdimiento de aliados | Control de distancia, terreno, ritmo y retorno sin ignorar el coste |
+| Espada Vorpal | Un filo perfecto no crea aperturas ni precisión | Lectura del rival y golpe crítico; no garantiza decapitación contra toda criatura |
+| Lengua de Fuego | Delata al portador, incendia el entorno y consume concentración | Control térmico, iluminación y ataques selectivos |
+| Manto de Invisibilidad | No oculta sonido, olor, huellas ni maná | Infiltración planificada y retirada, no invisibilidad absoluta |
+| Anillo de Acción Libre | Evita ciertos controles, pero no aumenta el daño | Movilidad bajo inmovilización y coordinación con el equipo |
+
+En KURONO, un premio se obtiene por una prueba y no por abrir un cofre. La prueba debe dejar registro de lo que el usuario intentó, qué entendió, qué coste pagó y qué límite conserva. La Bolsa Dimensional de Max es una pieza única; no se replica automáticamente para la comunidad.
+
 ---
 
 ## 2. OBJETOS MARAVILLOSOS (WONDROUS ITEMS)

@@ -15,6 +15,36 @@ Hollow Maw, Greymaw y otras aventuras retrospectivas surgidas sin escena son `NO
 
 `EXTENSION_DEL_MUNDO`: pueden existir nuevas expediciones, ruinas o dungeons cuando la narración los introduzca con ubicación, origen, reglas, ocupantes, objetivo, recompensa y consecuencias. No copiar mecánicas D&D de forma automática.
 
+## Extensión autoral aprobada — KURONO / dungeon de San Jerónimo
+
+> **Estado:** el párrafo siguiente conserva el corte histórico de Ventisca 10. Al presente rector del 26 de Ventisca, KURONO está activada bajo autoridad comunitaria y dieciséis personas completaron las primeras pruebas; las cámaras superiores siguen sin explorar.
+
+Max 23 construyó, durante sus viajes y sus regresos periódicos a San Jerónimo, un complejo de pruebas bajo las ruinas del canal. El nombre es **KURONO**; Max39, Elian y la comunidad conocieron su existencia por el archivo. El estado histórico del día 10 fue “aún no activado”; el estado vigente del día 26 es instalación activada, dieciséis primeras pruebas completadas y cámaras superiores sin explorar. Su origen exacto —ruinas locales, objetos reunidos en viajes y posible ayuda de otro isekai con una capacidad de diseño de dungeons— permanece abierto.
+
+La dungeon debe poder sostener dos rutas sin tratar la separación como fracaso:
+
+1. **Ruta de Comunidad:** pruebas cooperativas, oficios, rescate y defensa del asentamiento.
+2. **Ruta del Caminante:** preparación individual para quien quiera recorrer el mundo por su cuenta.
+
+El sistema recompensa la **individualidad**, no la obediencia a una clase fija. El mismo objeto puede producir resultados distintos en dos personas. Antes de entregar una recompensa poderosa, KURONO evalúa:
+
+- **Competencia:** saber manejar el objeto y sus límites.
+- **Imaginación:** encontrar una aplicación propia, no repetir una ficha.
+- **Compatibilidad:** resonancia con cuerpo, maná, oficio y temperamento.
+- **Responsabilidad:** prever daño colateral, coste y consecuencias.
+
+### Regla maestra de objetos
+
+> **El objeto es poderoso solo cuando su usuario sabe descubrir cómo usarlo. El objeto no vuelve invencible a su portador; el usuario vuelve extraordinario al objeto mediante dominio, creatividad y criterio.**
+
+Un martillo capaz de provocar tormentas puede desequilibrar, agotar o herir a un usuario débil e imaginativamente pobre. Una persona competente podría usar el mismo martillo para controlar distancia, terreno, ritmo y cobertura, pero nunca recibe inmunidad automática ni permiso para ignorar sus costes.
+
+Las recompensas raras se entregan por pruebas y compatibilidad; las legendarias requieren cadenas de desafíos, comprensión del objeto, un coste real o una decisión ética. La Baraja de Muchas Cosas, la Esfera de la Aniquilación y el Abismo Causal permanecen en cámaras prohibidas y no son premios de jefe.
+
+### Catálogo de recompensas adaptables
+
+KURONO puede adaptar, sin hacerlos comunes en el mercado, objetos del catálogo D&D/Pathfinder ya registrado: Martillo de los Truenos, Espada Vorpal, Lengua de Fuego, Manto de Invisibilidad, Escudo Atrapahechizos, Anillo de Acción Libre, Piedras Ioun, pociones y bolsas dimensionales. Cada entrega debe registrar prueba superada, usuario, uso descubierto, límite, coste y consecuencia. La Bolsa Dimensional de Max continúa siendo única y no se duplica como recompensa ordinaria.
+
 ## Diseño de desafío
 
 No crear enemigos “anti-Sawardo” ni inflar goblins u otras amenazas para equilibrar a Max. El desafío puede proceder de información incompleta, protección de terceros, objetivos simultáneos, política, geografía, secretos, consecuencias y decisiones.

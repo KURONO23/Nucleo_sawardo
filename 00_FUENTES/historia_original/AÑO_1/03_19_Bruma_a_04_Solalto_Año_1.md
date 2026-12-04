@@ -15464,7 +15464,7 @@ Max: Aria, vamos a la biblioteca. Lo que le dije a Yuki sobre el Imperio de Jade
 
 Subieron al ala este y se encerraron en la tranquila biblioteca. Aria dejó su maletín de cuero sobre la gran mesa de roble, se quitó las gafas un segundo para limpiarlas con el dobladillo de su pañuelo de seda y las volvió a colocar sobre el puente de su nariz. Sus ojos azules brillaban con esa chispa de lucidez ancestral que solo aparecía cuando desenterraba las memorias de sus ochocientos años de vida como Gran Undine.
 
-Aria extendió ambas manos sobre el tablero de caoba. Una suave neblina de luz etérea azul zafiro comenzó a elevarse, proyectando en el aire un mapa holográfico tridimensional que abarcaba no solo el continente de Aldoria y Solaria, sino la inmensidad de los océanos circundantes antes de la catástrofe de la gran fractura.
+Aria extendió ambas manos sobre el tablero de caoba. Una suave neblina de luz etérea azul zafiro comenzó a elevarse, proyectando en el aire un mapa holográfico tridimensional que abarcaba no solo el continente central, con Aldoria y Solaria, sino la inmensidad de los océanos circundantes antes de la catástrofe de la gran fractura.
 
 Aria: Tus instintos como observador e ingeniero son asombrosamente certeros, Max. Mira esto con atención.
 

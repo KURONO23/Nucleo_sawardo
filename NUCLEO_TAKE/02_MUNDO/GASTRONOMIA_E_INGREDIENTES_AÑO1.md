@@ -1,0 +1,48 @@
+# Gastronomía, Botánica y *Herbarium* — Año 1
+
+**Corte rector:** **28 de Ventisca, Año 1 · 17:54.**
+
+---
+
+## 1. Occidente: Cocina, Cafetería y Botánica de Cernova/Valgrand
+
+- **Recetas experimentales y de campaña de Take (`Cocina II`, `89.5 %` acumulado):**
+  - *Hamburguesa floral de jabalí* (`+1 Vigor · 30 min`) y *Hamburguesa de Jabalí con Campanilla de Rocío I* (`+1 Vigor 30 min, +1 PER 10 min`).
+  - *Brochetas quebrantador con salvia de roca* (`+2 Vigor · 60 min`).
+  - **`Salchicha de Jabalí con Rocío Arcano I` (`25 de Estival`, lote `SJ-ARC-02`):** elaborada con *Campanilla de Rocío* cedida por Doru y `18.4 kg` de carne de *Jabalí de Hombro Pétreo* (`C-071`), con *Carrito Sanguchero Modular* y *Plancha Arcana I*. Buff medido en Take: **`+1 Vigor (20 min)` y `+1 PER (6 min)`** (repetibilidad comercial pendiente).
+- **Botánica occidental y prohibiciones (`Tessia`: `27` especies catalogadas y `8` experimentales al 28 Ventisca):**
+  - *Campanilla azul de ribera* (`+1 AGI 3 min`), *Estrellita de ribera* (`+1 PER 5 min`), *Flor nieve estival* (`+1 VOL 3 min`), *Manzanilla alba* (calma leve), *Hierba Veta Plateada*, *Menta violeta de jardín* (`2 Cosecha`).
+  - ***Estrella lila*:** provoca *Mareo Arcano menor (`-7 MP`)*; **prohibida en cocina**.
+- ***El Rincón de Sabina* (inaugurado `8 de Cosecha`, Valgrand):** Menú estándar sin buffs (*pan con huevo `75 C`*, *sánguche de cerdo asado `1 P 50 C`*, *pollo deshilachado `1 P 25 C`*, *salchicha artesanal `1 P 25 C`*, *desayuno completo `2 P`*, *infusión `40 C`*, *bebida de frutas `60 C`*, *leche con miel `65 C`*, *pastel de manzana `1 P`*, *pan dulce de canela `60 C`*). Granos de café pendientes de búsqueda intercontinental.
+- **Rumores culinarios de Aldoria (cortafuego Max):** Circulan salsas (*kétchup*, *mayonesa*, *mostaza*), *pollo a la brasa*, *arroz chaufa*, *ceviche*, *chicharrón de pota*, *lomo saltado* y *salchipapas*. **Atribución prohibida para Take.**
+
+---
+
+## 2. Oriente (Zhong-Kyo): Gastronomía y Productos Regionales
+
+- **Cocina probada y creada por Take:**
+  - **Kaihama (`27–30 de Cosecha`):** Arroz blanco cocido (`25 C`), sopa de pescado (`45 C`), pescado a la parrilla, té corriente (`15 C`) y **`Chicharrón de cangrejo de Kaihama`** (`28–30 Cosecha`, negocio familiar de los Tanaka).
+  - **Garganta de los Ecos (`10 de Ámbar`):** *Chicharrón de jabalí* de campamento (`2 kg` de carne del botín).
+  - **Puesto de los Pinos (`25 de Ventisca`):** *Cena de las Montañas de Jade* (pescado de montaña a la parrilla, arroz aromático, carne marinada, sopa de hongos espirituales y vino de ciruela).
+- **Bienes gastronómicos de Zhong-Kyo:** *Arroz Dorado Imperial* (Llanuras Doradas), *Té de Rocío de Montaña*, *Cerezo Espiritual*, *Loto Blanco Celestial*, *Bambú de Jade*, *Madera de Alcanfor Imperial*.
+
+---
+
+## 3. *HERBARIUM* Oriental — 40 Propiedades Verificadas (`Paladar Alquímico VIII`)
+
+Catálogo cultivado/investigado en **Horizonte de Jade** (huerto `400 m²` + invernadero `80 m²` + vivero/compost `20 m²`, sembrado el `11 de Ventisca`, proveedora **Fumiko Tanabe**, primera cosecha completa `2/3`):
+
+| N.º | Especie | Precio ref. | 4 Propiedades identificadas |
+|---:|---|---:|---|
+| 1 | **Rocío Verde** | `12 C / 100 g` | Recuperación de KI · Hidratación · Regulación térmica · Recuperación sostenida |
+| 2 | **Bambú Silvestre** | `8 C / 100 g` | Estabilidad de circulación · Liberación gradual · Estabilidad de absorción · Compatibilidad con catalizadores vitales |
+| 3 | **Ortiga Plateada** | `6 C / 100 g` | Estimulación · Irritación · Estimulación muscular · Circulación interna |
+| 4 | **Campana Amarilla** | `15 C / 100 g` | Concentración · Estabilidad mental · Retención de información · Concentración prolongada |
+| 5 | **Musgo de Piedra** | `5 C / 100 g` | Retención de KI · Estabilidad mineral · Reducción de dispersión · Consolidación interna |
+| 6 | **Trigo Dorado** | `10 C / 100 g` | Nutrición · Recuperación muscular · Adaptación al esfuerzo prolongado · Compatibilidad nutricional bioenergética |
+| 7 | **Menta de Montaña** | `18 C / 100 g` | Claridad · Refinamiento perceptivo · Reducción de interferencia sensorial · Regulación de sensibilidad energética |
+| 8 | **Sauce Blanco** | `9 C / 100 g` | Reducción de fatiga · Regulación del esfuerzo · Recuperación posterior · Atenuación de sobrecarga |
+| 9 | **Hierba de las Acequias** | `2 C / 100 g` | Absorción ambiental · Redistribución energética · Permeabilidad · Adaptación a flujos variables |
+| 10 | **Hongo de Piedra Plateada** *(poco común)* | `20 C / 100 g` (`380 g` reserva) | Nutrición mineral · Compatibilidad bioenergética · Retención energética · Potencial catalizador evolutivo animal |
+
+- **Materiales especiales de Montañas de Jade / Santuario (`28 Ventisca`):** *Hongo Nube Blanca*, *Raíz de Escarcha*, *Musgo de Cristal Azul* (insumos para catalizadores evolutivos).

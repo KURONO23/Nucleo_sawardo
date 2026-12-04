@@ -1,5 +1,11 @@
 # Amistades de la Tierra: Take y Aysha — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Take_y_Aysha#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Naturaleza Canónica Fundamental:** Personas reales del mundo de origen de Max Josemar Gutiérrez (Lima, Perú). **NO están casados ni son pareja sentimental**. Son dos mejores amigos totalmente independientes entre sí y con vidas propias.
@@ -15,7 +21,7 @@
   - La voz de **Aysha** resuena con calidez reflexiva, pausas afectuosas, preguntas directas al corazón y una empatía inquebrantable.
 - **Manifestación narrativa:** Max recurre a sus recuerdos de Take cuando diseña los juegos de mesa, dinámicas de taberna y apuestas de Los Cinco del Barril; recurre a los recuerdos de Aysha cuando necesita evaluar la sinceridad de sus vínculos afectivos y la ética de sus decisiones con Serath, Aria o Sayaka.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Tierra (Lima, Perú / Alta mar internacional).
 - **Estado ontológico:** Max asume con serenidad y madurez que pertenecen a su vida pasada terrenal, honrando su memoria a través de sus valores en Altea sin pretender contactos sobrenaturales imposibles.
@@ -75,7 +81,7 @@ Para consultar sus fichas individuales y canónicas detalladas:
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Take y Aysha continúan siendo dos personas independientes en la Tierra y no una pareja. Sus trayectorias se actualizan en [[Take]] y [[Aysha]]; no existe comunicación dimensional con Max.
 - **Ruta autónoma vigente:** La ruta se conserva en la ficha canónica indicada; esta nota no genera hechos independientes.

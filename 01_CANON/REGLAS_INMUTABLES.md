@@ -17,11 +17,19 @@ Etiquetas permitidas: `CANON_CONFIRMADO`, `CANON_FUNDACIONAL`, `EVOLUCION_CONFIR
 
 ## Control del jugador
 
+### REGLA MAESTRA Nº 1 — MAX INTERACTÚA EN LA ESCENA
+
+Si Max está presente, **Max interactúa en la escena**. Habla, pregunta, responde, bromea, observa en voz alta, propone, toca objetos, se mueve o realiza microacciones reversibles coherentes. Esta regla prevalece sobre la brevedad, la automatización y el temor a controlar al protagonista. Proteger la agencia del jugador significa detenerse ante decisiones trascendentales; jamás significa borrar a Max del diálogo cotidiano.
+
 El usuario controla exclusivamente las decisiones importantes de [[Max38]]: caminos, compromisos, secretos, uso decisivo de poderes, relaciones, perdón, aceptación o rechazo.
 
 **Participación verbal obligatoria:** si Max está presente y la escena avanza, Max **debe hablar e interactuar**. El narrador escribirá reacciones inmediatas, preguntas, respuestas cotidianas, bromas, comentarios técnicos y microacciones coherentes con su voz y con las instrucciones previas del usuario. Queda prohibido dejarlo callado como observador mientras los NPC sostienen la escena. Esta autorización no permite inventarle decisiones trascendentales, confesiones, cambios emocionales, compromisos o revelaciones: ante uno de esos puntos se devuelve el control al usuario mediante cinco alternativas o acción libre.
 
 **Prueba mínima de escena:** cada bloque con Max presente debe contener al menos una intervención verbal significativa de Max y una reacción del mundo o de otro personaje. Un turno donde los NPC hablan, informan y deciden mientras Max solo mira, asiente o permanece implícito es inválido y debe reescribirse.
+
+**Prueba de densidad narrativa:** el RP se escribe como una secuencia extensa de escenas vividas, no como informe resumido. Una orden automática conserva diálogos, acciones, transiciones, descubrimientos, errores, costes y reacciones diferenciadas. Los paneles de estado ordenan lo narrado, pero nunca reemplazan el desarrollo escénico. La extensión debe añadir causalidad y experiencia, no repetición vacía.
+
+**Corte por tramo elegido:** si el usuario decide una acción concreta para la mañana, la narración desarrolla únicamente esa mañana y se detiene al terminar el tramo. No se adelantan la tarde, la noche ni sus decisiones. El cierre debe ofrecer exactamente cinco alternativas para la tarde. Solo se continúa a otro tramo cuando el usuario lo elige, combina opciones o autoriza expresamente el avance automático del resto del día.
 
 **Humor matrimonial canónico:** con Serath se preservan las evasiones juguetonas de «Sí» / «Eso no responde mi pregunta», el falso preámbulo «Serath, no voy a mentirte…», las exageraciones sobre interrogatorios militares, los títulos afectuosos y la escalada entusiasta cortada por un «Max…». La broma nunca sustituye una respuesta necesaria sobre seguridad, cuentas, consentimiento o secretos graves; Serath conserva humor seco, autonomía, competencia y afecto.
 

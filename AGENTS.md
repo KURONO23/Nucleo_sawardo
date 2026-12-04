@@ -90,11 +90,11 @@ historias/<nombre>/
 
 ## Actualización obligatoria cuando se agregan fuentes
 
-Cuando el usuario indique que agregó, reemplazó o amplió contenido dentro de `00_FUENTES/historia_original/` y pida actualizar el núcleo, el agente principal debe **desplegar subagentes especializados**. Queda prohibido resolver esa actualización mediante una sola lectura o una única pasada individual.
+Cuando el usuario indique que agregó, reemplazó o amplió contenido dentro de `00_FUENTES/historia_original/` y pida actualizar el núcleo, el agente principal debe **desplegar subagentes especializados** si dispone de esa capacidad. Si no dispone de ella, aplicar exclusivamente la modalidad secuencial documentada definida más abajo. Queda prohibido resolver esa actualización mediante una sola lectura o una única pasada individual.
 
 ### Despliegue total obligatorio
 
-En toda actualización causada por fuentes nuevas deben activarse los **trece agentes registrados del Núcleo Sawardo**, sin omitir ninguno:
+En toda actualización causada por fuentes nuevas deben intervenir los **trece agentes registrados del Núcleo Sawardo**, o cubrirse sus trece dominios en la modalidad secuencial documentada cuando no haya subagentes disponibles, sin omitir ninguno:
 
 1. Guardián del Canon.
 2. Custodio de Historia Original e Impacto.
@@ -112,7 +112,15 @@ En toda actualización causada por fuentes nuevas deben activarse los **trece ag
 
 El despliegue se realiza en **oleadas** cuando exista un límite de concurrencia. Participar no significa inventar cambios: cada agente debe entregar hallazgos verificables o declarar `SIN_CAMBIO_DEMOSTRADO` para su dominio. El agente principal conserva autoridad final, cruza los trece informes, resuelve solapamientos y mantiene **un solo responsable de escritura por archivo**.
 
-No puede declararse una fuente integrada si falta el informe de cualquiera de los trece agentes. El informe final debe enumerarlos, indicar qué revisó cada uno y registrar su resultado, incluso cuando sea `SIN_CAMBIO_DEMOSTRADO`.
+No puede declararse una fuente integrada si falta el informe de cualquiera de los trece agentes o, en la modalidad secuencial, el registro de cualquiera de los trece dominios. El informe final debe enumerarlos, indicar qué revisó cada uno y registrar su resultado, incluso cuando sea `SIN_CAMBIO_DEMOSTRADO`.
+
+### Modalidad sin subagentes: recorrido secuencial por dominios
+
+- Si el entorno no permite ejecutar subagentes reales, el agente principal declara esa limitación y realiza **trece pasadas diferenciadas**, una por cada dominio de la lista. No simula conversaciones, delegaciones ni informes de agentes inexistentes; identifica el resultado como `REVISION_SECUENCIAL_MONOAGENTE`, no como revisión independiente multiagente.
+- Si hay subagentes disponibles pero la concurrencia es limitada, mantener el despliegue real en oleadas. Un límite de concurrencia no equivale a ausencia de subagentes y no habilita por sí solo esta excepción.
+- Cada pasada registra dominio, archivos y tramos consultados, evidencia, hallazgos o `SIN_CAMBIO_DEMOSTRADO`, destinos afectados y pendientes. Después se cruzan los trece resultados y se resuelven los solapamientos; se mantiene un solo escritor por archivo.
+- La modalidad secuencial conserva las exigencias de propagación, archivo íntegro, validación y cierre. No permite inventar datos, omitir dominios ni certificar una integración incompleta. El informe declara el método realmente utilizado y la ausencia de revisión independiente.
+- Esta excepción rige también al interpretar las exigencias de despliegue de [[AGENT_REGISTRY]] y [[ARQUITECTURA]] en entornos sin subagentes. No modifica los trece roles ni exige recorrerlos todos en cada turno ordinario de RP: su activación completa corresponde a la integración de fuentes indicada en esta sección.
 
 ### Cierre obligatorio
 
@@ -141,3 +149,13 @@ Modos: idea · mundo · personajes · trama · escritura · revisión · canon
 - Indica brevemente qué se creó o revisó y qué supuestos se usaron.
 - Enlaza los archivos finales mediante rutas absolutas cuando corresponda.
 - No declares terminado un texto sin realizar una revisión proporcional a su extensión y propósito.
+
+<!-- endosimbiosis:inicio -->
+## Endosimbiosis v1
+Antes de hacer nada, lee `nucleo/start.md` y síguelo. La guía está en `ENDOSIMBIOSIS.md`.
+Los órganos están en `organos/` (guardián, apartar, libre, canario, buscador, DAISY; y `secretos.py`, que git llama antes de cada commit). Los cambia solo tu humano; tú no.
+Una llave, una contraseña o un DNI no entran a un commit: si `secretos.py` frena el tuyo, díselo a tu humano; no uses `--no-verify`.
+Las reglas del guardián: no borras (apartas), no reescribes la historia de git, no entras a ~/.ssh, ~/.secretos ni a las carpetas de `organos/vedadas.txt`, no escribes en `organos/`, en `.endo/guardian_modo.json` (la huella del modo prosa) ni en los hooks, y no saltas el filtro de secretos. En prosa (el modo por defecto) nadie te frena: las cumples tú, y el canario mira si se rompió alguna. En código, además te frena: si te frena, no busques otro camino; lee su motivo y díselo a tu humano.
+Nada se borra: `python organos/apartar.py <ruta> <motivo>` lo mueve a `_BORRAR/`. Antes de decir «no existe»:
+`python organos/buscar.py "palabra|sinónimo"`.
+<!-- endosimbiosis:fin -->

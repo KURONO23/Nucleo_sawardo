@@ -133,3 +133,23 @@ Cada ficha debe mantener meta corta, mediana y larga; indicador; riesgo; coste o
 | [Yuki Moriyama / Lady Marianne — Ficha Canónica Completa](../03_PERSONAJES/Yuki_Moriyama_Lady_Marianne.md) | `INCLUIDA` | corto · mediano · largo | cada cierre mensual |
 
 **Total de fichas/personas o grupos cubiertos:** 122.
+
+> El total 122 corresponde al inventario base anterior a la ampliación específica de Valthera/San Jerónimo que comienza debajo. Para el corte actual deben consultarse también todas las filas de esta ampliación; no interpretar 122 como total cerrado.
+
+## Ampliación — personajes de Valthera
+
+| Ficha | Corto plazo | Mediano plazo | Largo plazo | Condición contra congelamiento |
+|---|---|---|---|---|
+| `Nimra_Dov.md` | procesar la salida de Dragon Mask | decidir el uso de su reputación profesional | consolidar carrera propia | avance, retroceso o bloqueo causal antes de dos cierres |
+| `Mara_Veylen.md` | defender el cinturón | responder al interés por revancha | definir legado como campeona | avance, descanso o coste antes de dos cierres |
+| `Naila_Vercen.md` | continuar en el circuito | construir identidad fuera de Dragon Mask | elegir su propia cima competitiva | avance, retroceso o bloqueo causal antes de dos cierres |
+| `Elian_Gutierrez.md` | consultar a su abuelo y proteger sus límites | decidir qué registros compartir | construir una identidad no subordinada a Max | permiso, coste o bloqueo causal antes de dos cierres |
+| `Nicanor_Gutierrez.md` | organizar copias del archivo familiar | acordar privacidad entre las seis ramas | distribuir la custodia para que ninguna caja encadene generaciones | permiso, coste o bloqueo causal antes de dos cierres |
+| `SAN_JERONIMO_ELENCO_Y_FAMILIAS.md` | sostener turnos, oficios y seguridad | aplicar aprendizaje a la vida cotidiana | mantener autonomía sin depender de Max | avance, descanso o bloqueo causal antes de dos cierres |
+| `Eloy_Huaman.md` | cartografiar sin excavar | distinguir canales, cavidades y estructuras | ser lector territorial local | lectura repetible, coste o bloqueo antes de dos cierres |
+| `Rosa_Quispe.md` | registrar solicitudes y salud | organizar turnos sostenibles | consolidar administración comunitaria de KURONO | calendario, supervisión o bloqueo antes de dos cierres |
+| `Dalia_Huaman.md` | practicar escucha contrastada | aplicarla a herbolaria y seguridad | decidir si se prepara para viajar | tarea real, coste o bloqueo antes de dos cierres |
+| `Tobias_Paredes.md` | controlar impulso y brazales | aplicarlos a altura o rescate | construir un oficio itinerante o local | prueba segura, coste o bloqueo antes de dos cierres |
+| `Maura_Quispe.md` | entrenar técnica y contrapesos | mejorar canales y transporte | dirigir infraestructura con método | obra verificable, coste o bloqueo antes de dos cierres |
+| `Esteban_Cardenas.md` | practicar templado preciso | producir herramientas fiables | decidir taller propio o ruta artesanal | encargo verificable, coste o bloqueo antes de dos cierres |
+| `Celina_Paredes.md` | documentar recolección segura | proteger nidos y ampliar usos | decidir si existe comercio sostenible | protocolo, coste o bloqueo antes de dos cierres |

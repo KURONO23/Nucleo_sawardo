@@ -13,7 +13,7 @@ Este archivo evita que una síntesis histórica borre personalidades, habilidade
 
 ## Invariantes que no deben perderse
 
-- Max tiene 38 años al llegar y 39 años cronológicos en el corte vigente; el usuario controla sus decisiones. Es rogue/espadachín e ingeniero de origen, no mago tradicional.
+- Max tenía 38 años al llegar; tiene 40 años cronológicos en el corte vigente (Chronos estabilizó su edad biológica en 39). El usuario controla sus decisiones. Es rogue/espadachín e ingeniero de origen, no mago tradicional.
 - Sawardo es un sistema de detención/manipulación temporal con límites y costes demostrados; no es artefacto, `Creation` ni `Infinite Treasury`.
 - Aria es una Gran Undine ancestral y persona independiente; no es propiedad, habilidad ni mascota de Max.
 - Los Ventura es el nombre de un grupo, no un apellido. Jasmine, Misa, Amane y Biro mantienen temperamentos, competencias y metas distintas.

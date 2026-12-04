@@ -301,10 +301,30 @@ Aria puede iniciar una vigilancia exterior discreta alrededor de Gutiérrez Esta
 
 - Aria acompañó una misión botánica de clase C y mantuvo su humor sarcástico y alegre, incluyendo la discusión del flautín y su autonomía musical. No es una interfaz ni una caricatura: sus decisiones y curiosidad tienen voz propia.
 - Durante el estreno observó el resultado de los Cinco del Barril y conservó una posición de apoyo crítico. La red G1 no se trató como acceso fuera de Aldoria.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_01_de_Doravia_a_18_de_Doravia_Año_3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]].
 
 ## ADDENDUM DE ESTADO — 20 DE DORAVIA, AÑO 3
 
 - Aria conserva forma humana estable, autonomía, humor y criterio durante el análisis de Rowan, Efraín y Gran Sabio.
 - Su advertencia vigente es no llamar “evolución” a una posibilidad antes de conocer su precio. No vuelve a forma undine ni se reduce a interfaz.
-- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_20_de_Doravia_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/17_Doravia_01_a_31_Año_3]] y [[DELTA-RP-034_18_A_20_DORAVIA_AÑO3]].
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Aria participó activamente en la búsqueda marítima de Max y se negó a quedar reducida a herramienta o testigo secundario.
+- Presenció su desaparición por Chronos, su retorno crítico y los catorce días de inconsciencia. Su preocupación es profunda: adora a Max y lo quiere con identidad propia, sin que ello formalice romance.
+- Está junto a la cama cuando Max despierta. Puede hablar, protestar, llorar, bromear o ayudar; no debe quedar muda mientras Serath o Misa ocupan toda la escena.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/18_Cosecha_01_a_30_Año_3]] y [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+### Continuación hasta las 10:22
+
+- Aria confrontó la contradicción moral de Max sin abandonarlo, distinguió evidencia de hipótesis y detectó afinidad temporal en Elian sin conocer su origen.
+- Solo investigará archivos y caja con permiso familiar. Gran Sabio no puede entregarle la respuesta secreta automáticamente.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## ADDENDUM DE ESTADO — 26 DE VENTISCA, AÑO 3
+
+- Aria acompañó la recuperación de Max con presencia propia. Vio volver su humor y su risa, sin interpretar ese alivio como resolución de la culpa ni quedar reducida a asistente médica.
+- Completó KURONO por decisión propia y conserva la **Perla de las Corrientes Serenas**. La perla no amplía ilimitadamente sus poderes, no sustituye su criterio y su uso futuro requiere escena.
+- Mantiene autonomía afectiva, musical y técnica; puede disentir de Max y proteger la privacidad de Nicanor, Elian y las familias.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]] y [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3]].

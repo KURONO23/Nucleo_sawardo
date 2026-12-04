@@ -1,4 +1,4 @@
-# Ingeniería Naval y Propulsión a Vapor — La Lancha Serath-Max
+# Ingeniería Naval y Propulsión a Vapor — Serath-Maru
 
 Este documento detalla la innovación naval liderada por **Max Josemar Gutiérrez**, la capitana **Vivienne Silverstream** y el maestro artífice **Galwin Gearwright**, quienes diseñaron y construyeron el primer prototipo naval propulsado por vapor y rueda de palas en el mundo conocido.
 
@@ -13,7 +13,7 @@ Max, aplicando sus conocimientos de ingeniería civil, termodinámica y mecánic
 
 ---
 
-## 2. FICHA TÉCNICA DEL PROTOTIPO: *SERATH-MAX*
+## 2. FICHA TÉCNICA HISTÓRICA DEL PROTOTIPO: *SERATH-MAX*
 
 - **Nombre de la Embarcación:** *Serath-Max* (bautizada en honor a Serath Vale).
 - **Tipo:** Balandra / Lancha rápida de doble casco de madera de cedro salino mareviano con refuerzos de placas de latón.
@@ -31,6 +31,17 @@ Max, aplicando sus conocimientos de ingeniería civil, termodinámica y mecánic
 - La embarcación está en reparación y pruebas parciales. La fuente no valida todavía las velocidades históricas de esta ficha como prestaciones operativas actuales.
 - Persisten vibraciones y límites de navegación; no se autoriza un viaje largo ni se presenta el buque como plenamente listo para travesía.
 - El frente mecánico continúa coordinado con G1.03, pero ninguna anomalía del buque se convierte por sí sola en una regla nueva de Sawardo.
+
+## ADDENDUM DE CONTINUIDAD — TRAVESÍA A VALTHERA, COSECHA–ÁMBAR, AÑO 3
+
+- El **Serath-Maru** dejó Aldoria con Serath y el grupo de búsqueda para seguir las pistas de Max hasta el continente de Valthera. La travesía y la llegada al circuito de lucha están confirmadas por la continuidad narrativa.
+- Esta confirmación no convierte las cifras históricas de velocidad de la ficha en prestaciones garantizadas: el estado mecánico, el combustible y las limitaciones de navegación siguen dependiendo de las pruebas de Galwin y Vivienne.
+- Fuera de Aldoria no funcionan el G1 ni la intranet de nodos de Aldoria. El S25 solo se empleó para reproducir música mediante fonocristales; no existen cámaras modernas en este mundo.
+
+## CADENA DE LAS MAREAS — INFRAESTRUCTURA ANTIGUA
+
+- La Cadena de las Mareas es una infraestructura costera antigua detectada en los informes de continuidad. Puede relacionarse con rutas, mantenimiento o navegación, pero **no** es una extensión moderna de la Aguja Muerta, la Red de Nodos ni la Torre de los Nombres.
+- Su cartografía y su estado técnico quedan pendientes de una investigación propia. No se le atribuyen comunicaciones, teletransporte ni funciones del G1 sin una escena fuente que lo demuestre.
 
 ---
 

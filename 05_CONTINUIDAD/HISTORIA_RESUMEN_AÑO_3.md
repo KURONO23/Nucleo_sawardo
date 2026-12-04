@@ -1,6 +1,6 @@
 # Historia condensada — Año 3
 
-**Corte operativo:** 1 de Floris, Año 3, Día continuo 776. Este archivo resume la continuidad; para reanudar una escena manda [[CURRENT_STATE]]. Los cortes del 18 de Verdalia y 1 y 20 de Lluvia quedan como historia, no como presente rector.
+**Corte del resumen histórico:** actualizado al 26 de Ventisca, Año 3, día continuo 985. Este archivo resume la continuidad; para reanudar una escena manda [[CURRENT_STATE]] y, en detalle, [[CURRENT_STATE_26_VENTISCA_AÑO3]]. Los cortes anteriores quedan como historia, no como presente rector.
 
 ## 1. Casa del Puente y Minas Quebradas
 
@@ -71,3 +71,18 @@ La revisión de Ravenwood, Veylan, V. Sable, G1, las ruinas y los asuntos de la 
 3. **Cumpleaños:** Kenji cumple 17 el 26 de Lluvia; Haruto cumple 19 el 1 de Floris.
 4. **Vida autónoma:** Greta/Leo y Elena/Ren avanzan en encuentros propios sin noviazgo confirmado.
 5. **Cierre financiero:** Casa Gutiérrez fija la liquidez en **919.241 oro** el 1 de Floris.
+
+---
+
+## ADDENDUM DE MEMORIA — 30 DE ÁMBAR, AÑO 3
+
+Este addendum no borra ni reescribe los bloques históricos anteriores. El resumen dejó de ser el punto operativo después de Floris; para continuar se debe consultar [[CURRENT_STATE]] y [[CURRENT_STATE_30_AMBAR_AÑO3]].
+
+- **Corte histórico del resumen:** 10 de Ventisca, día continuo 969, cierre de la jornada, casa-taller Gutiérrez de San Jerónimo. El bloque de 30 de Ámbar y Ventisca 1–8 son antecedentes; este documento ya no es presente rector.
+- Max está físicamente estabilizado en 39 años por una intervención excepcional de Chronos, pero emocionalmente devastado por haber confinado a Efraín dentro de Rowan. Misa conserva autoridad médica y las cinco alternativas de las 10:22 siguen sin elegir.
+- Rowan conserva el cuerpo y Efraín permanece suspendido mediante `ACTC-ROWAN-01`; Gran Sabio es una estructura/habilidad analítica de ese frente, no una tercera alma ni una herramienta de Max.
+- Elian Gutiérrez tiene 19 años y una detención temporal parcial inferior a un segundo. Su abuelo, su archivo y la caja heredada requieren permiso; su origen temporal es secreto exclusivo del narrador.
+- San Jerónimo está intacto y conserva instituciones construidas por seis fundadores y generaciones de habitantes. El efecto mariposa es positivo, pero el pueblo no es una utopía ni un culto a Max.
+- **Extensión autoral del corte histórico:** la caja y el Galaxy Y de Max23 ya fueron vistos en Ventisca 9–10; en ese corte `MAX_NO_TOCAR` y la dungeon de trabajo KURONO seguían sin abrirse ni activarse. El presente posterior registra la mochila inventariada y dieciséis primeras pruebas de KURONO.
+- **Regla de objetos:** el poder potencial de una pieza no vuelve invencible a quien la porta. Competencia, imaginación, compatibilidad, responsabilidad, posición, costes y mantenimiento determinan el resultado. El usuario vuelve extraordinario al objeto mediante dominio; un martillo de tormenta en manos débiles puede ser un peligro.
+- Los frentes de G1.04, Aguja Muerta, Red de Nodos, Torre, caja, Ravenwood, V. Sable, Serath-Maru, finanzas y relaciones permanecen abiertos según sus notas específicas. No inventar avances autónomos nuevos en este corte.

@@ -3,7 +3,7 @@
 ## 1. Identidad estable
 
 - **Nombre:** Ryu Gutiérrez.
-- **Edad / Cumpleaños:** **18 años** (nacido el 10 de Cosecha, confirmado en Año 2).
+- **Edad / Cumpleaños:** **19 años** (nacido el 10 de Cosecha, cumpleaños de Floris ya atravesado en el corte vigente).
 - **Origen:** Imperio de Zhong-Kyo.
 - **Familia:** Hermano biológico mayor de Kenji; adoptado legal y afectivamente por Max Josemar Gutiérrez como hermano menor y heredero de Casa Gutiérrez.
 - **Rango Gremial:** **Clase A Alta (Oficial del Gremio)**; primer oficial del navío *Serath-Maru*, líder de interceptación y enlace comunitario en Pequeño Zhong-Kyo.
@@ -85,7 +85,7 @@
 
 ## ADDENDUM DE EDAD — 26 DE BRUMA, AÑO 3
 
-- Edad vigente confirmada: **18 años**. No ha cruzado otro cumpleaños desde la confirmación del Día 654.
+- Edad vigente confirmada: **19 años** al corte de 8 de Ventisca, Año 3.
 
 > **«Tiene una presión física impresionante y lee el contacto como pocos. En cuanto aprenda a no malgastar energía cuando se divierte contra tipos fuertes, estará tocando la puerta de la Clase S.»**  
 > — Dictamen de Kira y Serath Vale en el examen oficial de Ryu (Día 426)
@@ -181,3 +181,9 @@
 ## CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3
 
 - Esta ficha participa en [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]]. Su avance, coste y siguiente hito deben consultarse allí y propagarse de forma acumulativa en la próxima revisión individual. La ausencia de cámara no congela su trayectoria.
+
+## ADDENDUM — 30 DE ÁMBAR, AÑO 3
+
+- Ryu es huérfano de Zhong-Kyo, hermano biológico de Kenji y hermano adoptivo de Max. `Gutiérrez`, si se conserva legalmente, es apellido adoptivo; no lo convierte en descendiente biológico de San Jerónimo.
+- Acompañó a Max durante la crisis, expresó afecto sin justificar el confinamiento de Efraín y participó con prudencia en el encuentro con Elian.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

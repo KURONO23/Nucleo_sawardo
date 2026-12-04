@@ -1,0 +1,10 @@
+# CHEQUEOS PROPIOS — de la prosa al órgano: cuando un fallo se repite, se vuelve un chequeo.
+# Una línea por chequeo:  nombre | comando | lo que debe decir. El canario corre el comando en cada arranque (10 s como
+# máximo) y pinta 🔴 el que no diga lo esperado. La IA lo propone en el chat; la persona lo instala por parche
+# (en código: python3 instalar.py --abrir, lo pones, python3 instalar.py --cerrar; en prosa: lo pones y corres python3 instalar.py
+# --guardian no, que toma la huella de nuevo; en Windows, python). Las tres partes, separadas por |, son obligatorias;
+# una línea con menos, el canario la marca 🔴 «mal escrita». Mayúsculas y minúsculas dan igual en «lo que debe decir».
+# Ejemplo, en Mac y Linux (quítale el # del comienzo):
+# índice QGIS | test -f proyecto/indice.qgz && echo ok | ok
+# Ejemplo, en Windows:
+# índice QGIS | if exist proyecto\indice.qgz echo ok | ok

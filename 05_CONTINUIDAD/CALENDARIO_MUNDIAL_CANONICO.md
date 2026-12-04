@@ -1,7 +1,16 @@
-# CALENDARIO MUNDIAL CANÓNICO — PRESENTE: 1 DE DORAVIA, AÑO 3
+# CALENDARIO MUNDIAL CANÓNICO — PRESENTE: 26 DE VENTISCA, AÑO 3
 
 > FUENTE MAESTRA ÚNICA del calendario narrativo de Aldoria / NÚCLEO_SAWARDO.
-> Autoridad temporal vigente al 1 de Doravia, Año 3. Los registros del Año 2, Floris, Solalto, Estival y los cortes anteriores se preservan como historial.
+> Autoridad temporal vigente al 26 de Ventisca, Año 3, 21:56, día 985. El arco auditado está integrado; los registros anteriores se preservan como historial.
+
+## Presente operativo rector
+
+- **Fecha:** 26 de Ventisca, Año 3.
+- **Día continuo canónico:** 985.
+- **Hora:** 21:56.
+- **Lugar:** casa-taller Gutiérrez, San Jerónimo.
+- **Estado:** Ventisca 10–26 está integrado; quedan los días 27–30 y el cierre mensual.
+- **Regla de lectura:** los cortes antiguos y los rótulos erróneos del chat no reabren decisiones ni sustituyen `CURRENT_STATE_26_VENTISCA_AÑO3`.
 
 ---
 
@@ -104,7 +113,7 @@
 - **Fecha del corte:** 15 de Solalto, Año 3 · Día continuo 821 · cierre nocturno.
 - **Punto histórico:** [[CURRENT_STATE_15_SOLALTO_AÑO3]].
 
-## 7.3 Presente canónico operativo — 30 de Solalto, Año 3
+## 7.3 Corte histórico — 30 de Solalto, Año 3
 
 - **Fecha actual:** 30 de Solalto, Año 3 · Día continuo 836 · cierre nocturno.
 - **Punto rector:** [[CURRENT_STATE_30_SOLALTO_AÑO3]].
@@ -143,19 +152,19 @@ Estos eventos tienen recurrencia propia y no dependen de que Max los recuerde en
 
 | Evento | Última edición confirmada | Próxima fecha de calendario | Estado al 16 de Estival, Año 3 |
 |---|---|---|---|
-| **Festival Infantil de Aldoria** | **4 de Otoño, Año 2** | **4 de Otoño, Año 3** | Fondo anual de 15.000 oro aprobado; Natalia, Elise y Vivienne controlan partidas, seguridad y recuperación del fondo |
+| **Festival Infantil de Aldoria** | **4 de Otoño, Año 2** | **4 de Otoño, Año 3 — CELEBRADO AUTÓNOMAMENTE** | Natalia, Elise y Vivienne lo ejecutaron durante la ausencia de Max; el acta detallada, resultados y cierre financiero aún deben reconstruirse |
 | **Festival Internacional de la Cerveza de Aldoria** | **22–24 de Bruma, Año 3** (19–20 fueron jornadas asociadas de reposición y montaje) | **22–24 de Bruma, Año 4** | Fondo anual de 24.000 oro restituido; 12.100 remanentes + 11.900 de complemento, con control de partidas y recuperación propia |
 
 La zona infantil integrada en el Festival de la Cerveza del Año 3 queda registrada como **edición satélite/piloto**: aporta aprendizaje y no sustituye al Festival Infantil anual del 4 de Otoño.
 
-## 10. Corte operativo — 1 de Doravia, Año 3
+## 10. Corte histórico — 1 de Doravia, Año 3
 
 - **Fecha:** 1 de Doravia, Año 3; cierre de la auditoría mensual de Natalia, Elise y Vivienne.
 - **Estreno fijado:** 18 de Doravia, 20:00, Teatro Estrella Verde.
 - **Almuerzo familiar reservado:** 25 de Doravia, con Aldric y Thalion; la fecha queda fijada dentro del pacto familiar quincenal y no se resolverá fuera de escena.
 - **Regla de pausa:** la secuencia automática de Estival se detiene aquí hasta nueva decisión del usuario.
 
-## 11. Corte operativo — 18 de Doravia, Año 3
+## 11. Corte histórico — 18 de Doravia, Año 3
 
 - **Fecha:** 18 de Doravia, Año 3; día continuo 885, 23:04.
 - **Estreno:** completado; la recepción posterior sigue abierta.
@@ -165,13 +174,60 @@ La zona infantil integrada en el Festival de la Cerveza del Año 3 queda registr
 - **31 de Doravia:** cierre mensual y archivo íntegro de todos los chats de Doravia.
 - No saltar ninguna de estas fechas sin aviso y decisión compatible con las preferencias vigentes de Max.
 
-## 12. Corte operativo — 20 de Doravia, Año 3
+## 12. Corte histórico supersedido — 20 de Doravia, Año 3
 
 - **Fecha:** 20 de Doravia, Año 3; día continuo 887, 17:17.
 - **Lugar:** Residencia Gutiérrez, sala privada.
-- **Estado:** Max conoce a Rowan, Efraín y Gran Sabio; las cinco alternativas permanecen abiertas.
+- **Estado histórico:** Max conoce a Rowan, Efraín y Gran Sabio; este bloque no es el presente y sus alternativas no se reabren.
 - **21 de Doravia:** cumpleaños de Vivienne.
 - **25 de Doravia:** almuerzo familiar con Aldric y Thalion.
 - **30 de Doravia:** cumpleaños de Amane.
 - **31 de Doravia:** cierre mensual y archivo íntegro de todos los chats de Doravia.
 - No iniciar ruta Egg, separación, evolución ni negociación con Aldric sin una nueva decisión de Max.
+# Corrección y presente — Doravia a Ámbar, Año 3
+
+| Fecha | Día continuo | Estado |
+|---|---:|---|
+| 20 de Doravia | 887 | caso Rowan/Efraín |
+| 31 de Doravia | 898 | Doravia cerrado |
+| 1 de Cosecha | 899 | inicio real de Cosecha |
+| 30 de Cosecha | 928 | Cosecha cerrado |
+| 1 de Ámbar | 929 | inicio real de Ámbar |
+| 15 de Ámbar | 943 | desplazamiento y retorno Chronos |
+| 29 de Ámbar | 957 | catorce días de coma cumplidos |
+| 30 de Ámbar | 958 | presente rector, 00:31 |
+| 30 de Ámbar | 958 | continuación integrada hasta 10:22; Ámbar sigue abierto |
+| 31 de Ámbar | 959 | día de transición conservado por el calendario; no se inventa una escena aparte |
+| 1 de Ventisca | 960 | bloque recuperado del chat, rotulado DÍA 959 / 1 de Cosecha |
+| 2 de Ventisca | 961 | bloque recuperado del chat, rotulado DÍA 960 / 2 de Cosecha |
+| 3 de Ventisca | 962 | bloque recuperado del chat, rotulado DÍA 961 / 3 de Cosecha |
+| 4 de Ventisca | 963 | bloque recuperado del chat, rotulado DÍA 962 / 4 de Cosecha |
+| 5 de Ventisca | 964 | bloque recuperado del chat, rotulado DÍA 963 / 5 de Cosecha |
+| 6 de Ventisca | 965 | bloque recuperado del chat, rotulado DÍA 964 / 6 de Cosecha |
+| 7 de Ventisca | 966 | bloque recuperado del chat, rotulado DÍA 965 / 7 de Cosecha |
+| 8 de Ventisca | 967 | bloque recuperado del chat, rotulado DÍA 966 / 8 de Cosecha |
+| 9 de Ventisca | 968 | apertura autorizada de la caja y archivo de fundadores |
+| 10 de Ventisca | 969 | vídeos de viaje de Max23 y explicación de KURONO; mochila cerrada |
+| 11 de Ventisca | 970 | desarrollo de KURONO y clases; escenas subjetivas de Sawardo separadas de hora exterior |
+| 12 de Ventisca | 971 | continuación de pruebas y evolución de Seconda |
+| 13 de Ventisca | 972 | pruebas y entrenamiento comunitario |
+| 14 de Ventisca | 973 | pruebas y entrenamiento comunitario |
+| 15 de Ventisca | 974 | pruebas paralelas y avance de participantes |
+| 16 de Ventisca | 975 | cierre de bloques de formación |
+| 17 de Ventisca | 976 | correspondencia atrasada y organización de KURONO |
+| 18 de Ventisca | 977 | Seda de Acero Estelar y Piedra de Brasa bajo custodia |
+| 19 de Ventisca | 978 | investigación documental y entrenamiento de Seconda |
+| 20 de Ventisca | 979 | comparación de afinidades y límites de Seconda |
+| 21 de Ventisca | 980 | montaje autónomo de KURONO y vida comunitaria |
+| 22 de Ventisca | 981 | continuación autónoma; sin salto de calendario |
+| 23 de Ventisca | 982 | continuación autónoma; sin salto de calendario |
+| 24 de Ventisca | 983 | preparación del cumpleaños de Max |
+| 25 de Ventisca | 984 | cumpleaños 40 de Max |
+| 26 de Ventisca | 985 | cierre auditado del arco; 21:56 |
+
+Ventisca continúa desde el día 9. Las etiquetas de Cosecha dentro del bloque recuperado son errores históricos de rotulación, no fechas alternativas.
+
+## Reserva de archivo — Ventisca, Año 3
+
+- La fuente consolidada de Ventisca 1–26 está en [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]]. Las fuentes 1–10 e ISEKAI 10–26 se conservan como procedencia histórica.
+- Los días 27–30 y el cierre mensual siguen abiertos; nunca se rellenarán con avances inventados.

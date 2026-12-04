@@ -1,8 +1,15 @@
 # Misa — Ficha Canónica
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte histórico de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Para el presente rector usar [[CURRENT_STATE_26_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Misa#ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Misa.
+- **Edad vigente — 8 de Ventisca, Año 3:** **27 años**. Cumpleaños: 20 de Cosecha. Edad normalizada del canon derivado; su entrenamiento médico y su rango S se mantienen.
 - **Oficio y Rango:** Sanadora (Healer) oficial de **Los Ventura**; Rango S del Gremio de Aventureros tras el ascenso del grupo.
 - **Apariencia:** Cabello rubio largo y sedoso, ojos verdes expresivos y compasivos, túnica funcional de aventurera y su emblemática **capa roja** (referencia visual oficial prioritaria).
 - **Personalidad:** Amable, compasiva, empática, paciente, tímida con desconocidos pero extraordinariamente serena en situaciones de crisis médica y letalmente valiente cuando peligra alguien de su familia o un inocente. Es el **pegamento emocional de Los Ventura**.
@@ -17,7 +24,7 @@
   > «No te esfuerces más de la cuenta... déjame revisar esas heridas primero. Descansa, que ya estamos a salvo.»  
   — Misa atendiendo a sus compañeros tras un combate exigente.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Gutiérrez Estate y enlaces con Los Ventura en Thornhaven y Aldoria.
 - **Responsabilidad actual:** Jefa de soporte médico del grupo, desarrollo de protocolos de atención sanitaria de campo y boticaria de la hacienda.
@@ -85,7 +92,7 @@ Se acerca con cautela compasiva a Max, atiende su estado físico, ofrece aliment
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Diseñó el seguimiento médico, nutricional y de recuperación de Operación Tres Caminos, limitó impactos y cargas y abrió una cooperación herbolaria con Elena Weissmann. Su autoridad nace del criterio preventivo, no solo de la potencia curativa.
 - **Ruta autónoma vigente:** `Meta:` sostener el seguimiento médico de los supervivientes y un protocolo de atención de campo. `Ambición:` ser autoridad médica reconocida por criterio y compasión, no solo por potencia curativa. `Vínculo:` Jasmine, Torin, Amane y las comunidades atendidas. `Obstáculo / hito:` transformar prácticas de Sawardo en procedimiento seguro; sus curaciones extremas siguen limitadas.
@@ -129,3 +136,23 @@ Se acerca con cautela compasiva a Max, atiende su estado físico, ofrece aliment
 - **Coste:** debe revisar expedientes y aceptar errores menores; el protocolo no cubre curaciones extremas.
 - **Siguiente hito:** ampliar la muestra, proteger datos privados y comparar herbología con Elena sin absorber su investigación.
 - Integración: [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]].
+
+## ADDENDUM DE ESTADO — 30 DE ÁMBAR, AÑO 3
+
+- Tras el retorno crítico de Max, Misa aplicó Santuario Radiante y Umbral de Resurrección sobre un paciente todavía vivo. Lo estabilizó; no realizó resurrección gratuita.
+- Durante catorce días sostuvo vigilancia y cuidado. En el despertar conserva autoridad para prohibir que Max se incorpore, camine, combata o active poderes.
+- Su angustia nace del vínculo de discípula, sanadora y amiga; no establece romance.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].
+
+## ADDENDUM DE ESTADO — 26 DE VENTISCA, AÑO 3
+
+- Misa conservó autoridad médica durante la recuperación: distinguió la estabilización de Chronos/Reversi de la rehabilitación posterior con Sawardo + Diavolo y no permitió que Max confundiera movilidad con autorización para combatir.
+- Max volvió a caminar, cocinar y reír después de aproximadamente veinticuatro días subjetivos de sueño, alimentación y ejercicios dentro de Sawardo. La culpa no se trata como una herida curada automáticamente.
+- Completó una primera prueba de KURONO y conserva el **Broche del Pulso Vital**. El broche no reemplaza diagnóstico, consentimiento ni criterio médico.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/20_Ventisca_01_a_26_Año_3]] y [[05_CONTINUIDAD/CURRENT_STATE_26_VENTISCA_AÑO3]].
+
+### Continuación hasta las 10:22
+
+- Impuso descanso aproximadamente a las 04:05 y cerró la reunión a las 10:20. Conserva autoridad para impedir esfuerzo, combate o poderes.
+- Observó los costes físicos de la habilidad de Elian sin autorizar pruebas.
+- Fuente: [[00_FUENTES/historia_original/AÑO_3/19_Ambar_01_a_30_Año_3]].

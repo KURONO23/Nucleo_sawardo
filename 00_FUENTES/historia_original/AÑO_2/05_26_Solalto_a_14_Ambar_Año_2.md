@@ -182053,7 +182053,7 @@ Las delegaciones que quedaron **canónicamente confirmadas como participantes ef
 
 Además, en los **Juegos del Barril participaron las siete delegaciones**. **Marevia ganó** y **Dravenn quedó en segundo lugar**.
 
-Un detalle importante para corregir el mapa: el nombre canónico es **Elaris**, no “Elaria”. Y Zhong-Kyo no debe aparecer pegado al continente de Aldoria: está en otro continente y la conexión con Tornhaven es marítima.
+Un detalle importante para corregir el mapa: el nombre canónico es **Elaris**, no “Elaria”. Y Zhong-Kyo no debe aparecer pegado al continente central: está en otro continente y la conexión con Tornhaven es marítima.
 
 Así que el mapa mundial debería estructurarse, como mínimo, alrededor de esos siete bloques políticos/territoriales principales.
 

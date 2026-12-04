@@ -1,5 +1,11 @@
 # Maren (y Oskar) — Maestros de Cocina de Casa Gutiérrez
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Maren#CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## 1. Identidad estable
 
 - **Nombre:** Maren.
@@ -15,7 +21,7 @@
 - **En intimidad / con la familia y trabajadores:** Acogedora. Ofrece té caliente o caldo reconfortante a quienes llegan cansados del viaje; comprende las tensiones de la casa y cuida el bienestar emocional del personal.
 - **Voz en escena confirmada:** Conversa con Oskar en los preparativos de los banquetes, verificando que los ingredientes especiales traídos por Max se traten con la reverencia debida.
 
-## 2. Último estado individual confirmado — 5 de Verdalia, Año 3
+## 2. ESTADO HISTÓRICO DOCUMENTADO — 5 de Verdalia, Año 3
 
 - **Ubicación:** Despensa y cocina de Casa Gutiérrez en Thornhaven.
 - **Responsabilidad actual:** Gestión integral de provisiones de la finca, coordinación de compras con el equipo de Natalia Thornwell y supervisión del personal de servicio.
@@ -96,7 +102,7 @@
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** La ficha queda sincronizada con el presente global. No existe una escena individual nueva que permita declarar un resultado adicional; la persona mantiene su oficio, relaciones y responsabilidades ya confirmadas sin quedar congelada ni recibir logros inventados.
 - **Ruta autónoma vigente:** `Meta:` mantener servicio y descanso de trabajadores y aventureros. `Ambición:` convertir la hospitalidad en oficio reconocido. `Vínculo:` Oskar, Maria y Martha. `Obstáculo / hito:` resolver un conflicto de clientes sin pedir que Max intervenga.

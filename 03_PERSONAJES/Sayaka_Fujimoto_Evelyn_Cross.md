@@ -1,10 +1,16 @@
 # Sayaka Fujimoto / Evelyn Cross — Ficha Canónica Completa
 
+## ESTADO VIGENTE AL CORTE DE VENTISCA
+
+- **Corte de consulta:** 10 de Ventisca, Año 3, 10:07 (mañana), día 969. Presente rector: [[CURRENT_STATE_10_VENTISCA_AÑO3]].
+- **Referencia individual más reciente por mes documentado:** [[Sayaka_Fujimoto_Evelyn_Cross#CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3]]. Se conserva la fecha y el grado de certeza de cada registro; este corte de consulta no añade una escena ni confirma su continuidad automática hasta hoy.
+- **Uso en RP:** las ubicaciones, resultados y asuntos abiertos de los cortes anteriores son históricos. Para afirmar una situación actual hace falta respaldo en el presente rector o en una fuente posterior; una laguna documental no congela la vida autónoma ni autoriza a inventar resultados.
+
 ## Identidad estable
 Sayaka Fujimoto y Evelyn Cross son la misma persona: reencarnada japonesa, maestra cervecera, empresaria y socia industrial de Cervecería Esmeralda. Su identidad social es Evelyn; su nombre terrestre no crea otra ficha ni duplica edad. Es metódica, orgullosa y celosa de su autonomía, con control operativo y veto de calidad.
 
-## ÚLTIMO ESTADO INDIVIDUAL CONFIRMADO — 5 DE VERDALIA, AÑO 3
-Tiene 28 años tras su cumpleaños del 30 de Solalto, Año 2. Mantiene 30% societario vigente, control operativo y veto de calidad de Esmeralda; la estructura 50/30/20 quedó como fase histórica.
+## ESTADO HISTÓRICO DOCUMENTADO — 5 DE VERDALIA, AÑO 3
+Tiene **23 años corporales** tras su cumpleaños del 30 de Solalto del Año 3. Su edad terrestre al morir fue de **27 años**; no se mezclan ambos registros. Mantiene 30% societario vigente, control operativo y veto de calidad de Esmeralda; la estructura 50/30/20 quedó como fase histórica.
 
 ## CRONOLOGÍA CANÓNICA
 - Tierra: muere por karoshi; esa experiencia explica su riesgo de sobretrabajo, no la define eternamente.
@@ -26,7 +32,7 @@ Fuente final: `00_FUENTES/historia_original/`, [[HISTORIA_CERVEZA_ESMERALDA]] y 
 ## ADDENDUM DE EDAD — 26 DE BRUMA, AÑO 3
 
 - Murió en la Tierra y comenzó este tramo con **27 años**.
-- Tras su cumpleaños del 30 de Solalto del Año 2: **28 años**.
+- La fuente terrestre conserva **27 años al morir**. La corrección autoral vigente fija el cuerpo aldoriano en **22 años** tras el cumpleaños del Año 2 y **23 años** tras el cumpleaños del Año 3.
 - Sayaka y Evelyn son dos identidades de una misma persona; la edad no se duplica. Véase [[REGISTRO_DE_EDADES_Y_CUMPLEANOS]].
 
 ## ADDENDUM SOCIETARIO — CERVECERÍA ESMERALDA
@@ -34,6 +40,14 @@ Fuente final: `00_FUENTES/historia_original/`, [[HISTORIA_CERVEZA_ESMERALDA]] y 
 - La distribución posterior documentada reemplaza la estructura temprana 50/30/20: Evelyn 30%, Max 15%, Natalia 10%, Goran 12%, Darian 11%, Haruto 10%, Biro 7% y reserva societaria 5%.
 - La estructura antigua se conserva abajo como etapa histórica; no describe la propiedad vigente.
 - Evelyn mantiene control operativo y veto de calidad. Véase [[HISTORIAL_ECONOMICO_CONCILIADO]] y [[HISTORIA_CERVEZA_ESMERALDA]].
+
+## ECONOMÍA SOCIETARIA — CORTE DE VENTISCA, AÑO 3
+
+- **Escala operativa atribuida desde Lluvia:** **1.200 oro/mes** por dirección técnica y calidad. La suma nominal hasta el 10 de Ventisca es **8.800 oro**; los recibos personales aún deben cotejarse. Véase [[LIBRO_ESMERALDA_LLUVIA_VENTISCA_A3]].
+- **Dividendo de Lluvia:** **4.800 oro** por el 30% de la distribución societaria de 16.000 oro.
+- **Dividendo de Floris:** **6.000 oro**; dividendos cerrados Lluvia + Floris: **10.800 oro**.
+- Sayaka Fujimoto y Evelyn Cross son la misma persona: la nómina y el dividendo se registran una sola vez.
+- Los dividendos posteriores requieren acta, periodo y resultado; el sueldo no se convierte automáticamente en dividendo.
 
 > **«En Japón morí frente a una pantalla por no saber cuándo parar. Aquí casi cometo el mismo error levantando un taller de cerveza... hasta que Max me obligó a entender que el trabajo no es la vida entera.»**  
 > — Evelyn Cross (Sayaka Fujimoto)
@@ -98,7 +112,7 @@ Sayaka rechazó un lote defectuoso de Cerveza Esmeralda. El hecho confirma su ve
 
 ---
 
-## ESTADO VIGENTE — 1 DE LLUVIA, AÑO 3
+## CORTE HISTÓRICO — 1 DE LLUVIA, AÑO 3
 
 - **Crecimiento y estado:** Mantuvo producción, distribución y control de calidad de Esmeralda y se negó a liberar un lote mientras la causa de la desviación no estuviera identificada. Su autoridad incluye decir no aunque exista demanda.
 - **Ruta autónoma vigente:** `Meta:` proteger calidad, margen y reputación de Esmeralda. `Ambición:` dirigir una industria que no repita el agotamiento de su vida terrestre. `Vínculo:` Natalia, Galwin y productores. `Obstáculo / hito:` detener un lote defectuoso aunque pierda una venta.
@@ -166,3 +180,7 @@ Véase [[CIERRE_PENDIENTES_ECONOMICOS_1_FLORIS_A3]], [[Iria_Representante_Esmera
 ## CONTROL DE VIDA AUTÓNOMA — FLORIS, AÑO 3
 
 - Esta ficha participa en [[CICLO_AUTONOMO_DERIVADO_TODO_ELENCO_FLORIS_AÑO3]]. Su avance, coste y siguiente hito deben consultarse allí y propagarse de forma acumulativa en la próxima revisión individual. La ausencia de cámara no congela su trayectoria.
+
+## CORTE DE AUDITORÍA — 8 DE VENTISCA, AÑO 3
+
+- Conserva el veto de calidad de Esmeralda y puede detener un lote defectuoso aunque afecte ventas. Su crecimiento empresarial no autoriza a cerrar dividendos pendientes.
